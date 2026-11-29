@@ -105749,7 +105749,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "100033",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "They Had To See Paris|1929": {
     "lbxd": {
@@ -107474,7 +107474,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/mw/fo/ff/jm/8xLRyUV9XxXS4X9585SwsqkJVpz-1920-1920-1080-1080-crop-000000.jpg?v=8f7cfe56a4"
     ],
     "tmdb_id": "215885",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Kinkanshoku|1934": {
     "lbxd": {
@@ -107596,5 +107596,256 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "78998"
+  },
+  "Magnificient Doll|1946": {
+    "lbxd": {
+      "rating": 3.25,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/4/0/0/2/154002-magnificent-doll-0-500-0-750-crop.jpg?v=63f91adb2b",
+      "description": "While packing her belongings in preparation of evacuating the White House because of the impending British invasion of Washington D.C., Dolly Payne Madison thinks back on her childhood, her first marriage, and later romances with two very different politicians, Aaron Burr and his good friend James Madison. She plays each against the other, not only for romantic reasons, but also to influence the shaping of the young country. By manipulating Burr's affections, she helps Thomas Jefferson win the presidency, and eventually she becomes First Lady of the land herself.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1946,
+      "lb_title": "Magnificent Doll",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/6n/6g/zy/hi/wp1bwpV9RZOUz8u3mnTvMf8BCIJ-1920-1920-1080-1080-crop-000000.jpg?v=90ad2a0390",
+      "imdb_id": "tt0038715",
+      "tmdb_id": "217250"
+    },
+    "omdb": {
+      "Title": "Magnificent Doll",
+      "Year": "1946",
+      "Rated": "Approved",
+      "Released": "01 Nov 1946",
+      "Runtime": "90 min",
+      "Genre": "Drama, History",
+      "Director": "Frank Borzage",
+      "Writer": "Irving Stone",
+      "Actors": "Ginger Rogers, David Niven, Burgess Meredith",
+      "Plot": "Dolly Payne Madison is the daughter of boardinghouse owners in Washington, DC who falls in love with Aaron Burr and James Madison.",
+      "Language": "French, English",
+      "Country": "United States",
+      "Awards": "1 win total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZGE5YjJjM2EtY2I3Yy00ZGYyLTkzODQtOWFlM2UyYzgyNTk3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.2/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.2",
+      "imdbVotes": "516",
+      "imdbID": "tt0038715",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      32.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/6n/6g/zy/hi/wp1bwpV9RZOUz8u3mnTvMf8BCIJ-1920-1920-1080-1080-crop-000000.jpg?v=90ad2a0390"
+    ],
+    "tmdb_id": "217250"
+  },
+  "Winnie The Pooh|2011": {
+    "lbxd": {
+      "rating": 3.7,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/1/1/14611-winnie-the-pooh-0-500-0-750-crop.jpg?v=2c7fc8a776",
+      "description": "During an ordinary day in Hundred Acre Wood, Winnie the Pooh sets out to find some honey. Misinterpreting a note from Christopher Robin, Owl convinces Pooh, Tigger, Rabbit, Piglet, Kanga, Roo, and Eeyore that their young friend has been captured by a creature named \"Backson\" and they set out to rescue him.",
+      "genres": [
+        "Comedy",
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "country": "USA",
+      "lb_director": "Stephen J. Anderson",
+      "lb_director_slug": "stephen-j-anderson",
+      "lb_year": 2011,
+      "lb_title": "Winnie the Pooh",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/oz/cl/yu/n4/winnie-the-pooh-1920-1920-1080-1080-crop-000000.jpg?v=93a05997a5",
+      "imdb_id": "tt1449283",
+      "tmdb_id": "51162"
+    },
+    "omdb": {
+      "Title": "Winnie the Pooh",
+      "Year": "2011",
+      "Rated": "G",
+      "Released": "29 Aug 2011",
+      "Runtime": "63 min",
+      "Genre": "Animation, Adventure, Comedy",
+      "Director": "Stephen J. Anderson, Don Hall",
+      "Writer": "Stephen J. Anderson, Clio Chiang, Don Dougherty",
+      "Actors": "Jim Cummings, Craig Ferguson, John Cleese",
+      "Plot": "While searching for honey, Pooh and his friends embark on an adventure to find Eeyore's missing tail and rescue Christopher Robin from an unknown monster called The Backson.",
+      "Language": "English",
+      "Country": "United States, Canada, Japan",
+      "Awards": "2 wins & 25 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BODg2MGEyODMtNDJhNy00ZmNlLWEzYzMtYzc0NzM1OTQxNTgzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.1/10"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "74/100"
+        }
+      ],
+      "Metascore": "74",
+      "imdbRating": "7.1",
+      "imdbVotes": "31,474",
+      "imdbID": "tt1449283",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$26,692,846",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      25.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/oz/cl/yu/n4/winnie-the-pooh-1920-1920-1080-1080-crop-000000.jpg?v=93a05997a5"
+    ],
+    "tmdb_id": "51162"
+  },
+  "Liliom|1930": {
+    "lbxd": {
+      "rating": 3.38,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/8/5/109885-liliom-0-500-0-750-crop.jpg?v=918ebf0fbf",
+      "description": "A carousel barker falls in love with a young woman. Both are fired from their jobs, and when the young woman becomes pregnant, the carousel barker tries to help pull off a robbery, which goes wrong. Because of the robbery, he dies, and after spending time in hell, is sent back to earth for one day to try to make amends. Preserved by the Academy Film Archive.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1930,
+      "lb_title": "Liliom",
+      "backdrop": null,
+      "imdb_id": "tt0021074",
+      "tmdb_id": "144792"
+    },
+    "omdb": {
+      "Title": "Liliom",
+      "Year": "1930",
+      "Rated": "N/A",
+      "Released": "05 Oct 1930",
+      "Runtime": "94 min",
+      "Genre": "Drama",
+      "Director": "Frank Borzage",
+      "Writer": "Ferenc Molnár, S.N. Behrman, Sonya Levien",
+      "Actors": "Charles Farrell, Rose Hobart, Estelle Taylor",
+      "Plot": "Liliom learns his wife is pregnant and robs a bank. During the getaway, he is killed and given a chance to return to Earth. He quickly learns the only way to make his wife and daughter happy is to leave them with cherished memories.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "2 wins total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BN2JjMTliM2EtYmViNy00NGQ3LTg4MWEtOWRmMzU1NmZjYTUxXkEyXkFqcGc@._V1_QL75_UY562_CR29,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.4/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.4",
+      "imdbVotes": "574",
+      "imdbID": "tt0021074",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "144792"
+  },
+  "Chelovek S Kinoapparatom|1929": {
+    "lbxd": {
+      "rating": 4.25,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/4/1/1/35411-man-with-a-movie-camera-0-500-0-750-crop.jpg?v=540bede62d",
+      "description": "A cameraman wanders around with a camera slung over his shoulder, documenting urban life with dazzling inventiveness.",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "USSR",
+      "lb_director": "Dziga Vertov",
+      "lb_director_slug": "dziga-vertov",
+      "lb_year": 1929,
+      "lb_title": "Man with a Movie Camera",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cy/ci/03/oz/man-with-a-movie-camera-1920-1920-1080-1080-crop-000000.jpg?v=be9c4c4ab9",
+      "imdb_id": "tt0019760",
+      "tmdb_id": "26317"
+    },
+    "omdb": {
+      "Title": "Man with a Movie Camera",
+      "Year": "1929",
+      "Rated": "Not Rated",
+      "Released": "12 May 1929",
+      "Runtime": "68 min",
+      "Genre": "Documentary",
+      "Director": "Dziga Vertov",
+      "Writer": "Dziga Vertov",
+      "Actors": "Mikhail Kaufman, Elizaveta Svilova",
+      "Plot": "A man travels around a city with a camera slung over his shoulder, documenting urban life with dazzling invention.",
+      "Language": "None",
+      "Country": "Soviet Union",
+      "Awards": "1 win & 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTcyOTk0MDY2OF5BMl5BanBnXkFtZTgwNzYyMTM2MTE@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.3/10"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "96/100"
+        }
+      ],
+      "Metascore": "96",
+      "imdbRating": "8.3",
+      "imdbVotes": "30,786",
+      "imdbID": "tt0019760",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Man with a Movie Camera",
+      "imdb_id": "tt0019760",
+      "extract_pt": "Человек с киноаппаратом (transl. Tchelovek s kinoapparatom; no Brasil, O Homem da Câmera ou Um Homem com uma Câmera; em Portugal: Homem com uma máquina de filmar) é um filme documentário soviético de 1929, escrito e dirigido por Dziga Vertov. Foi filmado por seu irmão Mikhail Kaufman (que também aparece como o cinegrafista titular) e editado pela esposa de Vertov, Yelizaveta Svilova.\nO longa-metragem de Vertov, produzido pelo estúdio cinematográfico All-Ukrainian Photo Cinema Administration (VUFKU), apresenta a vida urbana em Moscou, Kiev e Odessa no final da década de 1920."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      42.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/cy/ci/03/oz/man-with-a-movie-camera-1920-1920-1080-1080-crop-000000.jpg?v=be9c4c4ab9"
+    ],
+    "tmdb_id": "26317"
   }
 }
