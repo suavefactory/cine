@@ -66352,7 +66352,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1378540",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Naza|2026": {
     "lbxd": {
@@ -107945,6 +107945,7 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "584356"
+    "tmdb_id": "584356",
+    "wiki_tries": 1
   }
 }
