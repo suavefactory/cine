@@ -66297,14 +66297,61 @@
     "tmdb_id": "1438226"
   },
   "Unstable Rocks|2024": {
-    "lbxd": null,
-    "omdb": null,
+    "lbxd": {
+      "rating": 3.47,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/3/8/6/6/1263866-unstable-rocks-0-500-0-750-crop.jpg?v=b523fa3aab",
+      "description": "Geology, animals and the human path flow into this subjective portrait of Portuguese landscapes. Between 2018 and 2023, the director came across different regions and places in this country, either alone or with a group of artists and eco-activists. The footage was shot on the fringes of these groups’ work and activities, reflecting and revealing themes such as nature conservation, ethnography, agriculture or actions against gentrification. The rhythm of Pedras Instáveis is determined by the Bolex camera, but it is slower and contemplative, aligning with the contemporary idea of slowing down.",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "Germany",
+      "lb_director": "Ewelina Rosinska",
+      "lb_director_slug": "ewelina-rosinska",
+      "lb_year": 2024,
+      "lb_title": "Unstable Rocks",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "1378540"
+    },
+    "omdb": {
+      "Title": "Unstable Rocks",
+      "Year": "2024",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "N/A",
+      "Genre": "Documentary, Short",
+      "Director": "Ewelina Rosinska",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "N/A",
+      "Language": "N/A",
+      "Country": "Portugal, Germany",
+      "Awards": "1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BN2QzYjMzN2MtMTE3Ni00M2IxLTkxNmEtODdkMzIzMWUzNjgyXkEyXkFqcGc@._V1_QL75_UX280_CR0,3,280,414_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.8/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.8",
+      "imdbVotes": "9",
+      "imdbID": "tt35932834",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
     "wiki": null,
     "cinema": {
       "plot_pt": "Entre 2018 e 2023, Ewelina Rosińska visitou diferentes regiões e lugares de Portugal, sozinha ou na companhia de artistas e eco-activistas. A conservação da natureza, a etnografia, a agricultura e as ações contra a gentrificação atravessam o filme, compassado pelo ritmo de uma câmara Bolex. Entre observação e contemplação, Pedras Instáveis propõe um olhar sobre o território e sobre a possibilidade de abrandar."
     },
     "dir_checked": true,
-    "stills": null
+    "stills": null,
+    "tmdb_id": "1378540"
   },
   "Naza|2026": {
     "lbxd": {
@@ -103559,7 +103606,16 @@
       ]
     },
     "dir_checked": true,
-    "stills": null
+    "stills_focus": [
+      20.7,
+      40.2,
+      41.8
+    ],
+    "stills": [
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
+    ]
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -107648,7 +107704,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/6n/6g/zy/hi/wp1bwpV9RZOUz8u3mnTvMf8BCIJ-1920-1920-1080-1080-crop-000000.jpg?v=90ad2a0390"
     ],
     "tmdb_id": "217250",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Winnie The Pooh|2011": {
     "lbxd": {
@@ -107716,7 +107772,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/oz/cl/yu/n4/winnie-the-pooh-1920-1920-1080-1080-crop-000000.jpg?v=93a05997a5"
     ],
     "tmdb_id": "51162",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Liliom|1930": {
     "lbxd": {
@@ -107772,7 +107828,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "144792",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Chelovek S Kinoapparatom|1929": {
     "lbxd": {
@@ -107841,5 +107897,29 @@
       "https://a.ltrbxd.com/resized/sm/upload/cy/ci/03/oz/man-with-a-movie-camera-1920-1920-1080-1080-crop-000000.jpg?v=be9c4c4ab9"
     ],
     "tmdb_id": "26317"
+  },
+  "YALDA – A NOITE DO PERDÃO|None": {
+    "lbxd": {
+      "rating": 3.2,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/9/0/512190-yalda-0-500-0-750-crop.jpg?v=5faa466ea6",
+      "description": "Maryam accidentally killed her husband Nasser and is sentenced to death. The only person who can save her is Mona, Nasser's daughter. All Mona has to do is appear on a TV show and forgive Maryam. But forgiveness proves difficult when they are forced to relive the past.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Massoud Bakhshi",
+      "lb_director_slug": "massoud-bakhshi",
+      "lb_year": 2019,
+      "lb_title": "Yalda",
+      "backdrop": null,
+      "imdb_id": "tt9834492",
+      "tmdb_id": "584356"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "584356"
   }
 }
