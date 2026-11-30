@@ -66351,7 +66351,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1378540"
+    "tmdb_id": "1378540",
+    "wiki_tries": 1
   },
   "Naza|2026": {
     "lbxd": {
@@ -107704,7 +107705,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/6n/6g/zy/hi/wp1bwpV9RZOUz8u3mnTvMf8BCIJ-1920-1920-1080-1080-crop-000000.jpg?v=90ad2a0390"
     ],
     "tmdb_id": "217250",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Winnie The Pooh|2011": {
     "lbxd": {
@@ -107772,7 +107773,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/oz/cl/yu/n4/winnie-the-pooh-1920-1920-1080-1080-crop-000000.jpg?v=93a05997a5"
     ],
     "tmdb_id": "51162",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Liliom|1930": {
     "lbxd": {
@@ -107828,7 +107829,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "144792",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Chelovek S Kinoapparatom|1929": {
     "lbxd": {
@@ -107899,6 +107900,30 @@
     "tmdb_id": "26317"
   },
   "YALDA – A NOITE DO PERDÃO|None": {
+    "lbxd": {
+      "rating": 3.2,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/9/0/512190-yalda-0-500-0-750-crop.jpg?v=5faa466ea6",
+      "description": "Maryam accidentally killed her husband Nasser and is sentenced to death. The only person who can save her is Mona, Nasser's daughter. All Mona has to do is appear on a TV show and forgive Maryam. But forgiveness proves difficult when they are forced to relive the past.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Massoud Bakhshi",
+      "lb_director_slug": "massoud-bakhshi",
+      "lb_year": 2019,
+      "lb_title": "Yalda",
+      "backdrop": null,
+      "imdb_id": "tt9834492",
+      "tmdb_id": "584356"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "584356"
+  },
+  "YALDA – A NOITE DO PERDÃO|2019": {
     "lbxd": {
       "rating": 3.2,
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/9/0/512190-yalda-0-500-0-750-crop.jpg?v=5faa466ea6",
