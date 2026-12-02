@@ -107947,7 +107947,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "584356",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Tokyo No Eiyu|1935": {
     "lbxd": {
@@ -107971,7 +107971,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "321765"
+    "tmdb_id": "321765",
+    "wiki_tries": 1
   },
   "Shipmates Forever|1935": {
     "lbxd": {
@@ -108087,7 +108088,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "965817"
+    "tmdb_id": "965817",
+    "wiki_tries": 1
   },
   "Hanagata Senshu|1937": {
     "lbxd": {
@@ -108148,7 +108150,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/7/0/8/4/tmdb/sZDCkxOpnyPdSu1tE3uIrTj5gbB-1920-1920-1080-1080-crop-000000.jpg?v=7aca518d72"
     ],
-    "tmdb_id": "238203"
+    "tmdb_id": "238203",
+    "wiki_tries": 1
   },
   "O Fim do Mundo|1993": {
     "lbxd": {
@@ -108330,6 +108333,7 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/ab/n9/0u/y3/la%20gradiva%20-1920-1920-1080-1080-crop-000000.jpg?v=79e3efb733"
     ],
-    "tmdb_id": "1154730"
+    "tmdb_id": "1154730",
+    "wiki_tries": 1
   }
 }
