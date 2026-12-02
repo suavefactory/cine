@@ -66352,7 +66352,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1378540",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Naza|2026": {
     "lbxd": {
@@ -107921,7 +107921,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "584356"
+    "tmdb_id": "584356",
+    "wiki_tries": 1
   },
   "YALDA – A NOITE DO PERDÃO|2019": {
     "lbxd": {
@@ -107947,5 +107948,388 @@
     "stills": null,
     "tmdb_id": "584356",
     "wiki_tries": 1
+  },
+  "Tokyo No Eiyu|1935": {
+    "lbxd": {
+      "rating": 3.48,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/4/8/7/9/1/248791-a-hero-of-tokyo-0-500-0-750-crop.jpg?v=2e28ea6cbc",
+      "description": "The story focuses on the widower Nemoto, ostensibly a businessman, who has one son, Kanichi, the hero of the title. Nemoto remarries; his new wife is a widow with a son and daughter of her own. However, Nemoto’s business turns out to be out a shady scam, and he disappears, leaving his wife to raise the three children alone. In order to support the family, she is obliged to become a bar hostess. She conceals this shameful employment from the children, but the truth comes out years later, after her daughter is rejected by her husband’s family when they investigate her background.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Hiroshi Shimizu",
+      "lb_director_slug": "hiroshi-shimizu-2",
+      "lb_year": 1935,
+      "lb_title": "A Hero of Tokyo",
+      "backdrop": null,
+      "imdb_id": "tt0160992",
+      "tmdb_id": "321765"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "321765"
+  },
+  "Shipmates Forever|1935": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/1/130201-shipmates-forever-0-500-0-750-crop.jpg?v=f39efcba3d",
+      "description": "An admiral's son with no interest in carrying on the family tradition is a successful crooner. He finally joins the Navy to prove he can, but with no real love in it.",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1935,
+      "lb_title": "Shipmates Forever",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/19/bh/nv/h3/aXxSWn5WzKsQfGNiF20ddHz6HeR-1920-1920-1080-1080-crop-000000.jpg?v=cc1859b49c",
+      "imdb_id": "tt0026988",
+      "tmdb_id": "178580"
+    },
+    "omdb": {
+      "Title": "Shipmates Forever",
+      "Year": "1935",
+      "Rated": "Approved",
+      "Released": "12 Oct 1935",
+      "Runtime": "109 min",
+      "Genre": "Drama, Musical, Romance",
+      "Director": "Frank Borzage",
+      "Writer": "Delmer Daves",
+      "Actors": "Dick Powell, Ruby Keeler, Lewis Stone",
+      "Plot": "A successful crooner who doesn't want to join the Navy decides to prove to his father, a Navy admiral, that he has what it takes to make it in the fleet.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZTNmMWQ3N2UtYzIwMC00ODIxLWI2YzItZGJiYTU3YmI3MjgwXkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.0",
+      "imdbVotes": "409",
+      "imdbID": "tt0026988",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      20.2
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/19/bh/nv/h3/aXxSWn5WzKsQfGNiF20ddHz6HeR-1920-1920-1080-1080-crop-000000.jpg?v=cc1859b49c"
+    ],
+    "tmdb_id": "178580"
+  },
+  "Restos de Vento|2022": {
+    "lbxd": {
+      "rating": 3.52,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/6/8/9/7/8/868978-remains-of-the-wind-0-500-0-750-crop.jpg?v=7a86cffdc6",
+      "description": "A pagan tradition in a village in the countryside of Portugal leaves painful traces in a group of young teenagers. 25 years later, when they meet again, the past resurfaces and tragedy sets in.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Tiago Guedes",
+      "lb_director_slug": "tiago-guedes",
+      "lb_year": 2022,
+      "lb_title": "Remains of the Wind",
+      "backdrop": null,
+      "imdb_id": "tt14145004",
+      "tmdb_id": "965817"
+    },
+    "omdb": {
+      "Title": "Remains of the Wind",
+      "Year": "2022",
+      "Rated": "N/A",
+      "Released": "22 Sep 2022",
+      "Runtime": "127 min",
+      "Genre": "Drama",
+      "Director": "Tiago Guedes",
+      "Writer": "Tiago Guedes, Tiago Gomes Rodrigues",
+      "Actors": "Albano Jerónimo, Nuno Lopes, Isabel Abreu",
+      "Plot": "A pagan tradition from the interior of Portugal leaves painful marks on a group of teenagers. Twenty-five years later, when they reunite, the past resurfaces and tragedy sets in.",
+      "Language": "Portuguese",
+      "Country": "Portugal, France",
+      "Awards": "5 wins & 21 nominations",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTZkOGE3NjgtZWVlZi00MWQxLWI1NTYtNzk3NjRkYjY0YzE4XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.1/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.1",
+      "imdbVotes": "461",
+      "imdbID": "tt14145004",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "965817"
+  },
+  "Hanagata Senshu|1937": {
+    "lbxd": {
+      "rating": 3.44,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/7/0/8/4/167084-a-star-athlete-0-500-0-750-crop.jpg?v=44ad574436",
+      "description": "During college military training exercises, the bond between two friends and athletic rivals is tested when one of them becomes involved with a woman who may be a prostitute.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Hiroshi Shimizu",
+      "lb_director_slug": "hiroshi-shimizu-2",
+      "lb_year": 1937,
+      "lb_title": "A Star Athlete",
+      "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/7/0/8/4/tmdb/sZDCkxOpnyPdSu1tE3uIrTj5gbB-1920-1920-1080-1080-crop-000000.jpg?v=7aca518d72",
+      "imdb_id": "tt0160345",
+      "tmdb_id": "238203"
+    },
+    "omdb": {
+      "Title": "A Star Athlete",
+      "Year": "1937",
+      "Rated": "N/A",
+      "Released": "09 Oct 1937",
+      "Runtime": "64 min",
+      "Genre": "Drama",
+      "Director": "Hiroshi Shimizu",
+      "Writer": "Masao Arata, Tobei Kujiraya",
+      "Actors": "Shûji Sano, Shin'ichi Himori, Toshiaki Konoe",
+      "Plot": "Two rival runners compete in a military exercise and later, at an overnight inn where they stop to rest, meet a young woman whose little girl is ill.",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMDgwZDU2NzktOTNhMS00OWZlLThiODUtZjYwZTMxYjRjODRkXkEyXkFqcGdeQXVyMDU4MTQ0Ng@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.5/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.5",
+      "imdbVotes": "86",
+      "imdbID": "tt0160345",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      29.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/7/0/8/4/tmdb/sZDCkxOpnyPdSu1tE3uIrTj5gbB-1920-1920-1080-1080-crop-000000.jpg?v=7aca518d72"
+    ],
+    "tmdb_id": "238203"
+  },
+  "O Fim do Mundo|1993": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/3/6/0/2/153602-the-end-of-the-world-1993-0-500-0-750-crop.jpg?v=0b228512d7",
+      "description": "In the quietness of rural life, small disputes about the right to use a rivulet may take the proportion of a life-and-death matter..",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "João Mário Grilo",
+      "lb_director_slug": "joao-mario-grilo",
+      "lb_year": 1993,
+      "lb_title": "The End of the World",
+      "backdrop": null,
+      "imdb_id": "tt0104262",
+      "tmdb_id": "216641"
+    },
+    "omdb": {
+      "Title": "O Fim do Mundo",
+      "Year": "1993",
+      "Rated": "N/A",
+      "Released": "10 Jun 1993",
+      "Runtime": "61 min",
+      "Genre": "Drama",
+      "Director": "João Mário Grilo",
+      "Writer": "Paulo Filipe, João Mário Grilo",
+      "Actors": "José Viana, Adelaide João, Zita Duarte",
+      "Plot": "In the quietness of rural life, small disputes about the right to use a rivulet may take the proportion of a life-and-death matter...",
+      "Language": "Portuguese",
+      "Country": "Portugal, France",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMjk3MDAzMzU3OF5BMl5BanBnXkFtZTYwMDEwODc5._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.3",
+      "imdbVotes": "58",
+      "imdbID": "tt0104262",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "The End of the World (1992 film)",
+      "imdb_id": "tt0104262",
+      "extract_pt": "O Fim do Mundo é um filme português, realizado por João Mário Grilo e com José Viana, Adelaide João e Zita Duarte. Foi selecionado para o Festival de Cannes, em 1993, na secção Un certain regard."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "216641"
+  },
+  "The Nth Commandment|1923": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/7/6/290976-the-nth-commandment-0-500-0-750-crop.jpg?v=178fb92f3f",
+      "description": "A department store clerk decides to marry a withdrawing colleague with tuberculosis, over another dashing, ambitious suitor, leads to a life of hardship and struggle. Though The Nth Commandment survives incomplete, enough exists of director Frank Borzage’s last film while under contract with William Randolph Hearst’s Cosmopolitan Pictures for scholar Hervé Dumont to declare “it the first truly Borzagian work.”",
+      "genres": [
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1923,
+      "lb_title": "The Nth Commandment",
+      "backdrop": null,
+      "imdb_id": "tt0014322",
+      "tmdb_id": "359763"
+    },
+    "omdb": {
+      "Title": "The Nth Commandment",
+      "Year": "1923",
+      "Rated": "N/A",
+      "Released": "18 Mar 1923",
+      "Runtime": "80 min",
+      "Genre": "Drama",
+      "Director": "Frank Borzage",
+      "Writer": "Fannie Hurst, Frances Marion",
+      "Actors": "Colleen Moore, James Morrison, Eddie Phillips",
+      "Plot": "Flattered by the attentions of dapper song plugger Jimmie Fitzgibbons, department store clerk Sarah Juke is nearly lured away from her true love, Harry Smith. After they marry, Harry develops tuberculosis, forcing Sarah to return ...",
+      "Language": "None, English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTcwMWQ5NTQtNDUzNy00MzdmLTgxZGMtYzJkOTcyNzgzNjZmXkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.6/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.6",
+      "imdbVotes": "23",
+      "imdbID": "tt0014322",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "359763"
+  },
+  "Gradiva|2026": {
+    "lbxd": {
+      "rating": 4.13,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-500-0-750-crop.jpg?v=c4e64935fa",
+      "description": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Marine Atlan",
+      "lb_director_slug": "marine-atlan",
+      "lb_year": 2026,
+      "lb_title": "La Gradiva",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ab/n9/0u/y3/la%20gradiva%20-1920-1920-1080-1080-crop-000000.jpg?v=79e3efb733",
+      "imdb_id": "tt36107185",
+      "tmdb_id": "1154730"
+    },
+    "omdb": {
+      "Title": "La Gradiva",
+      "Year": "2026",
+      "Rated": "N/A",
+      "Released": "16 May 2026",
+      "Runtime": "N/A",
+      "Genre": "Drama",
+      "Director": "Marine Atlan",
+      "Writer": "Marine Atlan, Anne Brouillet, Wilhelm Jensen",
+      "Actors": "Colas Quignard, Suzanne Gerin, Mitia Capellier",
+      "Plot": "A group of high school students sets off on a school trip to discover the ruins of Pompeii. They are seized by a sense of vertigo. They allow themselves to be overwhelmed by desire and anger, until they surrender completely.",
+      "Language": "French",
+      "Country": "France",
+      "Awards": "2 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMmEzYWMxNTgtMDQxYy00ZTk2LTk0MzYtMjEyNmQ4ZDdkYmNjXkEyXkFqcGc@._V1_QL75_UY562_CR234,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "100/100"
+        }
+      ],
+      "Metascore": "100",
+      "imdbRating": "6.3",
+      "imdbVotes": "26",
+      "imdbID": "tt36107185",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2026,
+      "original_title": "La Gradiva",
+      "country": "França e Itália"
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      41.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/ab/n9/0u/y3/la%20gradiva%20-1920-1920-1080-1080-crop-000000.jpg?v=79e3efb733"
+    ],
+    "tmdb_id": "1154730"
   }
 }
