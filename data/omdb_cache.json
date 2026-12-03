@@ -108515,5 +108515,65 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "117971"
+  },
+  "I've Always Loved You|1946": {
+    "lbxd": {
+      "rating": 3.84,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/4/4/1/93441-i-ve-always-loved-you-0-500-0-750-crop.jpg?v=aed1db4e57",
+      "description": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1946,
+      "lb_title": "I've Always Loved You",
+      "backdrop": null,
+      "imdb_id": "tt0038629",
+      "tmdb_id": "117971"
+    },
+    "omdb": {
+      "Title": "I've Always Loved You",
+      "Year": "1946",
+      "Rated": "Approved",
+      "Released": "27 Aug 1946",
+      "Runtime": "117 min",
+      "Genre": "Drama, Musical, Romance",
+      "Director": "Frank Borzage",
+      "Writer": "Borden Chase",
+      "Actors": "Philip Dorn, Catherine McLeod, Bill Carter",
+      "Plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMzk0MTUzZGYtOTZlMi00MjQ4LTllZGMtNDg5OWVlMTI0YzNlXkEyXkFqcGdeQXVyNTk1MTk0MDI@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.3",
+      "imdbVotes": "367",
+      "imdbID": "tt0038629",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "I've Always Loved You",
+      "imdb_id": "tt0038629",
+      "extract_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "117971"
   }
 }
