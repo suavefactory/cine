@@ -107922,7 +107922,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "584356",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "YALDA – A NOITE DO PERDÃO|2019": {
     "lbxd": {
@@ -107972,7 +107972,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "321765",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Shipmates Forever|1935": {
     "lbxd": {
@@ -108089,7 +108089,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "965817",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Hanagata Senshu|1937": {
     "lbxd": {
@@ -108151,7 +108151,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/6/7/0/8/4/tmdb/sZDCkxOpnyPdSu1tE3uIrTj5gbB-1920-1920-1080-1080-crop-000000.jpg?v=7aca518d72"
     ],
     "tmdb_id": "238203",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "O Fim do Mundo|1993": {
     "lbxd": {
@@ -108334,6 +108334,186 @@
       "https://a.ltrbxd.com/resized/sm/upload/ab/n9/0u/y3/la%20gradiva%20-1920-1920-1080-1080-crop-000000.jpg?v=79e3efb733"
     ],
     "tmdb_id": "1154730",
-    "wiki_tries": 2
+    "wiki_tries": 3
+  },
+  "The Gold Rush|1925": {
+    "lbxd": {
+      "rating": 4.14,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/0/1/51201-the-gold-rush-0-500-0-750-crop.jpg?v=02492191ed",
+      "description": "A gold prospector in Alaska struggles to survive the elements and win the heart of a dance hall girl.",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Adventure"
+      ],
+      "country": "USA",
+      "lb_director": "Charlie Chaplin",
+      "lb_director_slug": "charlie-chaplin",
+      "lb_year": 1925,
+      "lb_title": "The Gold Rush",
+      "backdrop": null,
+      "imdb_id": "tt0015864",
+      "tmdb_id": "962"
+    },
+    "omdb": {
+      "Title": "The Gold Rush",
+      "Year": "1925",
+      "Rated": "Approved",
+      "Released": "16 Aug 1925",
+      "Runtime": "95 min",
+      "Genre": "Adventure, Comedy, Drama",
+      "Director": "Charles Chaplin",
+      "Writer": "Charles Chaplin",
+      "Actors": "Charles Chaplin, Mack Swain, Tom Murray",
+      "Plot": "A prospector goes to the Klondike during the 1890s gold rush in hopes of making his fortune, and is smitten with a girl he sees in a dance hall.",
+      "Language": "None, English",
+      "Country": "United States",
+      "Awards": "Nominated for 2 Oscars. 7 wins & 3 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNGU1NjYzYTAtZmY0YS00NWIzLTkzNzUtYzc2ZTIyOTIxZjVhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.1/10"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "90/100"
+        }
+      ],
+      "Metascore": "90",
+      "imdbRating": "8.1",
+      "imdbVotes": "129,343",
+      "imdbID": "tt0015864",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "The Gold Rush",
+      "imdb_id": "tt0015864",
+      "extract_pt": "The Gold Rush é um filme estadunidense de 1925, dos gêneros comédia dramática, aventura e romance, dirigido, roteirizado e estrelado por Charles Chaplin. É considerado uma das maiores obras de Chaplin; o próprio Chaplin a citou várias vezes como o filme pelo qual ele mais queria ser lembrado. Em 1942, Chaplin lançou uma versão com efeitos sonoros, música e narração, que recebia regularmente ao Oscar de Melhor Trilha Sonora e Oscar de melhor som.\nChaplin baseou-se em fotografias da Corrida do Ouro de Klondike, bem como na história do grupo Donner que, ao ficar preso na neve na Serra Nevada, foi levado ao canibalismo, ou seja, a comer o couro de seus sapatos."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "962"
+  },
+  "Koi Mo Wasurete|1937": {
+    "lbxd": {
+      "rating": 3.51,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/8/9/5/6/158956-forget-love-for-now-0-500-0-750-crop.jpg?v=de258922ee",
+      "description": "Yuki is a young, single mother supporting herself and her son, Haru, with a job as a bar hostess.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Hiroshi Shimizu",
+      "lb_director_slug": "hiroshi-shimizu-2",
+      "lb_year": 1937,
+      "lb_title": "Forget Love for Now",
+      "backdrop": null,
+      "imdb_id": "tt0796596",
+      "tmdb_id": "225612"
+    },
+    "omdb": {
+      "Title": "Forget Love for Now",
+      "Year": "1937",
+      "Rated": "N/A",
+      "Released": "01 Jul 1937",
+      "Runtime": "73 min",
+      "Genre": "Drama",
+      "Director": "Hiroshi Shimizu",
+      "Writer": "Ryôsuke Saitô",
+      "Actors": "Michiko Kuwano, Shûji Sano, Jun Yokoyama",
+      "Plot": "The lives of unhappy children and women, particularly mothers, burdened by societal restrictions, prejudices and straitened economic circumstances.",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZjNiMDEzN2EtZjM1Ni00YTE2LTg1NTMtZDFkZjc3Zjc0YjQyXkEyXkFqcGdeQXVyMDU4MTQ0Ng@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.9/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.9",
+      "imdbVotes": "94",
+      "imdbID": "tt0796596",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Shūji Sano",
+      "imdb_id": null,
+      "extract_pt": "Shūji Sano (佐野周二, Sano Shūji; 10 de outubro de 1912 – 21 de dezembro de 1978) foi um ator japonês ativo entre os anos 1936 a 1977. Uma estrela popular dos estúdios Shōchiku, ele é mais conhecido por suas aparições nos filmes de Yasujirō Ozu, Keisuke Kinoshita, Heinosuke Gosho e Hiroshi Shimizu."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "225612"
+  },
+  "I've Always Loved You|1948": {
+    "lbxd": {
+      "rating": 3.84,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/4/4/1/93441-i-ve-always-loved-you-0-500-0-750-crop.jpg?v=aed1db4e57",
+      "description": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1946,
+      "lb_title": "I've Always Loved You",
+      "backdrop": null,
+      "imdb_id": "tt0038629",
+      "tmdb_id": "117971"
+    },
+    "omdb": {
+      "Title": "I've Always Loved You",
+      "Year": "1946",
+      "Rated": "Approved",
+      "Released": "27 Aug 1946",
+      "Runtime": "117 min",
+      "Genre": "Drama, Musical, Romance",
+      "Director": "Frank Borzage",
+      "Writer": "Borden Chase",
+      "Actors": "Philip Dorn, Catherine McLeod, Bill Carter",
+      "Plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMzk0MTUzZGYtOTZlMi00MjQ4LTllZGMtNDg5OWVlMTI0YzNlXkEyXkFqcGdeQXVyNTk1MTk0MDI@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.3",
+      "imdbVotes": "367",
+      "imdbID": "tt0038629",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "117971"
   }
 }
