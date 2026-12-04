@@ -3439,5 +3439,10 @@
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Massoud_Bakhshi_20190204_02.jpg/500px-Massoud_Bakhshi_20190204_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "bio": "Iranian film director",
     "tries": 1
+  },
+  "Johan Grimonprez": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Johan_Grimonprez_%2854084681995%29_%28cropped%29.jpg/500px-Johan_Grimonprez_%2854084681995%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Johan Grimonprez (born 1962) is a Belgian multimedia artist, filmmaker, and curator. He is most known for his films Dial H-I-S-T-O-R-Y (1997), Double Take (2009) and Shadow World: Inside the Global Arms Trade (2016), based on the book by Andrew Feinstein. Grimonprez wrote and directed the documentary Soundtrack to a Coup d'Etat on the Congo Crisis which was Oscar nominated for Best Documentary Feature at the 97th Academy Awards.",
+    "tries": 1
   }
 }
