@@ -7590,7 +7590,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Magnolia (film)",
+      "imdb_id": "tt0175880",
+      "extract_pt": "Magnolia (bra/prt: Magnólia) é um filme estadunidense de 1999 do gênero drama, dirigido e roteirizado por Paul Thomas Anderson."
+    },
     "cinema": {
       "plot_pt": "Profunda reflexão sobre as coincidências da vida, Magnolia segue os caminhos de uma série de personagens em San Fernando Valley, na Califórnia. Ao longo de 24 horas, entrelaçam-se as histórias de um produtor televisivo que procura reconciliar-se com o filho, um apresentador confrontado com a erosão dos laços familiares e um polícia solitário. Protagonizado por Tom Cruise, Julianne Moore, Philip Seymour Hoffman e John C. Reilly, este ambicioso filme-mosaico, vencedor do Urso de Ouro em Berlim, entrecruza amor, arrependimento e perdão numa epopeia emocional que aborda a condição humana."
     },
@@ -7601,7 +7605,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/ad/tu/gu/7o/2BZDjOGRYVoVuUxtQcPOTWPk7JQ-1920-1920-1080-1080-crop-000000.jpg?v=a2c46cc90d"
     ],
-    "tmdb_id": "334"
+    "tmdb_id": "334",
+    "wiki_tries": 1
   },
   "Light Was A Break|2024": {
     "lbxd": {
@@ -108662,7 +108667,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/5/0/2/9/6/tmdb/m2uBKyBx8pe4Q6OX6ePPIzGN5Og-1920-1920-1080-1080-crop-000000.jpg?v=94fa76ad2f"
     ],
-    "tmdb_id": "211256"
+    "tmdb_id": "211256",
+    "wiki_tries": 1
   },
   "Curtas metragens Universidade Lusófona|1937": {
     "lbxd": null,
@@ -108721,7 +108727,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Blood of My Blood (2011 film)",
+      "imdb_id": "tt1625155",
+      "extract_pt": "Sangue do Meu Sangue é um filme de drama social português de 2011, escrito e realizado por João Canijo. A longa-metragem é interpretada por um ensemble cast liderado por Rita Blanco (como Márcia) e Anabela Moreira (como Ivete), mulheres resilientes que vivem num bairro no subúrbio de Lisboa e que tudo fazem para proteger a família. A produção, estreada a 10 de setembro de 2011 (no Festival de Cinema de Toronto) e a 5 de outubro (comercialmente, em Portugal), resultou, para além do corte teatral, numa versão estendida de 190 minutos, numa minissérie de mesmo nome exibida pela RTP1 e num documentário sobre o processo de escrita do argumento e de trabalho com elenco, intitulado Trabalho de Actriz, Trabalho de Actor.\nBem recebido pela crítica, Sangue do Meu Sangue foi premiado em diversos festivais de cinema, como no Festival Caminhos do Cinema Português onde, entre outros, ganhou o Grande Prémio do Festival e o Prémio Melhor Argumento Original.."
+    },
     "cinema": {
       "plot_pt": "Uma família dos subúrbios de Lisboa vê a sua aparente estabilidade desmoronar-se ao longo de uma semana. Márcia (Rita Blanco), mãe solteira, vive com os dois filhos, Cláudia (Cleia Almeida) e Joca (Rafael Morais), e a irmã, Ivete (Anabela Moreira). Quando a filha revela estar apaixonada pelo seu professor, um homem mais velho e casado, uma ameaça inesperada paira sobre a família. Ao mesmo tempo, Joca envolve-se num perigoso conflito ligado ao tráfico de droga. Perante o risco de perderem aqueles que amam, Márcia e Ivete são levadas a extremos, num retrato intenso do amor incondicional, do sacrifício e da força dos laços familiares."
     },
@@ -108732,9 +108742,45 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/yf/w0/us/p6/blood-1920-1920-1080-1080-crop-000000.jpg?v=65a3687c0e"
     ],
-    "tmdb_id": "82968"
+    "tmdb_id": "82968",
+    "wiki_tries": 1
   },
   "SOUNDTRACK TO A COUP D’ETAT|None": {
+    "lbxd": {
+      "rating": 4.17,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/3/3/2/1098332-soundtrack-to-a-coup-detat-0-500-0-750-crop.jpg?v=f32f1b835c",
+      "description": "Jazz and decolonization are intertwined in a powerful narrative that recounts one of the tensest episodes of the Cold War.",
+      "genres": [
+        "Documentary",
+        "Music",
+        "History"
+      ],
+      "country": "Belgium",
+      "lb_director": "Johan Grimonprez",
+      "lb_director_slug": "johan-grimonprez",
+      "lb_year": 2024,
+      "lb_title": "Soundtrack to a Coup d'Etat",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/5m/ea/lf/4d/SoundtracktoaCoup-1920-1920-1080-1080-crop-000000.jpg?v=5de1d5b73b",
+      "imdb_id": "tt14452174",
+      "tmdb_id": "1214539"
+    },
+    "omdb": null,
+    "wiki": {
+      "title_en": "Soundtrack to a Coup d'Etat",
+      "imdb_id": "tt14452174",
+      "extract_pt": "Soundtrack to a Coup d'Etat (bra: Trilha Sonora para um Golpe de Estado) é um documentário de 2024 dirigido por Johan Grimonprez sobre o episódio da Guerra Fria que levou os músicos americanos Abbey Lincoln e Max Roach a invadir o Conselho de Segurança das Nações Unidas em protesto contra o assassinato do líder congolês Patrice Lumumba.\nApresentando trechos de My Country, Africa de Andrée Blouin (narrado por Marie Daulne, também conhecida como Zap Mama), Congo Inc. de In Koli Jean Bofane, To Katanga and Back de Conor Cruise O'Brien (narrado por Patrick Cruise O'Brien) e memórias em áudio de Nikita Khrushchev, ganhou o Prêmio André Cavens de Melhor Filme da Associação Belga de Críticos de Cinema."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      32.4
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/5m/ea/lf/4d/SoundtracktoaCoup-1920-1920-1080-1080-crop-000000.jpg?v=5de1d5b73b"
+    ],
+    "tmdb_id": "1214539"
+  },
+  "SOUNDTRACK TO A COUP D’ETAT|2024": {
     "lbxd": {
       "rating": 4.17,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/3/3/2/1098332-soundtrack-to-a-coup-detat-0-500-0-750-crop.jpg?v=f32f1b835c",
