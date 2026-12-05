@@ -108539,7 +108539,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "117971",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "I've Always Loved You|1946": {
     "lbxd": {
@@ -108668,7 +108668,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/5/0/2/9/6/tmdb/m2uBKyBx8pe4Q6OX6ePPIzGN5Og-1920-1920-1080-1080-crop-000000.jpg?v=94fa76ad2f"
     ],
     "tmdb_id": "211256",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Curtas metragens Universidade Lusófona|1937": {
     "lbxd": null,
@@ -108814,5 +108814,145 @@
       "https://a.ltrbxd.com/resized/sm/upload/5m/ea/lf/4d/SoundtracktoaCoup-1920-1920-1080-1080-crop-000000.jpg?v=5de1d5b73b"
     ],
     "tmdb_id": "1214539"
+  },
+  "Katei Nikki|1938": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/3/5/3/8/5/335385-family-diary-0-500-0-750-crop.jpg?v=554cd56783",
+      "description": "Two childhood friends go their own ways but meet again some years later after they have both married. They get re-acquainted, meet each others’ families, and all is well. Then the disagreements start...",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Hiroshi Shimizu",
+      "lb_director_slug": "hiroshi-shimizu-2",
+      "lb_year": 1938,
+      "lb_title": "Family Diary",
+      "backdrop": null,
+      "imdb_id": "tt2982372",
+      "tmdb_id": "400619"
+    },
+    "omdb": {
+      "Title": "Home Diary",
+      "Year": "1938",
+      "Rated": "N/A",
+      "Released": "29 Sep 1938",
+      "Runtime": "99 min",
+      "Genre": "N/A",
+      "Director": "Hiroshi Shimizu",
+      "Writer": "Tadao Ikeda, Nobuko Yoshiya",
+      "Actors": "Hideo Fujino, Kaoru Futaba, Michiko Kuwano",
+      "Plot": "N/A",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNjJlYjI3MjctMDM2NC00ZTNmLWEyZGEtMTIwNjUwYzEwM2VhXkEyXkFqcGdeQXVyNzU3NjUzNTc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.5/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.5",
+      "imdbVotes": "22",
+      "imdbID": "tt2982372",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "400619"
+  },
+  "Linhas de Wellington|2012": {
+    "lbxd": {
+      "rating": 3.21,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/2/0/8/96208-lines-of-wellington-0-500-0-750-crop.jpg?v=cfbb1bb461",
+      "description": "Passionate romance, brutal treachery, and selfless nobility are set against the background of Napoleon’s 1810 invasion of Portugal.",
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "country": "Portugal",
+      "lb_director": "Valeria Sarmiento",
+      "lb_director_slug": "valeria-sarmiento",
+      "lb_year": 2012,
+      "lb_title": "Lines of Wellington",
+      "backdrop": null,
+      "imdb_id": "tt1928329",
+      "tmdb_id": "122198"
+    },
+    "omdb": null,
+    "wiki": {
+      "title_en": "Lines of Wellington",
+      "imdb_id": "tt1928329",
+      "extract_pt": "As Linhas de Torres (em francês:  Les Lignes de Wellington; em inglês:  Lines of Wellington; no Brasil: Linhas de Wellington) é um filme franco-português de género drama histórico de 2012, realizado por Valeria Sarmiento, escrito por Carlos Saboga e produzido por Paulo Branco. O filme foi editado numa minissérie intitulada As Linhas de Torres, para ser exibida na RTP1. A trama passa-se em torno da Batalha do Buçaco (1810). Esta obra é protagonizada por John Malkovich, Mathieu Amalric, Nuno Lopes e Soraia Chaves."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "122198"
+  },
+  "Anma To Onna|1938": {
+    "lbxd": {
+      "rating": 3.76,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/6/3/0/8/76308-the-masseurs-and-a-woman-0-500-0-750-crop.jpg?v=abce0fc1b6",
+      "description": "A pair of blind masseurs, an enigmatic city woman, a lonely man and his ill-behaved nephew—The Masseurs and a Woman is made up of crisscrossing miniature studies of love and family at a remote resort in the mountains. With delicate and surprising humor, Hiroshi Shimizu paints a timeless portrait of loneliness and the human need to connect.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Hiroshi Shimizu",
+      "lb_director_slug": "hiroshi-shimizu-2",
+      "lb_year": 1938,
+      "lb_title": "The Masseurs and a Woman",
+      "backdrop": null,
+      "imdb_id": "tt0426900",
+      "tmdb_id": "91094"
+    },
+    "omdb": {
+      "Title": "Anma to onna",
+      "Year": "1938",
+      "Rated": "N/A",
+      "Released": "07 Jul 1938",
+      "Runtime": "66 min",
+      "Genre": "Drama",
+      "Director": "Hiroshi Shimizu",
+      "Writer": "Hiroshi Shimizu",
+      "Actors": "Mieko Takamine, Shin Tokudaiji, Shin'ichi Himori",
+      "Plot": "Two blind masseurs travel to a mountain retreat. One of them falls for a visiting lady from Tokyo and investigates a series of thefts.",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BM2IwZmUyNTktMTU5OC00NzNhLThlYTMtYWI1NjVjNDZkODEyXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.1/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.1",
+      "imdbVotes": "833",
+      "imdbID": "tt0426900",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "91094"
   }
 }
