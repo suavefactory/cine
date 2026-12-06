@@ -108539,7 +108539,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "117971",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "I've Always Loved You|1946": {
     "lbxd": {
@@ -108954,6 +108954,95 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "91094",
-    "wiki_tries": 2
+    "wiki_tries": 3
+  },
+  "Cinema Fora da Câmara|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Singin' in The Rain|1952": {
+    "lbxd": {
+      "rating": 4.35,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/xc/8e/3x/nt/nUP6Kna8oiUl2VNbEQ4BJhTcpO8-0-500-0-750-crop.jpg?v=2c7de99ac3",
+      "description": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Stanley Donen",
+      "lb_director_slug": "stanley-donen",
+      "lb_year": 1952,
+      "lb_title": "Singin' in the Rain",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/8l/xx/8i/v5/singin-in-the-rain-1920-1920-1080-1080-crop-000000.jpg?v=777530184a",
+      "imdb_id": "tt0045152",
+      "tmdb_id": "872"
+    },
+    "omdb": {
+      "Title": "Singin' in the Rain",
+      "Year": "1952",
+      "Rated": "G",
+      "Released": "10 Apr 1952",
+      "Runtime": "103 min",
+      "Genre": "Comedy, Musical, Romance",
+      "Director": "Stanley Donen, Gene Kelly",
+      "Writer": "Betty Comden, Adolph Green",
+      "Actors": "Gene Kelly, Donald O&apos;Connor, Debbie Reynolds",
+      "Plot": "When Hollywood's silent era gives way to talkies, a dashing screen idol and a gifted newcomer navigate romance, rivalry, and the comic chaos of reinventing the movies.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "Nominated for 2 Oscars. 11 wins & 11 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMGQzZDFjZWUtZDU4ZS00ZjM3LTgyYmItYjA3YmIwYzRkZWY3XkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.3/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "100%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "99/100"
+        }
+      ],
+      "Metascore": "99",
+      "imdbRating": "8.3",
+      "imdbVotes": "286,430",
+      "imdbID": "tt0045152",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$1,884,537",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Singin' in the Rain",
+      "imdb_id": "tt0045152",
+      "extract_pt": "Singin' in the Rain (no Brasil, Cantando na Chuva e em Portugal, Serenata à Chuva) é um filme estadunidense do gênero comédia musical, estreado em 1952, dirigido e coreografado por Gene Kelly e Stanley Donen e estrelada por Kelly, Donald O'Connor e Debbie Reynolds. A história do filme retrata o ambiente dos anos 1920s em Hollywood na transição do cinema mudo para o cinema falado.\nO filme ocupa a primeira colocação na Lista dos 25 Maiores Musicais Americanos de todos os tempos, idealizada pelo American Film Institute (AFI) e divulgada em 2006.\nO filme foi um sucesso modesto quando lançado pela primeira vez, com a vitória de O'Connor Melhor como \"melhor ator\" no Globo de Ouro e de Comden e Green no Writers Guild of America, sendo os únicos grandes reconhecimentos."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      39.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/8l/xx/8i/v5/singin-in-the-rain-1920-1920-1080-1080-crop-000000.jpg?v=777530184a"
+    ],
+    "tmdb_id": "872"
+  },
+  "The Song of Love|1923": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }
