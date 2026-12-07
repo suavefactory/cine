@@ -109044,5 +109044,78 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null
+  },
+  "OS CHRISTOPHERS|None": {
+    "lbxd": {
+      "rating": 3.52,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/8/4/1283684-the-christophers-0-500-0-750-crop.jpg?v=4269379fb4",
+      "description": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "country": "UK",
+      "lb_director": "Steven Soderbergh",
+      "lb_director_slug": "steven-soderbergh",
+      "lb_year": 2025,
+      "lb_title": "The Christophers",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77",
+      "imdb_id": "tt34966562",
+      "tmdb_id": "1400357"
+    },
+    "omdb": {
+      "Title": "The Christophers",
+      "Year": "2026",
+      "Rated": "R",
+      "Released": "15 May 2026",
+      "Runtime": "100 min",
+      "Genre": "Comedy, Drama",
+      "Director": "Steven Soderbergh",
+      "Writer": "Ed Solomon",
+      "Actors": "Michaela Coel, Ian McKellen, Jessica Gunning",
+      "Plot": "The children of a once famous artist hire a forger to complete some unfinished, long ago abandoned canvases so they'll have an inheritance when he dies.",
+      "Language": "English",
+      "Country": "United Kingdom, United States",
+      "Awards": "1 win & 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMDY1YjgyOTAtYjRlNS00NmE4LWE2YTgtZDcxNTBhZGVmMGVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.8/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "95%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "79/100"
+        }
+      ],
+      "Metascore": "79",
+      "imdbRating": "6.8",
+      "imdbVotes": "6,624",
+      "imdbID": "tt34966562",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$1,807,376",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Contagion (2011 film)",
+      "imdb_id": "tt1598778",
+      "extract_pt": "Contagion (bra/prt: Contágio) é um filme estadunidense de 2011 dirigido por Steven Soderbergh e protagonizado por Matt Damon, Jude Law, Kate Winslet, Laurence Fishburne, Marion Cotillard, Gwyneth Paltrow, Bryan Cranston, Jennifer Ehle e Sanaa Lathan. Seu enredo trata da propagação de um vírus transmitido por fômites e das tentativas de pesquisadores, médicos e funcionários de saúde pública para identificar e conter a doença, da consequente perda de ordem social com o avanço da pandemia e a introdução de uma vacina para impedir sua propagação. Como outros filmes de Soderbergh, o espectador acompanha várias tramas interativas que se entrelaçam e complementam.\nApós trabalharem juntos em The Informant!, Soderbergh e o roteirista Scott Z. Burns discutiram um filme que descreve a rápida disseminação de um vírus, inspirado por eventos como o surto de SARS de 2002-2004 e a pandemia de gripe A de 2009."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      18.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77"
+    ],
+    "tmdb_id": "1400357"
   }
 }
