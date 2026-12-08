@@ -109186,7 +109186,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77"
     ],
     "tmdb_id": "1400357",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Nugget Jim's Partner | The Gun Woman|None": {
     "lbxd": null,
@@ -109249,7 +109249,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "84671"
+    "tmdb_id": "84671",
+    "wiki_tries": 1
   },
   "A Vira Páginas|2026": {
     "lbxd": {
@@ -109425,6 +109426,57 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1678761"
+    "tmdb_id": "1678761",
+    "wiki_tries": 1
+  },
+  "Rio Infinito|2025": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/5/2/1/1440521-infinity-river-0-500-0-750-crop.jpg?v=738e2e46e1",
+      "description": "Thousands of workers take the ferry across Lisbon’s Tagus River every day. They’re commuters just like those you see everywhere in buses, trains and subways. In the ceaseless flow of humanity they disappear anonymously into the crowd. This film is Gonçalo Pina’s cinematic tribute to these “invisibles.”",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "Portugal",
+      "lb_director": "Gonçalo Pina",
+      "lb_director_slug": "goncalo-pina",
+      "lb_year": 2025,
+      "lb_title": "Infinity River",
+      "backdrop": null,
+      "imdb_id": "tt38493310",
+      "tmdb_id": "1567971"
+    },
+    "omdb": {
+      "Title": "Infinity River",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "23 min",
+      "Genre": "Documentary, Short",
+      "Director": "Gonçalo Pina",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "N/A",
+      "Language": "N/A",
+      "Country": "Portugal",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMmJjMTQwYzAtMTliOC00Y2ExLWEyMDYtNGQ5ODFjZTc5NWYxXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt38493310",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1567971"
   }
 }
