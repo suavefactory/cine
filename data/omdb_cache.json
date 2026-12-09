@@ -2086,7 +2086,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Autumn Sonata",
+      "imdb_id": "tt0077711",
+      "extract_pt": "Höstsonaten (bra/prt: Sonata de Outono) é um filme coproduzido pela Suécia, Alemanha Ocidental e França em 1978, um drama dirigido por Ingmar Bergman.\nSonata de Outono foi o último filme de Bergman para a exibição em cinemas; todos os seus filmes feitos posteriormente, mesmo aqueles apresentados nos cinemas, foram produções televisivas."
+    },
     "cinema": {
       "original_title": "Höstsonaten",
       "plot_pt": "Charlotte Andergast, uma bem sucedida pianista de concerto, acaba de perder Leonardo, o homem com quem vivia há muitos anos. A filha Eva, que está casada há alguns anos com um clérigo e vive numa pequena cidade da Noruega, pede à mãe para a visitar. Durante alguns dias, as duas mulheres confrontam-se, numa longa e dolorosa experiência.",
@@ -2111,7 +2115,8 @@
       "https://medeiafilmes.com/uploads/library/large_autumn_sonata_blu-ray_x03.jpg",
       "https://medeiafilmes.com/uploads/library/autumn_sonata_005.jpg"
     ],
-    "tmdb_id": "12761"
+    "tmdb_id": "12761",
+    "wiki_tries": 1
   },
   "Os Pássaros|1963": {
     "lbxd": {
@@ -2269,7 +2274,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Winter Light",
+      "imdb_id": "tt0057358",
+      "extract_pt": "Nattvardsgästerna (Os comungantes / Luz de Inverno) é um filme sueco de 1963 escrito e dirigido por Ingmar Bergman. O filme acompanha Tomas Ericsson, pastor duma pequena igreja rural sueca, enquanto ele lida com uma crise existencial e o seu cristianismo.\n\nEste filme é o segundo numa série tematicamente relacionada, seguindo Såsom i en spegel e seguido por Tystnaden, os quais por vezes são considerados uma trilogia. A produção de Nattvardsgästerna foi documentada no filme Ingmar Bergman gör en film (inglês: Ingmar Bergman Makes a Movie) do diretor sueco Vilgot Sjöman."
+    },
     "cinema": {
       "original_title": "Nattvardsgästerna",
       "plot_pt": "O padre de uma pequena cidade cumpre as suas tarefas mecanicamente perante uma congregação diminuta. Quando é convidado a assistir um paroquiano perturbado, o padre percebe que não tem nada para oferecer para além da sua própria incerteza.",
@@ -2294,7 +2303,8 @@
       "https://medeiafilmes.com/uploads/library/luz-de-inverno_3.jpeg",
       "https://medeiafilmes.com/uploads/library/luz-de-inverno_4.jpeg"
     ],
-    "tmdb_id": "29455"
+    "tmdb_id": "29455",
+    "wiki_tries": 1
   },
   "A Janela Indiscreta|1954": {
     "lbxd": {
@@ -3271,7 +3281,8 @@
       "https://medeiafilmes.com/uploads/library/enf_photo4.jpg",
       "https://medeiafilmes.com/uploads/library/enf_photo9.jpg"
     ],
-    "tmdb_id": "31442"
+    "tmdb_id": "31442",
+    "wiki_tries": 1
   },
   "Uma Luz nas Trevas|1948": {
     "lbxd": {
@@ -21640,7 +21651,8 @@
       "https://medeiafilmes.com/uploads/library/large_killing_of_a_chinese_bookie_coast_blu-ray_s05.jpg",
       "https://medeiafilmes.com/uploads/library/large_killing_of_a_chinese_bookie_coast_blu-ray_s04.jpg"
     ],
-    "tmdb_id": "32040"
+    "tmdb_id": "32040",
+    "wiki_tries": 1
   },
   "Minnie and Moskowitz – Tempo de amar|1971": {
     "lbxd": {
@@ -30770,7 +30782,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Eraserhead",
+      "imdb_id": "tt0074486",
+      "extract_pt": "Eraserhead (Em Portugal: No Céu Tudo é Perfeito) é um filme estadunidense de 1977, dirigido e escrito por David Lynch. Gravado em preto e branco, o terror surrealista foi o primeiro longa-metragem de Lynch, o qual foi produzido com o apoio da American Film Institute (AFI) no período em que o diretor estudava na instituição. Estrelado por Jack Nance, Charlotte Stewart, Jeanne Bates, Judith Anna Roberts, Laurel Near e Jack Fisk, conta a história de Henry Spencer, o qual é responsável por cuidar de seu filho deformado em meio a uma sequência de sonhos e alucinações.\nEraserhead demorou muito tempo na filmagem devido à dificuldade em financiar o filme, entretanto doações de Jack Fisk e sua esposa Sissy Spacek mantiveram a produção à tona."
+    },
     "cinema": {
       "original_title": "Eraserhead",
       "plot_pt": "Henry vive numa cidade industrial, num cenário apocalíptico e fantasmagórico. A sua namorada, Mary X, convida-o, um dia, para jantar em casa dos pais e aí Henry descobre que ela deu à luz uma criança mutante. Depois de um casamento forçado, Mary X muda-se para o apartamento de Henry, mas acaba por abandoná-lo, a ele e à estranha criatura mutante que chora insistentemente durante a noite.",
@@ -30795,7 +30811,8 @@
       "https://medeiafilmes.com/uploads/library/mv5bmtk3odmxodqynl5bml5banbnxkftztgwntq5ndg5mdi_v1_fmjpg_ux2000.jpg",
       "https://a.ltrbxd.com/resized/sm/upload/1q/in/e6/1h/eraserhead-1920-1920-1080-1080-crop-000000.jpg?v=ba613fde8b"
     ],
-    "tmdb_id": "985"
+    "tmdb_id": "985",
+    "wiki_tries": 1
   },
   "​Twin Peaks: Os Últimos Sete Dias de Laura Palmer|1992": {
     "lbxd": {
@@ -30856,7 +30873,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Twin Peaks: Fire Walk with Me",
+      "imdb_id": "tt0105665",
+      "extract_pt": "Twin Peaks: Fire Walk with Me (Brasil: Twin Peaks - Os Últimos Dias de Laura Palmer / Portugal: Twin Peaks - Os Últimos Sete Dias de Laura Palmer) é um filme franco-americano de 1992 do gênero terror psicológico escrito e dirigido por David Lynch e coescrito por Robert Engels. É uma prequela da série de televisão Twin Peaks. Começa com a investigação do FBI sobre o assassinato de Teresa Banks (Pamela Gidley) antes de passar para os últimos sete dias da vida de Laura Palmer (Sheryl Lee), uma estudante popular, porém problemática, do ensino médio na cidade fictícia de Twin Peaks, Washington. O assassinato de Palmer era o fio condutor da trama da série de TV.\nAprovado logo após o cancelamento da série de TV, Fire Walk with Me teve um tom muito mais sombrio do que a série de TV e não abordou muitas das narrativas inacabadas da segunda temporada, incluindo seu final de suspense."
+    },
     "cinema": {
       "original_title": "Twin Peaks: Fire Walk with Me",
       "plot_pt": "Uma cidade pequena e tranquila situada num vale. População: 51.201. Uma morte misteriosa e um inquérito como uma charada. Um diário mantido em segredo, um pacto, um outro eu malévolo e um anel. Sonhos, alucinações, pressentimentos. Histórias de amor efémeras, uma cantora a destilar lembranças de um tempo passado. Um quarto vermelho, linhas brancas e uma adolescente que acaba de incendiar a sua vida? Este é o mundo de Twin Peaks: Fire Walk With Me.",
@@ -30880,7 +30901,8 @@
       "https://medeiafilmes.com/uploads/library/7c4031aa-firewalkwithme3.jpeg",
       "https://a.ltrbxd.com/resized/sm/upload/cb/kc/9q/tm/g5G19q0xgkzWEvfcGo1KcL8nQOk-1920-1920-1080-1080-crop-000000.jpg?v=c77496f3f2"
     ],
-    "tmdb_id": "1923"
+    "tmdb_id": "1923",
+    "wiki_tries": 1
   },
   "Uma História Simples|1999": {
     "lbxd": null,
@@ -30944,7 +30966,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Elephant Man (1980 film)",
+      "imdb_id": "tt0080678",
+      "extract_pt": "O Homem Elefante (em inglês:  The Elephant Man) é um filme britano-estadunidense de 1980, do gênero drama histórico-biográfico, dirigido por David Lynch, com roteiro de Christopher De Vore, Eric Bergren e do próprio Lynch baseado nos livros The Elephant Man and Other Reminiscences, de Frederick Treves (médico que tratou de Merrick), e The Elephant Man: A Study in Human Dignity, do antropólogo Ashley Montagu, por sua vez inspirados na história real de Joseph Merrick (que no filme é chamado de John Merrick), cuja doença deformou 90% de seu corpo e que viveu no final do século XIX em Londres.\nO filme foi estrelado por John Hurt, Anthony Hopkins, Anne Bancroft, John Gielgud, Wendy Hiller, Michael Elphick, Hannah Gordon e Freddie Jones. Foi produzido por Jonathan Sanger e Mel Brooks, sendo que o segundo foi intencionalmente deixado de fora dos créditos iniciais para se evitar que o público pensasse que o filme fosse uma comédia, uma vez que Brooks é mais conhecido por trabalhar nesse gênero.\nThe Elephant Man foi um sucesso crítico e comercial, recebendo oito indicações ao Óscar, incluindo Melhor Filme, Melhor Diretor, Melhor Roteiro Adaptado e Melhor Ator, mas não venceu nenhum."
+    },
     "cinema": {
       "original_title": "The Elephant Man",
       "plot_pt": "Esta é a história de um brilhante jovem cirurgião, que encontra num circo vitoriano um homem tão horrivelmente deformado que é condenado a uma vida de degradação como uma aberração. Trata-se de John Merrick, conhecido pelo público dos circos de todo o país como “O Homem Elefante”. Embora Merrick não possa ser curado, Treves luta para o salvar da sua decadência e oferecer-lhe uma vida de dignidade e conforto…",
@@ -30969,7 +30995,8 @@
       "https://medeiafilmes.com/uploads/library/f2f6d9d8-the-elephant-man-screen-grab-restored-version-4k-16619x7150-cap005-restoration-4k.jpg",
       "https://medeiafilmes.com/uploads/library/2fb3c93f-the-elephant-man-screen-grab-restored-version-4k-16715x7150-cap018-restoration-4k.jpg"
     ],
-    "tmdb_id": "1955"
+    "tmdb_id": "1955",
+    "wiki_tries": 1
   },
   "UM POETA|None": {
     "lbxd": null,
@@ -109995,7 +110022,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "115596"
+    "tmdb_id": "115596",
+    "wiki_tries": 1
   },
   "Peixe Lua|2000": {
     "lbxd": {
@@ -110150,7 +110178,8 @@
       "https://medeiafilmes.com/uploads/library/20240513114804_rhj9suizmhz92yz7004n.jpg",
       "https://a.ltrbxd.com/resized/sm/upload/sq/cv/5u/85/rDXrXDCH5BgNu9IDwKkIT69rVES-1920-1920-1080-1080-crop-000000.jpg?v=17a97b1968"
     ],
-    "tmdb_id": "1275245"
+    "tmdb_id": "1275245",
+    "wiki_tries": 1
   },
   "Stromboli|1950": {
     "lbxd": {
@@ -110216,7 +110245,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "4173"
+    "tmdb_id": "4173",
+    "wiki_tries": 1
   },
   "A Casa Encantada|1945": {
     "lbxd": {
@@ -110277,7 +110307,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Spellbound (1945 film)",
+      "imdb_id": "tt0038109",
+      "extract_pt": "Spellbound (bra: Quando Fala o Coração; prt: A Casa Encantada) é um filme estadunidense de 1945, do gênero suspense, dirigido por Alfred Hitchcock."
+    },
     "cinema": {
       "original_title": "Spellbound",
       "plot_pt": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
@@ -110292,7 +110326,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/60/2w/wu/32/spellbound-1920-1920-1080-1080-crop-000000.jpg?v=bf25137801"
     ],
-    "tmdb_id": "4174"
+    "tmdb_id": "4174",
+    "wiki_tries": 1
   },
   "The Grand Budapest Hotel|2014": {
     "lbxd": {
@@ -110352,7 +110387,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Grand Budapest Hotel",
+      "imdb_id": "tt2278388",
+      "extract_pt": "The Grand Budapest Hotel (bra: O Grande Hotel Budapeste; prt: Grand Budapest Hotel) é um filme teuto-americano de 2014, do gênero Comédia dramática, dirigido por Wes Anderson com roteiro dele e Hugo Guinness, baseado em textos de Stefan Zweig."
+    },
     "cinema": {
       "original_title": "The Grand Budapest Hotel",
       "plot_pt": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
@@ -110368,7 +110407,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/iz/zi/e3/3y/45AFDE44-4A07-4ADC-92B3-702BABCBBC05-1920-1920-1080-1080-crop-000000.jpg?v=26cded064b"
     ],
-    "tmdb_id": "120467"
+    "tmdb_id": "120467",
+    "wiki_tries": 1
   },
   "Casablanca|1942": {
     "lbxd": {
@@ -110428,7 +110468,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Casablanca (film)",
+      "imdb_id": "tt0034583",
+      "extract_pt": "Casablanca (bra/prt: Casablanca) é um filme de drama romântico estadunidense de 1942 dirigido por Michael Curtiz e estrelado por Humphrey Bogart, Ingrid Bergman e Paul Henreid. Filmado e ambientado durante a Segunda Guerra Mundial, o longa-metragem foca em um expatriado americano (Bogart) que deve escolher entre seu amor por uma mulher (Bergman) e ajudar seu marido (Henreid), um líder da resistência checoslovaca, a escapar da cidade de Casablanca que é controlada por Vichy para continuar sua luta contra os nazistas. O roteiro é baseado em Everybody Comes to Rick's, uma peça teatral não lançada de Murray Burnett e Joan Alison. O elenco de apoio conta com Claude Rains, Conrad Veidt, Sydney Greenstreet, Peter Lorre e Dooley Wilson."
+    },
     "cinema": {
       "original_title": "Casablanca",
       "plot_pt": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
@@ -110444,7 +110488,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/n5/my/ok/gp/casablanca-1920-1920-1080-1080-crop-000000.jpg?v=4292711d08"
     ],
-    "tmdb_id": "289"
+    "tmdb_id": "289",
+    "wiki_tries": 1
   },
   "Veludo Azul|1986": {
     "lbxd": {
@@ -110505,7 +110550,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Blue Velvet (film)",
+      "imdb_id": "tt0090756",
+      "extract_pt": "Veludo Azul (em inglês: Blue Velvet) é um filme de suspense e mistério neo-noir de 1986, dirigido e escrito por David Lynch. Estrelado por Kyle MacLachlan, Isabella Rossellini, Dennis Hopper e Laura Dern, leva o nome da canção de 1951 com o mesmo nome, interpretada por Bobby Vinton. A obra segue um jovem estudante universitário que, voltando para casa para visitar seu pai doente, descobre uma orelha humana decepada em um campo, que, por sua vez, o leva a descobrir uma vasta conspiração criminosa e a iniciar um relacionamento romântico com uma problemática cantora de boate.\nO roteiro de Blue Velvet foi divulgado várias vezes no final dos anos 1970 e início dos anos 1980, com vários grandes estúdios recusando-o devido ao seu forte conteúdo sexual e violento.  Após o fracasso de seu filme Dune (1984), Lynch fez tentativas de desenvolver uma \"história mais pessoal\", um tanto característica do estilo surrealista exibido em seu primeiro filme Eraserhead (1977)."
+    },
     "cinema": {
       "original_title": "Blue Velvet",
       "plot_pt": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o corpo ao qual pertence. A chave do mistério é Dorothy Vallen (Isabella Rosselini), cantora num clube nocturno. O marido e filho foram raptados pelo demoníaco Frank Booth (Dennis Hopper), que atormenta sexualmente a cantora em troca da segurança da família. É um filme brutal que não evita a exposição dos mais variados tabus: sadismo, perversões, fetichismo, violência e abuso de drogas, que se balançam com a inocência dos dois jovens.",
@@ -110516,7 +110565,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "793"
+    "tmdb_id": "793",
+    "wiki_tries": 1
   },
   "Guerra e Paz|1956": {
     "lbxd": {
@@ -110574,7 +110624,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "War and Peace (1956 film)",
+      "imdb_id": "tt0049934",
+      "extract_pt": "War and Peace (prt/bra: Guerra e Paz) é um filme ítalo-estadunidense de 1956, dos gêneros guerra, drama e ficção histórica, dirigido por King Vidor e escrito por Bridget Boland, Mario Camerini, Ennio De Concini, Gian Gaspare Napolitano, Ivo Perilli, Mario Soldati e Robert Westerby baseado no romance de 1869 de Liev Tolstói de mesmo nome. O filme, lançado pela Paramount Pictures, foi produzido por Dino De Laurentiis e Carlo Ponti com uma trilha sonora de Nino Rota e cinematografia de Jack Cardiff.\nO filme é estrelado por Audrey Hepburn, Henry Fonda e Mel Ferrer, juntamente com Vittorio Gassman, Herbert Lom, John Mills e Anita Ekberg. Recebeu indicações ao Oscar de Melhor Diretor (King Vidor), Melhor Fotografia (Jack Cardiff) e Melhor Figurino (Maria De Matteis)."
+    },
     "cinema": {
       "original_title": "War and Peace",
       "plot_pt": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
@@ -110589,7 +110643,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/gu/wi/sh/ew/war-and-peace-1920-1920-1080-1080-crop-000000.jpg?v=a68e84dc86"
     ],
-    "tmdb_id": "11706"
+    "tmdb_id": "11706",
+    "wiki_tries": 1
   },
   "A Dama de Xangai|1947": {
     "lbxd": {
@@ -110647,7 +110702,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Lady from Shanghai",
+      "imdb_id": "tt0040525",
+      "extract_pt": "The Lady from Shanghai (bra: A Dama de Shanghai; prt: A Dama de Xangai) é um filme estadunidense de 1948, do gênero policial em estilo de filme noir, dirigido por Orson Welles. O roteiro é baseado na obra If I Die Before I Wake, de Sherwood King."
+    },
     "cinema": {
       "original_title": "The Lady from Shanghai",
       "plot_pt": "“O filme que mais me influenciou foi A Dama de Xangai.” – J-LG",
@@ -110662,7 +110721,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/0s/u4/j8/ms/the-lady-from-shanghai-1920-1920-1080-1080-crop-000000.jpg?v=d3f1a9e142"
     ],
-    "tmdb_id": "3766"
+    "tmdb_id": "3766",
+    "wiki_tries": 1
   },
   "Helena e os Homens|1956": {
     "lbxd": {
@@ -110743,7 +110803,8 @@
       "https://medeiafilmes.com/uploads/library/elena-et-les-hommes-dvd.jpg",
       "https://a.ltrbxd.com/resized/sm/upload/3b/o5/je/3g/elena-1920-1920-1080-1080-crop-000000.jpg?v=06ad3f6d0d"
     ],
-    "tmdb_id": "53156"
+    "tmdb_id": "53156",
+    "wiki_tries": 1
   },
   "A Vida de Adèle: Capítulos 1 e 2|2013": {
     "lbxd": {
@@ -110764,7 +110825,11 @@
       "tmdb_id": "152584"
     },
     "omdb": null,
-    "wiki": null,
+    "wiki": {
+      "title_en": "Blue Is the Warmest Colour",
+      "imdb_id": "tt2278871",
+      "extract_pt": "La vie d'Adèle - Chapitres 1 & 2 (prt: A Vida de Adèle; bra: Azul É a Cor Mais Quente) é um filme francês de drama coming of age, dirigido, co-escrito e co-produzido por Abdellatif Kechiche, estrelado por Adèle Exarchopoulos e Léa Seydoux. É baseado no romance gráfico Le bleu est une couleur chaude de Julie Maroh. O filme gira em torno de Adèle (Exarchopoulos), uma adolescente francesa que descobre amor e liberdade quando conhece uma aspirante a pintora de cabelo azul (Seydoux). O filme segue a relação de anos delas, ao longo do ensino médio de Adèle, a sua vida adulta precoce e carreira como professora de escola."
+    },
     "cinema": {
       "original_title": "La vie d'Adèle - Chapitres 1 et 2",
       "plot_pt": "Aos 15 anos, Adèle nem sequer questiona este facto: uma rapariga namora com rapazes. A vida dela vai dar uma volta quando conhece Emma, uma rapariga jovem e de cabelo azul, que lhe vai permitir descobrir o desejo e afirmar-se como mulher, e como adulta. Adèle cresce, procura-se a si mesma, perde-se e eventualmente reencontra-se...",
@@ -110786,7 +110851,8 @@
       "https://medeiafilmes.com/uploads/library/lva_photo_hd_24.jpg",
       "https://medeiafilmes.com/uploads/library/lva_photo_hd_20.jpg"
     ],
-    "tmdb_id": "152584"
+    "tmdb_id": "152584",
+    "wiki_tries": 1
   },
   "Tempo Suspenso|2024": {
     "lbxd": {
@@ -110833,7 +110899,8 @@
       "https://medeiafilmes.com/uploads/library/hors_du_temps-4.jpg",
       "https://medeiafilmes.com/uploads/library/hors_du_temps-5.jpg"
     ],
-    "tmdb_id": "1119625"
+    "tmdb_id": "1119625",
+    "wiki_tries": 1
   },
   "Um Crime no Expresso do Oriente|1974": {
     "lbxd": {
@@ -110894,7 +110961,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Murder on the Orient Express (1974 film)",
+      "imdb_id": "tt0071877",
+      "extract_pt": "Murder on the Orient Express é um filme britânico de 1974, dos gêneros suspense e policial, realizado por Sidney Lumet. O roteiro ou guião foi baseado no livro Murder on the Orient Express, de Agatha Christie, publicado em 1934. Em 2001 foi feita uma versão para a televisão de mesmo nome'."
+    },
     "cinema": {
       "original_title": "Murder on the Orient Express",
       "plot_pt": "O sumptuoso Expresso do Oriente atravessa a Europa com um grupo de passageiros composto por aristocratas, burgueses e diplomatas. Entre os viajantes encontra-se o astuto detective belga Hercule Poirot, chamado a resolver o assassinato de um empresário americano a bordo do comboio.",
@@ -110909,7 +110980,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/4q/ht/mr/29/murder-on-orient-express-1920-1920-1080-1080-crop-000000.jpg?v=57009ca625"
     ],
-    "tmdb_id": "4176"
+    "tmdb_id": "4176",
+    "wiki_tries": 1
   },
   "Relatório Confidencial|1955": {
     "lbxd": {
@@ -110940,7 +111012,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "44026"
+    "tmdb_id": "44026",
+    "wiki_tries": 1
   },
   "Espectadores!|2024": {
     "lbxd": {
@@ -110985,7 +111058,8 @@
       "https://medeiafilmes.com/uploads/library/spectateurs-3-scaled.jpg",
       "https://medeiafilmes.com/uploads/library/spectateurs-4-scaled.jpg"
     ],
-    "tmdb_id": "1084808"
+    "tmdb_id": "1084808",
+    "wiki_tries": 1
   },
   "A Vida é um Jogo|1961": {
     "lbxd": {
@@ -111045,7 +111119,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Hustler",
+      "imdb_id": "tt0054997",
+      "extract_pt": "The Hustler (bra: Desafio à Corrupção; prt: A Vida É um Jogo) é um filme estadunidense de 1961, do gênero drama romântico, dirigido por Robert Rossen, com roteiro dele e de Sidney Carroll baseado em romance The Hustler, de Walter Tevis e estrelado por Paul Newman.\nEm 1986, Newman voltaria ao papel de Eddie Felson no filme The Color of Money, de Martin Scorsese, com roteiro escrito em continuidade a The Hustler."
+    },
     "cinema": {
       "original_title": "The Hustler",
       "plot_pt": "Um dos mais celebrados papéis de Paul Newman, como Eddie Felson, talentoso jogador de snooker, e uma das obras-primas de Robert Rossen, The Hustler, filmado num fabuloso CinemaScope, é uma meditação sombria sobre o êxito e o fracasso, com um olhar humanista sobre pessoas “anormais” que têm algo de extraordinário.",
@@ -111056,7 +111134,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "990"
+    "tmdb_id": "990",
+    "wiki_tries": 1
   },
   "A Mosca|1986": {
     "lbxd": {
@@ -111116,7 +111195,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Fly (1986 film)",
+      "imdb_id": "tt0091064",
+      "extract_pt": "A Mosca (em inglês:  The Fly) é um filme estadunidense de 1986, dos gêneros terror e ficção científica, dirigido por David Cronenberg. Produzido pela Brooksfilms e distribuído pela 20th Century Fox, o filme é estrelado por Jeff Goldblum, Geena Davis e John Getz. Vagamente baseado no conto \"The Fly\" de George Langelaan, publicado em 1957, o filme conta a história de um cientista excêntrico que, depois que um de seus experimentos dá errado, lentamente se transforma em uma criatura híbrida. Sua trilha sonora foi composta por Howard Shore e os efeitos de maquiagem foram criados por Chris Walas, junto com o maquiador Stephan Dupuis."
+    },
     "cinema": {
       "original_title": "The Fly",
       "plot_pt": "Um cientista à beira de uma descoberta importante transforma-se numa mosca numa experiência que corre mal.",
@@ -111126,7 +111209,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "9426"
+    "tmdb_id": "9426",
+    "wiki_tries": 1
   },
   "Lilith e o Seu Destino|1964": {
     "lbxd": {
@@ -111208,7 +111292,8 @@
       "https://medeiafilmes.com/uploads/library/image-w12803.jpg",
       "https://medeiafilmes.com/uploads/library/lilith_2141-17.jpg"
     ],
-    "tmdb_id": "60437"
+    "tmdb_id": "60437",
+    "wiki_tries": 1
   },
   "Sacanas Sem Lei|2009": {
     "lbxd": {
@@ -111269,7 +111354,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Inglourious Basterds",
+      "imdb_id": "tt0361748",
+      "extract_pt": "Inglourious Basterds (bra: Bastardos Inglórios; prt: Sacanas sem Lei) é um filme teuto-americano de 2009, dirigido por Quentin Tarantino, e estrelado por Brad Pitt, Christoph Waltz, Mélanie Laurent e Diane Kruger. O filme conta a história de dois planos para assassinar os líderes políticos da Alemanha nazista, um planejado por uma jovem francesa judia proprietária de cinema (Laurent), e o outro por um grupo de soldados judeus aliados liderados pelo tenente Aldo Raine (Pitt)."
+    },
     "cinema": {
       "original_title": "Inglourious Basterds",
       "plot_pt": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de Shosanna (Mélanie Laurent), uma rapariga judia sobrevivente ao massacre da sua família que acaba em Paris, a gerir um cinema durante a ocupação dos alemães. Nessa sala de cinema, durante a grande estreia de \"O Orgulho da Nação\", um filme de propaganda nazi, em que o próprio Hitler e os principais líderes tinham previsto marcar presença, o grupo dos Sacanas e Shosanna cruzam-se com um objectivo comum: a destruição do III Reich.",
@@ -111284,7 +111373,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/3k/ei/4w/1h/inglourious-basterds-1920-1920-1080-1080-crop-000000.jpg?v=8d8456f504"
     ],
-    "tmdb_id": "16869"
+    "tmdb_id": "16869",
+    "wiki_tries": 1
   },
   "Irmãos Inseparáveis|1988": {
     "lbxd": {
@@ -111344,7 +111434,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Dead Ringers (film)",
+      "imdb_id": "tt0094964",
+      "extract_pt": "Dead Ringers (bra: Gêmeos - Mórbida Semelhança; prt: Irmãos Inseparáveis) é um filme canado-estadunidense de 1988, dos gêneros drama, terror e suspense, dirigido por David Cronenberg."
+    },
     "cinema": {
       "original_title": "Dead Ringers",
       "plot_pt": "Um thriller psicológico sobre a vida bizarra de dois gémeos, Beverly e Elliot Mantle, ambos ginecologista conceituados, que partilham tudo, incluindo os casos amorosos, e que enlouquecem depois de se terem apaixonado pela mesma mulher.\n\r\n\r\nIrmãos Inseparáveis é considerado por muitos como a obra-prima de David Cronenberg, e foi um verdadeiro caso de sucesso na sua filmografia, para o qual terão certamente contribuído a impressionante actuação de Jeremy Irons encarnando os dois gémeos e uma fotografia soberba de Peter Suschitzky.",
@@ -111360,7 +111454,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/ty/x1/1g/85/dead-ringers-1920-1920-1080-1080-crop-000000.jpg?v=bda95fdce1"
     ],
-    "tmdb_id": "9540"
+    "tmdb_id": "9540",
+    "wiki_tries": 1
   },
   "007: Spectre|2015": {
     "lbxd": {
@@ -111421,7 +111516,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Spectre (2015 film)",
+      "imdb_id": "tt2379713",
+      "extract_pt": "Spectre (bra: 007 contra Spectre; prt: 007 Spectre) é um filme britânico de ação e aventura, o vigésimo quarto da franquia cinematográfica de James Bond, produzido pela EON Productions e o quarto estrelando Daniel Craig interpretando o agente secreto 007. Spectre é dirigido por Sam Mendes, o mesmo do predecessor Skyfall, escrito por John Logan, Neal Purvis, Robert Wade e Jez Butterworth, e também tem no elenco Christoph Waltz, Léa Seydoux, Monica Bellucci, Ralph Fiennes, Dave Bautista, Naomie Harris, Ben Whishaw, Rory Kinnear e Andrew Scott. O filme marca o retorno do sindicato do crime Spectre, presente nos primeiros filmes da série com Sean Connery e George Lazenby. Spectre foi lançado em Portugal e no Brasil em 5 de novembro de 2015."
+    },
     "cinema": {
       "original_title": "007: Spectre",
       "plot_pt": "Uma mensagem encriptada desencadeia uma investigação sobre uma misteriosa organização criminosa chamada Spectre. Enquanto M se compromete em manter o MI6 em pleno funcionamento, James Bond tenta encontrar forma de destruir a ameaça da Spectre.",
@@ -111436,7 +111535,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/4z/9s/1i/7o/spectre-2015-1920-1920-1080-1080-crop-000000.jpg?v=22e8eb1f14"
     ],
-    "tmdb_id": "206647"
+    "tmdb_id": "206647",
+    "wiki_tries": 1
   },
   "A Desaparecida|1956": {
     "lbxd": {
@@ -111495,7 +111595,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Searchers",
+      "imdb_id": "tt0049730",
+      "extract_pt": "The Searchers (prt: A Desaparecida; bra: Rastros de Ódio) é um filme Technicolor VistaVision de faroeste americano de 1956, dirigido por John Ford, baseado no romance de mesmo nome de Alan Le May de 1954, e estrelado por John Wayne como um veterano da Guerra Civil Americana de meia idade que passa anos procurando sua sobrinha sequestrada (Natalie Wood), acompanhada por seu sobrinho adotivo (Jeffrey Hunter). O crítico Roger Ebert descreveu o personagem de Wayne, Ethan Edwards, como \"um dos personagens mais convincentes que Ford e Wayne já criaram\".\nO filme foi um sucesso comercial. Desde a sua publicação, passou a ser considerada uma obra-prima e um dos maiores e mais influentes filmes já realizados."
+    },
     "cinema": {
       "original_title": "The Searchers",
       "plot_pt": "Consta que quando o viu, um jovem crítico dos Cahiers, de nome Jean-Luc Godard chorou e disse: “Como posso odiar John Wayne por defender Goldwater [um político conservador] e amá-lo tão ternamente quando de súbito ergue Natalie Wood e a abraça na última bobine?”",
@@ -111516,7 +111620,8 @@
       "https://medeiafilmes.com/uploads/library/iob9mpyquocknbhhjfuazrdlggg-1200-1200-675-675-crop-000000.jpg",
       "https://medeiafilmes.com/uploads/library/the_searchers-455064490-large.jpg"
     ],
-    "tmdb_id": "3114"
+    "tmdb_id": "3114",
+    "wiki_tries": 1
   },
   "Uma História de Violência|2005": {
     "lbxd": {
@@ -111577,7 +111682,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "A History of Violence",
+      "imdb_id": "tt0399146",
+      "extract_pt": "A History of Violence (br: Marcas da Violência / pt: Uma História de Violência) é um filme de ação e suspense policial produzido nos Estados Unidos e Alemanha em 2005, realizado por David Cronenberg e escrito por Josh Olson. Baseado numa história em quadrinhos da DC Comics de mesmo título de John Wagner e Vince Locke. O filme é estrelado por Viggo Mortensen como o proprietário de um diner de uma pequena cidade que é lançado no centro das atenções após enfrentar dois ladrões em legítima defesa, mudando assim sua vida para sempre.\nO filme esteve na competição principal da Palma de Ouro 2005."
+    },
     "cinema": {
       "original_title": "A History of Violence",
       "plot_pt": "\"É uma história muito americana, muito peculiar, situada numa determinada cidade [inventada] mas que tem ressonâncias universais.\" – David Cronenberg",
@@ -111592,7 +111701,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/zx/qa/h7/ci/a-history-of-violence-1920-1920-1080-1080-crop-000000.jpg?v=59630e3041"
     ],
-    "tmdb_id": "59"
+    "tmdb_id": "59",
+    "wiki_tries": 1
   },
   "As Badaladas da Meia-noite|1966": {
     "lbxd": {
@@ -111726,7 +111836,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Dr. Jekyll and Mr. Hyde (1941 film)",
+      "imdb_id": "tt0033553",
+      "extract_pt": "Dr. Jekyll and Mr. Hyde (bra/prt: O Médico e o Monstro) é um filme estadunidense de 1941, do gênero drama de horror, dirigido por Victor Fleming. \nÉ um remake do filme Dr."
+    },
     "cinema": {
       "original_title": "Dr. Jekyll and Mr. Hyde",
       "plot_pt": "Um cientista vive obcecado com a ideia de encontrar uma fórmula que lhe permita isolar os impulsos malignos dos seres humanos. Quando ele consegue, decide ele próprio experimentar a poção que inventou.",
@@ -111741,7 +111855,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/9n/xz/1x/8q/dr-jekyll-and-mr-hyde-1920-1920-1080-1080-crop-000000.jpg?v=2ad06441ce"
     ],
-    "tmdb_id": "3022"
+    "tmdb_id": "3022",
+    "wiki_tries": 1
   },
   "Experiência Alucinante|1983": {
     "lbxd": {
@@ -111802,7 +111917,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Videodrome",
+      "imdb_id": "tt0086541",
+      "extract_pt": "Videodrome (pt: Videodrome - Experiência Alucinante; br: Videodrome - A Síndrome do Vídeo) é um filme de suspense , terror e ficção científica canadense de 1983, realizado por David Cronenberg e estrelando James Woods, Sonja Smits e Debbie Harry.\nDistribuído pela Universal Pictures, Videodrome foi o primeiro filme de Cronenberg a contar com o apoio de um grande estúdio de Hollywood. Com o maior orçamento entre todos os seus filmes até aquele momento, a obra foi um fracasso de bilheteria, arrecadando apenas US$ 2,1 milhões a partir de um orçamento de US$ 5,9 milhões. O filme recebeu elogios pelos efeitos de maquiagem especial, pela direção de Cronenberg, pelas atuações de Woods e Harry, por sua estética \"tecno-surrealista\" e por seus temas enigmáticos de natureza psicossexual."
+    },
     "cinema": {
       "original_title": "Videodrome",
       "plot_pt": "O director de um canal de televisão procura um novo programa que cative mais audiências e descobre uma transmissão clandestina chamada Videodrome, espécie de “snuff movie”, com cenas que misturam o crime, a tortura e o erotismo. Vai então em busca dos seus criadores e vê-se envolvido numa viagem alucinogénia e numa conspiração que implica o uso da televisão como um dispositivo controlador da mente.\n\r\n\r\nÉ um dos filmes de culto do realizador, e Andy Warhol chamava-lhe o Laranja Mecânica dos anos 80.",
@@ -111813,7 +111932,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "837"
+    "tmdb_id": "837",
+    "wiki_tries": 1
   },
   "A História da Minha Mulher|2021": {
     "lbxd": {
@@ -111898,7 +112018,8 @@
       "https://medeiafilmes.com/uploads/library/afelesegemtortenete_standfoto_csatahanna_mozinet1.jpg",
       "https://medeiafilmes.com/uploads/library/the-story-of-my-wife-recensione-film-ildiko-enyedi-lea-seydoux-cannes-74-3.jpg"
     ],
-    "tmdb_id": "574078"
+    "tmdb_id": "574078",
+    "wiki_tries": 1
   },
   "Sob o Signo de Capricórnio|1949": {
     "lbxd": {
@@ -111958,7 +112079,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Under Capricorn",
+      "imdb_id": "tt0042004",
+      "extract_pt": "Under Capricorn (bra/prt: Sob o Signo de Capricórnio) é um filme de 1949 dirigido por Alfred Hitchcock, estrelado por Michael Wilding, Ingrid Bergman, Joseph Cotten, Margaret Leighton e Cecil Parker. O filme é baseado no romance Under Capricorn de Helen Simpson, com o roteiro de James Bridie. Foi adaptado às telas por Hume Cronyn."
+    },
     "cinema": {
       "original_title": "Under Capricorn",
       "plot_pt": "Um jovem cavalheiro vai para a Austrália e reencontra-se com a sua paixão de infância, agora casada, apenas para descobrir que ela se tornou alcoólica e esconde segredos sombrios.",
@@ -111969,7 +112094,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "4175"
+    "tmdb_id": "4175",
+    "wiki_tries": 1
   },
   "Um Coração Selvagem|1990": {
     "lbxd": {
@@ -112030,7 +112156,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Wild at Heart (film)",
+      "imdb_id": "tt0100935",
+      "extract_pt": "Wild at Heart (br: Coração Selvagem; pt: Um Coração Selvagem) é um filme de longa-metragem estadunidense do gênero drama romântico neo-noir, realizado por David Lynch em 1990. O roteiro, escrito pelo próprio diretor, é baseado em novela de Barry Gifford. É estrelado por Nicolas Cage, Laura Dern, Diane Ladd, Willem Dafoe, Harry Dean Stanton e Isabella Rossellini. Tanto o livro quanto o filme giram em torno de Sailor Ripley (Cage) e Lula Pace Fortune (Dern), um jovem casal de Cabo Fear, Carolina do Norte, que fogem de sua mãe dominadora e dos bandidos que ela contrata para matar Sailor."
+    },
     "cinema": {
       "original_title": "Wild at Heart",
       "plot_pt": "Sailor Ripley, um fora-da-lei romântico e a sua apaixonada namorada Lula andam em fuga pelo Estados Unidos, tentando escapar a Marietta, a desequilibrada mãe de Lula, que contrata uma série de criminosos para tentar separar o casal a qualquer custo. Ao longo da sua viagem, os dois amantes vão-se apercebendo de que o mundo pode ser um sítio muito perigoso…",
@@ -112054,7 +112184,8 @@
       "https://medeiafilmes.com/uploads/library/4adsaqg0eioxbqlvovto-2fkzff5kvvrpanhsoeina0.jpg",
       "https://a.ltrbxd.com/resized/sm/upload/gd/iy/82/yl/wild-at-heart-1920-1920-1080-1080-crop-000000.jpg?v=2adb47a86f"
     ],
-    "tmdb_id": "483"
+    "tmdb_id": "483",
+    "wiki_tries": 1
   },
   "O Beco do Paraíso|1978": {
     "lbxd": {
@@ -112114,7 +112245,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Paradise Alley",
+      "imdb_id": "tt0078056",
+      "extract_pt": "Paradise Alley é um filme norte-americano de 1978 dirigido, escrito e estrelado por Sylvester Stallone."
+    },
     "cinema": {
       "original_title": "Paradise Alley",
       "plot_pt": "Três irmãos italo-americanos, a viver nos bairros degradados de Nova Iorque nos anos 40, tentam  impulsionar a carreira de um deles na luta livre, recorrendo aos dotes promocionais de um dos irmãos e aos esquemas fraudulentos de outro para contrariar um empresário sem escrúpulos.",
@@ -112125,7 +112260,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "23916"
+    "tmdb_id": "23916",
+    "wiki_tries": 1
   },
   "Werwulf|2026": {
     "lbxd": {
@@ -112253,7 +112389,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The French Dispatch",
+      "imdb_id": "tt8847712",
+      "extract_pt": "The French Dispatch (bra: A Crônica Francesa; prt: Crónicas de França do Liberty, Kansas Evening Sun) é um filme de comédia dramática estadunidense, escrito e dirigido por Wes Anderson, a partir uma história escrita por Anderson, Roman Coppola, Hugo Guinness e Jason Schwartzman. O longa foca no escritório francês de um jornal fictício do estado americano do Kansas.\nO filme conta com um ensemble cast composto por Benicio del Toro, Adrien Brody, Tilda Swinton, Léa Seydoux, Frances McDormand, Timothée Chalamet, Lyna Khoudri, Jeffrey Wright, Mathieu Amalric, Steve Park, Bill Murray e Owen Wilson. O elenco de apoio do filme apresenta vários colaboradores recorrentes de Wes Anderson, incluindo Liev Schreiber, Edward Norton, Willem Dafoe, Saoirse Ronan, Jason Schwartzman, Anjelica Huston, entre outros."
+    },
     "cinema": {
       "original_title": "The French Dispatch",
       "plot_pt": "Depois da decisão de aguardar um ano pela estreia mundial em Cannes, The French Dispatch parte na sua expedição pela conquista de espectadores. Assim como Um Peixe Fora de Água era em parte um tributo às viagens exploratórias do popular oceanógrafo francês Jacques Cousteau, também o mais recente filme de Wes Anderson é uma homenagem paródica e nostálgica aos editores e jornalistas destemidos e aventurosos de revistas literárias similares a uma The New Yorker, ambientada numa fictícia cidade francesa no século XX. O realizador homenageia o espírito e o tipo específico de “editores de sonho” que davam aos seus escritores e colaboradores uma margem de liberdade que hoje em dia é praticamente uma miragem.",
@@ -112278,7 +112418,8 @@
       "https://medeiafilmes.com/uploads/library/4b04b5928f5392a23ea69600e266fcd8.jpeg",
       "https://a.ltrbxd.com/resized/sm/upload/so/sr/fc/im/french%203-1920-1920-1080-1080-crop-000000.jpg?v=c49f740775"
     ],
-    "tmdb_id": "542178"
+    "tmdb_id": "542178",
+    "wiki_tries": 1
   },
   "Meia-Luz|1944": {
     "lbxd": {
@@ -112340,7 +112481,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Gaslight (1944 film)",
+      "imdb_id": "tt0036855",
+      "extract_pt": "Gaslight (bra: À Meia-Luz; prt: Meia-Luz) é um filme estadunidense de 1944, dos gêneros suspense-mistério e romance gótico, dirigido por George Cukor, baseado na peça teatral de Patrick Hamilton."
+    },
     "cinema": {
       "original_title": "Gaslight",
       "plot_pt": "As luzes acendem e apagam-se sozinhas. Ouvem-se passos do velho sotão fechado. Acontecimentos misteriosos que apenas a jovem e vulnerável Paula vê e ouve; e acontecimentos que a levam a duvidar da sua própria sanidade - exactamente o que o seu traiçoeiro esposo Gregory pretende. Realizado por George Cukor, Meia-Luz é um exercício brilhante na arte do suspense. Ingrid Bergman conquistou o seu primeiro Óscar pelo papel de Paula, duvidando da sua própria sanidade enquanto luta para o preservar.",
@@ -112350,7 +112495,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "13528"
+    "tmdb_id": "13528",
+    "wiki_tries": 1
   },
   "A Sede do Mal|1958": {
     "lbxd": {
@@ -112411,7 +112557,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Touch of Evil",
+      "imdb_id": "tt0052311",
+      "extract_pt": "Touch of Evil é um filme americano de 1958 escrito e dirigido por Orson Welles, que também estrela o filme.  O roteiro foi vagamente baseado no romance de Whit Masterson, Badge of Evil (1956). O elenco incluiu Charlton Heston, Janet Leigh, Joseph Calleia, Akim Tamiroff e Marlene Dietrich.\nEm 1993, o filme foi selecionado para preservação no National Film Registry dos Estados Unidos pela Biblioteca do Congresso como sendo \"culturalmente, historicamente ou esteticamente significativo\"."
+    },
     "cinema": {
       "original_title": "Touch of Evil",
       "plot_pt": "“Sentimo-nos plenos com tanta poesia e tanta arte. [São filmes assim] que trazem o cinema de volta à vida e que nos envergonham por nos termos deixado cair na indulgência das empresas construídas com um pouco de talento e muitos lugares comuns.” – François Truffaut",
@@ -112427,7 +112577,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/5/1/0/1/8/tmdb/vhxnG9HdPiIhcqGDBnuW4cAfipY-1920-1920-1080-1080-crop-000000.jpg?v=5f24d19838"
     ],
-    "tmdb_id": "1480"
+    "tmdb_id": "1480",
+    "wiki_tries": 1
   },
   "Fjord|2026": {
     "lbxd": {
@@ -112498,7 +112649,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/xm/jb/0o/nc/1on8a6DEzhBTjHOKyLWGyaG58jF-1920-1920-1080-1080-crop-000000.jpg?v=114b932ef6"
     ],
-    "tmdb_id": "1401459"
+    "tmdb_id": "1401459",
+    "wiki_tries": 1
   },
   "Paper Tiger – Negócios de Família|2026": {
     "lbxd": {
@@ -112559,7 +112711,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Paper Tiger (2026 film)",
+      "imdb_id": "tt34385689",
+      "extract_pt": "Paper Tiger (no Brasil: Tigre de Papel) é um longa-metragem de drama criminal escrito e dirigido por James Gray e lançado em 2026. Estrelado por Adam Driver, Scarlett Johansson e Miles Teller, acompanha uma família suburbana que se envolve com a máfia russa. Coproduzido internacionalmente entre Estados Unidos, Brasil e Itália, estreou na competição principal da 79.ª edição do Festival de Cannes em 16 de maio de 2026, onde concorreu à Palma de Ouro. Produzido, entre outras empresas, pela RT Features, do produtor brasileiro Rodrigo Teixeira, o filme contou com um orçamento de US$ 15 milhões."
+    },
     "cinema": {
       "year": 2026,
       "original_title": "Paper Tiger",
@@ -112573,7 +112729,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/zb/vt/g6/uj/1VhgzeA0tBbd7GtAw1d2nL3UUBk-1920-1920-1080-1080-crop-000000.jpg?v=aba4ac4343"
     ],
-    "tmdb_id": "1381273"
+    "tmdb_id": "1381273",
+    "wiki_tries": 1
   },
   "De Repente|2026": {
     "lbxd": {
@@ -112632,7 +112789,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "All of a Sudden (2026 film)",
+      "imdb_id": "tt36834996",
+      "extract_pt": "All of a Sudden (em francês: Soudain; em japonês: 急に具合が悪くなる, Hepburn: Kyū ni guai ga waruku naru, bra: O Sentido da Vida) é um longa metragem dramático lançado em 2026 dirigido por Ryūsuke Hamaguchi, em sua estreia na direção de um filme em língua francesa. Coescrito por Hamaguchi e Léa Le Dimna, é vagamente baseado no livro de não ficção You and I – The Illness Suddenly Get Worse, de Makiko Miyano e Maho Isono.\nCoproduzido internacionalmente entre França, Japão, Alemanha e Bélgica, o filme é estrelado por Virginie Efira como a diretora de uma casa de repouso nos subúrbios de Paris que tenta introduzir uma técnica humanizada de cuidado conhecida como Humanitude, apesar da resistência. Sua vida muda quando conhece uma dramaturga japonesa em estado terminal chamada Mari Morisaki (Tao Okamoto)."
+    },
     "cinema": {
       "year": 2026,
       "original_title": "Soudain",
@@ -112646,7 +112807,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/5/3/4/0/3/tmdb/rQEfTB65F71Y2yIlAzv3GJ3m7Rz-1920-1920-1080-1080-crop-000000.jpg?v=5fd7fb8067"
     ],
-    "tmdb_id": "1476614"
+    "tmdb_id": "1476614",
+    "wiki_tries": 1
   },
   "Rose|2026": {
     "lbxd": {
@@ -112707,7 +112869,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Rose (2026 film)",
+      "imdb_id": "tt25399154",
+      "extract_pt": "Rose é um longa-metragem austríaco-alemão lançado em 2026, dirigido por Markus Schleinzer, que o coescreveu com Alexander Brom. Ambientado no século XVII, o filme acompanha a misteriosa soldado Rose (Sandra Hüller), uma mulher disfarçada de homem que aparece em uma isolada aldeia protestante e se declara herdeira a uma propriedade rural abandonada há muito tempo e apresenta um documento para comprovar sua reivindicação diante dos desconfiados aldeões.\nCom estreia mundial na competição principal do 76.º Festival Internacional de Cinema de Berlim em 15 de fevereiro de 2026, recebeu aclamação da crítica e conquistou o Urso de Prata de Melhor Atuação Principal para Hüller. Posteriormente foi lançado nos cinemas da Áustria em 17 de abril, pela Filmladen Filmverleih, e na Alemanha em 30 de abril, pela Piffl Medien."
+    },
     "cinema": {
       "year": 2026,
       "country": "Áustria e Alemanha",
@@ -112720,7 +112886,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/vm/7o/h1/fg/rose-1920-1920-1080-1080-crop-000000.jpg?v=2712df37a1"
     ],
-    "tmdb_id": "1176962"
+    "tmdb_id": "1176962",
+    "wiki_tries": 1
   },
   "Josephine|2026": {
     "lbxd": {
@@ -112772,7 +112939,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Josephine (2026 film)",
+      "imdb_id": "tt32321285",
+      "extract_pt": "Josephine (bra: Josephine: Fragmentos de um Crime) é um longa-metragem estadunidense de drama e suspense lançado em 2026, escrito, dirigido e produzido pela cineasta brasileira-estadunidense, Beth de Araújo. Estrelado por Gemma Chan e Channing Tatum, apresenta a história de Josephine, uma menina de oito anos que passa a experienciar medo e paranoia após testemunhar um grave crime no Golden Gate Park. \nO filme teve sua estreia mundial na seção de Competição Dramática dos EUA do Festival de Cinema de Sundance de 2026 em 23 de janeiro, onde ganhou o Grande Prêmio do Júri – Dramático e o Prêmio do Público – Dramático. Teve sua estreia internacional na competição principal do 76º Festival Internacional de Cinema de Berlim em 20 de fevereiro, onde foi indicado ao Urso de Ouro."
+    },
     "cinema": {
       "year": 2026,
       "country": "tados Unidos",
@@ -112785,6 +112956,84 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/1/8/1/5/8/1/tmdb/mFC8CT6L6PaoPc3s8WpvALPNLRD-1920-1920-1080-1080-crop-000000.jpg?v=17c81171b9"
     ],
-    "tmdb_id": "1299329"
+    "tmdb_id": "1299329",
+    "wiki_tries": 1
+  },
+  "As Badaladas da Meia-noite|1965": {
+    "lbxd": {
+      "rating": 4.0,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/8/3/51183-chimes-at-midnight-0-500-0-750-crop.jpg?v=a70d9fc0b7",
+      "description": "Henry IV usurps the English throne, sets in motion the factious War of the Roses and now faces a rebellion led by Northumberland scion Hotspur. Henry's heir, Prince Hal, is a ne'er-do-well carouser who drinks and causes mischief with his low-class friends, especially his rotund father figure, John Falstaff. To redeem his title, Hal may have to choose between allegiance to his real father and loyalty to his friend.",
+      "genres": [
+        "History",
+        "Comedy",
+        "Drama",
+        "War"
+      ],
+      "country": "Spain",
+      "lb_director": "Orson Welles",
+      "lb_director_slug": "orson-welles-1",
+      "lb_year": 1965,
+      "lb_title": "Chimes at Midnight",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488",
+      "imdb_id": "tt0059012",
+      "tmdb_id": "986"
+    },
+    "omdb": {
+      "Title": "Chimes at Midnight",
+      "Year": "1967",
+      "Rated": "Not Rated",
+      "Released": "17 Mar 1967",
+      "Runtime": "115 min",
+      "Genre": "Comedy, Drama, History",
+      "Director": "Orson Welles",
+      "Writer": "William Shakespeare, Raphael Holinshed, Orson Welles",
+      "Actors": "Orson Welles, Jeanne Moreau, Margaret Rutherford",
+      "Plot": "When King Henry IV ascends to the throne, his heir, the Prince of Wales, is befriended by Sir John Falstaff, an old, overweight, fun-loving habitual liar. Through Falstaff's eyes we see the reign of King Henry IV and the rise of H...",
+      "Language": "English",
+      "Country": "Spain, Switzerland",
+      "Awards": "Nominated for 1 BAFTA Award. 3 wins & 2 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNzUyNTUyMTktM2U3Ny00NjE5LTk3NDktOTllNDRlNzMxYTIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.6/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "96%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "94/100"
+        }
+      ],
+      "Metascore": "94",
+      "imdbRating": "7.6",
+      "imdbVotes": "11,364",
+      "imdbID": "tt0059012",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$126,724",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "original_title": "Campanadas a Media Noche",
+      "plot_pt": "“A obra de Welles, fiel a Shakespeare neste aspecto, é uma reflexão sobre a própria ideia de Poder: esse excesso de liberdade que ninguém pode perseguir sem encontrar, no fim, a degradação e o ridículo. O Poder é um mal que dá vida apenas àqueles que ainda não a possuem.” – Serge Daney",
+      "country": "Espanha, Suíça",
+      "year": 1966,
+      "director": "Orson Welles"
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      28.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
+    ],
+    "tmdb_id": "986"
   }
 }
