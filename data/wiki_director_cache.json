@@ -3484,5 +3484,75 @@
     "photo": null,
     "bio": "Daniel Soares Brites (born 9 November 1992) is a Portuguese footballer who plays for Swiss club Stade Nyonnais on loan from Servette FC, as a forward.",
     "tries": 1
+  },
+  "José Álvaro Morais": {
+    "photo": null,
+    "bio": "José Álvaro Morais (September 2, 1943 - January 30, 2004) was a Portuguese film director. His film O Bobo won the Golden Leopard at the 1987 Locarno International Film Festival.",
+    "tries": 1
+  },
+  "Wes Anderson": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Wesley Wales Anderson (born May 1, 1969) is an American filmmaker. His films are known for themes of grief, loss of innocence, and dysfunctional families. Due to his films' eccentricity, distinctive visual and narrative styles, and frequent use of ensemble casts, critics have described Anderson as an auteur.",
+    "tries": 1
+  },
+  "King Vidor": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/King_Vidor%2C_American_film_director_%281894-1982%29.jpg/500px-King_Vidor%2C_American_film_director_%281894-1982%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "King Wallis Vidor ( VEE-dor; February 8, 1894 – November 1, 1982) was an American film director, film producer, and screenwriter. His 67-year career spanned the silent and sound eras, with works distinguished by a sympathetic depiction of contemporary social issues. Considered an auteur director, Vidor approached multiple genres and allowed the subject matter to determine the style, often pressing the limits of film-making conventions.",
+    "tries": 1
+  },
+  "Olivier Assayas": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Viennale_2010.10.30_Olivier_Assayas.jpg/500px-Viennale_2010.10.30_Olivier_Assayas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Olivier Assayas (French: [ɔlivje asajas]; born 25 January 1955) is a French film director, screenwriter and film critic. Assayas is known for his eclectic filmography, consisting of slow-burning period pieces, psychological thrillers, neo-noirs, and comedies. He has directed French, Spanish, and English-language films with international casts.",
+    "tries": 1
+  },
+  "Arnaud Desplechin": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Arnaud_Desplechin_at_TIFF_2025_02.jpg/500px-Arnaud_Desplechin_at_TIFF_2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Arnaud Desplechin (French: [aʁno depləʃɛ̃]; born 31 October 1960) is a French filmmaker. His films usually explore contemporary French society, featuring melodramatic settings or heavily inspired by François Truffaut. He is most known for Esther Kahn (2000), Kings and Queen (2004), A Christmas Tale (2008) and My Golden Days (2015), for the latter he won the César Award for Best Director.",
+    "tries": 1
+  },
+  "Sam Mendes": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sam_Mendes_in_2022-2.jpg/500px-Sam_Mendes_in_2022-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Sir Samuel Alexander Mendes  (born 1 August 1965) is a British filmmaker and stage director. Mendes was appointed a CBE for his services to drama in 2000, and he was knighted in 2020 by Queen Elizabeth II. Known for his directorial work on stage and screen, he has received various accolades including an Academy Award, five BAFTA Awards, two Golden Globe Awards, three Olivier Awards and two Tony Awards.",
+    "tries": 1
+  },
+  "Victor Fleming": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Victor_Fleming_%281927_headshot%29.jpg/500px-Victor_Fleming_%281927_headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Victor Lonzo Fleming (February 23, 1889 – January 6, 1949) was an American film director, cinematographer, and producer. His most popular films were the historical drama Gone with the Wind, for which he won an Academy Award for Best Director, and the fantasy film The Wizard of Oz (both 1939). Those films are also in the top 10 of the American Film Institute's 2007 AFI's 100 Years...100 Movies list.",
+    "tries": 1
+  },
+  "Sylvester Stallone": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bio": "Sylvester Gardenzio Stallone (born July 6, 1946) is an American actor and film director. He is known for his memorable leading roles as Rocky Balboa in the Rocky franchise and as John Rambo in the Rambo franchise. Stallone has received several accolades, including a Golden Globe Award, a Critics' Choice Movie Award, and the Kennedy Center Honor, and has been nominated for three Academy Awards.",
+    "tries": 1
+  },
+  "Robert Eggers": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Robert Houston Eggers (born July 7, 1983) is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), and Nosferatu (2024). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology.",
+    "tries": 1
+  },
+  "Christian Mungiu": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_%281_of_1%29_%28cropped%29.jpg/500px-Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_%281_of_1%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "bio": "Romanian film director, screenwriter, and film producer (born 1968)",
+    "tries": 1
+  },
+  "James Gray": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Official_portrait_of_James_Gray_crop_2.jpg/500px-Official_portrait_of_James_Gray_crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "bio": "James, Jim, or Jimmy Gray may refer to:",
+    "tries": 1
+  },
+  "Ryusuke Hamaguchi": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ryusuke_Hamaguchi_at_2026_Cannes_Film_Festival_%28cropped%29.jpg/500px-Ryusuke_Hamaguchi_at_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Ryusuke Hamaguchi (濱口 竜介, Hamaguchi Ryūsuke; [hamaꜜɡɯtɕi ɾʲɯꜜːsɯ̥ke] ; born 16 December 1978) is a Japanese filmmaker. An alumnus of the University of Tokyo and Tokyo National University of Fine Arts and Music, he first gained international recognition for Happy Hour (2015), Asako I & II (2018) and Wheel of Fortune and Fantasy (2021), which premiered in the main competitions of Locarno, Cannes, and Berlin respectively. For Drive My Car (2021), Hamaguchi was nominated at the 94th Academy Awards for Best Director and Best Adapted Screenplay; the film was the first Japanese production to be nominated for Best Picture, and it won the Academy Award for Best International Feature Film.",
+    "tries": 1
+  },
+  "Markus Schleinzer": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/MJK_70331_Markus_Schleinzer_%28Freud%2C_Berlinale_2020%29.jpg/500px-MJK_70331_Markus_Schleinzer_%28Freud%2C_Berlinale_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Markus Schleinzer is an Austrian film director, screenwriter, casting director, and actor. He is best known his feature films Michael (2011) and Rose (2026). Before establishing as a filmmaker, Schleinzer built a long career as a casting director, working on more than 60 Austrian film and television productions and collaborating with directors including Michael Haneke, Ulrich Seidl, and Jessica Hausner.",
+    "tries": 1
+  },
+  "Beth de Araújo": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg/500px-Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Beth de Araújo (born July 27, 1985) is an American filmmaker. She made her directorial debut with the psychological thriller film Soft & Quiet (2022), for which she was nominated for the Grand Jury Award at South by Southwest. She garnered widespread acclaim for writing and directing the psychological drama crime thriller film Josephine (2026), for which she won the Grand Jury Prize and the Audience Award at the 2026 Sundance Film Festival and was nominated for the Golden Bear at the 76th Berlin International Film Festival, and was among Variety's 10 Directors to Watch at the 37th Palm Springs International Film Festival.",
+    "tries": 1
   }
 }
