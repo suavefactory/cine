@@ -104031,16 +104031,7 @@
       ]
     },
     "dir_checked": true,
-    "stills_focus": [
-      20.7,
-      40.2,
-      41.8
-    ],
-    "stills": [
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
-    ]
+    "stills": null
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -106070,7 +106061,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/7/4/6/1/tmdb/fgISFNlz8ZBplHa5cNXDsPe6VYK-1920-1920-1080-1080-crop-000000.jpg?v=36c20f30db"
     ],
     "tmdb_id": "1170608",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Blow Up|1966": {
     "lbxd": {
@@ -113037,7 +113028,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
     ],
     "tmdb_id": "986",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Restos do Vento|2022": {
     "lbxd": {
@@ -113062,7 +113053,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "965817",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Dumbo|1941": {
     "lbxd": {
@@ -113088,7 +113079,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "11360",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Lucky Star|1929": {
     "lbxd": {
@@ -113349,7 +113340,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/8/5/1/7/4/7/tmdb/3e0Lzs4vDSHjRULFw6vPI4jyHd6-1920-1920-1080-1080-crop-000000.jpg?v=7466dfe5fb"
     ],
     "tmdb_id": "947493",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Sen Noci Svatojanske|1959": {
     "lbxd": {
@@ -113406,6 +113397,7 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "32618"
+    "tmdb_id": "32618",
+    "wiki_tries": 1
   }
 }
