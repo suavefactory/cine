@@ -7449,5 +7449,43 @@
     "2021 Portuguese short film directed by Filipe Melo"
    ]
   }
+ },
+ "louis clichy": {
+  "tt3759416": {
+   "years": [
+    2014
+   ],
+   "titles": [
+    "Astérix: O Domínio dos Deuses",
+    "Asterix im Land der Götter",
+    "Asterix e il regno degli dei",
+    "Asterix: The Land of the Gods",
+    "Astérix: La residencia de los dioses",
+    "Astérix : Le Domaine des dieux"
+   ]
+  },
+  "tt8001346": {
+   "years": [
+    2018
+   ],
+   "titles": [
+    "Asterix: The Secret of the Magic Potion",
+    "Asterix und das Geheimnis des Zaubertranks",
+    "Astérix: El secreto de la poción mágica",
+    "Astérix : Le Secret de la potion magique",
+    "Asterix e il segreto della pozione magica",
+    "Astérix: O Segredo da Poção Mágica"
+   ]
+  },
+  "tt36639956": {
+   "years": [
+    2026
+   ],
+   "titles": [
+    "Iron Boy",
+    "Le Corset",
+    "Il corsetto"
+   ]
+  }
  }
 }
