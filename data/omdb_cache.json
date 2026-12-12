@@ -63797,7 +63797,11 @@
       "Response": "True"
     },
     "wiki": null,
-    "cinema": {},
+    "cinema": {
+      "year": 2026,
+      "original_title": "Hopeu",
+      "plot_pt": "Numa remota aldeia sul-coreana, o chefe da polícia Bum-seok e a agente Sung-ae são chamados a investigar uma criatura misteriosa que está a causar o caos na região. Nem tudo é o que parece e o que começa com ignorância lança a semente de uma tragédia que se agrava através do conflito humano até assumir proporções cósmicas."
+    },
     "dir_checked": true,
     "stills_focus": [
       43.1,
@@ -111774,7 +111778,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
     ],
     "tmdb_id": "986",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "O Médico e o Monstro|1941": {
     "lbxd": {
@@ -112264,7 +112268,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "description": "A tale of devotion, damnation and the devil within.",
       "genres": [
-        "Fantasy",
         "Horror"
       ],
       "country": "UK",
@@ -113197,7 +113200,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "32618",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Bullets Over Broadway|1994": {
     "lbxd": {
@@ -113562,7 +113565,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/6x/9u/k2/4b/annette-1920-1920-1080-1080-crop-000000.jpg?v=10e60c75e9"
     ],
     "tmdb_id": "424277",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "The Man I Love|2027": {
     "lbxd": {
@@ -113630,7 +113633,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1458914"
+    "tmdb_id": "1458914",
+    "wiki_tries": 1
   },
   "Disponível Para Amar|2000": {
     "lbxd": {
@@ -113753,7 +113757,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Beloved (2026 film)",
+      "imdb_id": "tt33451014",
+      "extract_pt": "El ser querido (em inglês: The Beloved; bra: The Beloved) é um longa-metragem franco-espanhol de drama lançado em 2026 dirigido por Rodrigo Sorogoyen, responsável também pelo roteiro, escrito em colaboração com Isabel Peña. Protagonizado por Javier Bardem, o filme acompanha um aclamado diretor de cinema que escala sua filha (Victoria Luengo), de quem está afastado, para estrelar um filme de época. Durante as filmagens, os dois precisam lidar com os contratempos que surgem na relação entre pai e filha.\nO filme teve sua estreia mundial no 79º Festival de Cannes, em 16 de maio de 2026, na competição pela Palma de Ouro, mesmo dia em que estreou comercialmente nos cinemas da França, distribuído pela Le Pacte."
+    },
     "cinema": {
       "year": 2027,
       "country": "Espanha e França",
@@ -113766,7 +113774,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341"
     ],
-    "tmdb_id": "1074074"
+    "tmdb_id": "1074074",
+    "wiki_tries": 1
   },
   "The Man I Love|2026": {
     "lbxd": {
@@ -113861,5 +113870,40 @@
     ],
     "tmdb_id": "1074074",
     "wiki_tries": 1
+  },
+  "Notre Salut – Um Homem Do Nosso Tempo|2026": {
+    "lbxd": {
+      "rating": 3.5,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/9/5/9/2/1199592-a-man-of-his-time-0-500-0-750-crop.jpg?v=52c429fc45",
+      "description": "September 1940. Henri Marre arrives alone in Vichy as the authoritarian regime settles in. Broke, estranged from his family, and carrying copies of his self-published manifesto Notre Salut (Our Salvation), the 49-year-old is determined to secure what he believes is his rightful place in the new administration. In his writing, Henri sets out his patriotic convictions and his engineer’s methodology: efficiency above all. Claiming he wants to help save France after defeat, he does whatever is required to remain useful, serving the machinery of the new order with increasing skill. But he may be pursuing something more urgent: escape from his own ruin",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Emmanuel Marre",
+      "lb_director_slug": "emmanuel-marre",
+      "lb_year": 2026,
+      "lb_title": "A Man of His Time",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/3v/k9/oi/hu/vTm4FYI2Usc2StaWLTVY2A3EwIL-1920-1920-1080-1080-crop-000000.jpg?v=d1b10ca4a1",
+      "imdb_id": "tt41593304",
+      "tmdb_id": "1318864"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "year": 2026,
+      "original_title": "Notre Salut",
+      "country": "Romênia, França, Noruega, Dinamarca, Suécia e Estados Unidos",
+      "plot_pt": "Setembro de 1940: o regime de Pétain estabelece-se. Henri Marre, 49 anos, esperançoso de encontrar o lugar que merece no novo regime, chega a Vichy sem dinheiro, sem contactos, trazendo dentro da mala Notre Salut, o manuscrito de um tratado político da sua autoria, no qual defende convicções patrióticas e os seus métodos de engenheiro. Queria salvar a França do colapso. Ou será que queria salvar-se a si mesmo?2"
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      43.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/3v/k9/oi/hu/vTm4FYI2Usc2StaWLTVY2A3EwIL-1920-1920-1080-1080-crop-000000.jpg?v=d1b10ca4a1"
+    ],
+    "tmdb_id": "1318864"
   }
 }
