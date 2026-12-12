@@ -26611,7 +26611,7 @@
   },
   "Holy Motors|2012": {
     "lbxd": {
-      "rating": 3.9,
+      "rating": 3.88,
       "poster": "https://a.ltrbxd.com/resized/sm/upload/jv/uy/hh/bg/d5amUFExQCqLkRpWQ6QspBtyWUe-0-500-0-750-crop.jpg?v=2dfef9dc60",
       "description": "We follow 24 hours in the life of a being moving from life to life like a cold and solitary assassin moving from hit to hit. In each of these interwoven lives, the being possesses an entirely distinct identity: sometimes a man, sometimes a woman, sometimes youthful, sometimes old. By turns murderer, beggar, company chairman, monstrous creature, worker, family man.",
       "genres": [
@@ -26621,7 +26621,11 @@
       "country": "Germany",
       "lb_director": "Leos Carax",
       "lb_director_slug": "leos-carax",
-      "lb_year": 2012
+      "lb_year": 2012,
+      "lb_title": "Holy Motors",
+      "backdrop": null,
+      "imdb_id": "tt2076220",
+      "tmdb_id": "103328"
     },
     "omdb": {
       "Title": "Holy Motors",
@@ -26662,7 +26666,15 @@
       "Production": "N/A",
       "Website": "N/A",
       "Response": "True"
-    }
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2012,
+      "plot_pt": "De madrugada até à noite, algumas horas na existência do senhor Oscar (Denis Lavant), um ser que viaja de vida em vida. É alternadamente um abastado industrial, um assassino, um pedinte, uma criatura monstruosa, um pai de família… O senhor Oscar parece desempenhar papéis, interiorizando cada um de forma completa, mas onde estão as câmaras? Onde é a sua casa, onde está a sua família, o seu descanso?"
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "103328"
   },
   "Underground: Era Uma Vez Um País|1995": {
     "lbxd": {
@@ -30221,7 +30233,14 @@
   },
   "My Blueberry Nights: O Sabor Do Amor|2007": {
     "lbxd": null,
-    "omdb": null
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "year": 2007,
+      "plot_pt": "Primeira incursão americana de Wong Kar-Wai, esta é a história de Elizabeth (Norah Jones), uma mulher que após um desgosto amoroso embarca numa viagem de autocura pela América. À medida que as suas feridas vão sarando, as experiências durante a viagem e o encontro com uma série de estranhos levam-na a novos e inesperados capítulos da sua vida. Começa a trabalhar como empregada de café e vai travando amizade com os clientes e fazendo parte das suas vidas."
+    },
+    "dir_checked": true,
+    "stills": null
   },
   "Aniki Bóbó|1942": {
     "lbxd": {
@@ -40313,7 +40332,7 @@
   },
   "Get a Life|2001": {
     "lbxd": {
-      "rating": null,
+      "rating": 3.54,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/7/9/7/0/7/179707-get-a-life-2001-0-500-0-750-crop.jpg?v=35659f7a3d",
       "description": "During one winter night, a Portuguese teenager, Alvaro, loses his life in a fight between a youth gang and the cops in a suburb of Paris. Cidalia, a 36 year old cleaning woman, his mother, decides to defy the code of silence of the Portuguese community and tries to find the truth. She losses her friends, her job and her family but gains a life.",
       "genres": [
@@ -40328,38 +40347,7 @@
       "imdb_id": "tt0284141",
       "tmdb_id": "217309"
     },
-    "omdb": {
-      "Title": "Ganhar a Vida",
-      "Year": "2001",
-      "Rated": "N/A",
-      "Released": "04 May 2001",
-      "Runtime": "115 min",
-      "Genre": "Drama",
-      "Director": "João Canijo",
-      "Writer": "João Canijo, Pierre Hodgson, Celine Pouillon",
-      "Actors": "Rita Blanco, Adriano Luz, Teresa Madruga",
-      "Plot": "During one winter night, a Portuguese teenager, Alvaro, loses his life in a fight between a youth gang and the cops in a suburb of Paris. Cidalia, a 36 year old cleaning woman, his mother, decides to defy the code of silence of th...",
-      "Language": "French, Portuguese",
-      "Country": "Portugal, France",
-      "Awards": "1 win & 1 nomination",
-      "Poster": "https://m.media-amazon.com/images/M/MV5BMTU0NTYyMzgzOF5BMl5BanBnXkFtZTYwNzYzODc5._V1_SX300.jpg",
-      "Ratings": [
-        {
-          "Source": "Internet Movie Database",
-          "Value": "6.6/10"
-        }
-      ],
-      "Metascore": "N/A",
-      "imdbRating": "6.6",
-      "imdbVotes": "155",
-      "imdbID": "tt0284141",
-      "Type": "movie",
-      "DVD": "N/A",
-      "BoxOffice": "N/A",
-      "Production": "N/A",
-      "Website": "N/A",
-      "Response": "True"
-    },
+    "omdb": null,
     "wiki": {
       "title_en": "Get a Life (film)",
       "imdb_id": "tt0284141",
@@ -104031,7 +104019,16 @@
       ]
     },
     "dir_checked": true,
-    "stills": null
+    "stills_focus": [
+      20.7,
+      40.2,
+      41.8
+    ],
+    "stills": [
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
+    ]
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -106061,7 +106058,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/1/0/5/7/4/6/1/tmdb/fgISFNlz8ZBplHa5cNXDsPe6VYK-1920-1920-1080-1080-crop-000000.jpg?v=36c20f30db"
     ],
     "tmdb_id": "1170608",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Blow Up|1966": {
     "lbxd": {
@@ -111772,7 +111769,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
     ],
     "tmdb_id": "986",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "O Médico e o Monstro|1941": {
     "lbxd": {
@@ -112262,10 +112259,8 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "description": "A tale of devotion, damnation and the devil within.",
       "genres": [
-        "Horror",
-        "Drama",
-        "Thriller",
-        "Mystery"
+        "Fantasy",
+        "Horror"
       ],
       "country": "UK",
       "lb_director": "Robert Eggers",
@@ -113053,7 +113048,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "965817",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Dumbo|1941": {
     "lbxd": {
@@ -113079,7 +113074,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "11360",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Lucky Star|1929": {
     "lbxd": {
@@ -113196,7 +113191,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "32618"
+    "tmdb_id": "32618",
+    "wiki_tries": 1
   },
   "Bullets Over Broadway|1994": {
     "lbxd": {
@@ -113340,7 +113336,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/8/5/1/7/4/7/tmdb/3e0Lzs4vDSHjRULFw6vPI4jyHd6-1920-1920-1080-1080-crop-000000.jpg?v=7466dfe5fb"
     ],
     "tmdb_id": "947493",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Sen Noci Svatojanske|1959": {
     "lbxd": {
@@ -113399,5 +113395,361 @@
     "stills": null,
     "tmdb_id": "32618",
     "wiki_tries": 1
+  },
+  "O Dia Mais Curto 2026|2026": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "year": 2026,
+      "country": "Portugal, Espanha, França e Canadá"
+    },
+    "dir_checked": true,
+    "stills": null
+  },
+  "Anjos Caídos|1995": {
+    "lbxd": {
+      "rating": 4.16,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/4/8/9/45489-fallen-angels-0-500-0-750-crop.jpg?v=26d8dd7207",
+      "description": "An assassin goes through obstacles as he attempts to escape his violent lifestyle despite the opposition of his partner, who is secretly attracted to him.",
+      "genres": [
+        "Crime",
+        "Romance",
+        "Action"
+      ],
+      "country": "Hong Kong",
+      "lb_director": "Wong Kar-Wai",
+      "lb_director_slug": "wong-kar-wai",
+      "lb_year": 1995,
+      "lb_title": "Fallen Angels",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/mr/p7/cy/5h/fallen-angels-1920-1920-1080-1080-crop-000000.jpg?v=b79bc8eb91",
+      "imdb_id": "tt0112913",
+      "tmdb_id": "11220"
+    },
+    "omdb": {
+      "Title": "Fallen Angels",
+      "Year": "1998",
+      "Rated": "Not Rated",
+      "Released": "30 Jan 1998",
+      "Runtime": "99 min",
+      "Genre": "Comedy, Crime, Drama",
+      "Director": "Wong Kar-Wai",
+      "Writer": "Wong Kar-Wai",
+      "Actors": "Leon Lai, Michelle Reis, Takeshi Kaneshiro",
+      "Plot": "This Hong Kong-set crime drama follows the lives of a hitman, hoping to get out of the business, and his elusive female partner.",
+      "Language": "Cantonese, Mandarin, Min Nan, Japanese, English",
+      "Country": "Hong Kong",
+      "Awards": "10 wins & 19 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNDI1MThjODYtZjQyZi00ZWU0LWI4OTItODlhN2ZjYzI3ODAwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.5/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "95%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "71/100"
+        }
+      ],
+      "Metascore": "71",
+      "imdbRating": "7.5",
+      "imdbVotes": "61,264",
+      "imdbID": "tt0112913",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$163,145",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 1995,
+      "plot_pt": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de indivíduos inseridos no ritmo acelerado da vida distorcida da cidade."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      11.8
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/mr/p7/cy/5h/fallen-angels-1920-1920-1080-1080-crop-000000.jpg?v=b79bc8eb91"
+    ],
+    "tmdb_id": "11220"
+  },
+  "Annete|2021": {
+    "lbxd": {
+      "rating": 3.38,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/7/8/2/6/357826-annette-0-500-0-750-crop.jpg?v=de5f3a74c8",
+      "description": "In present-day Los Angeles, controversial stand-up comedian Henry McHenry and internationally renowned opera singer Ann Defrasnoux form the façade of a happy couple in the spotlight. Ann gives birth to a baby girl named Annette, who possesses an exceptional gift that will change all of their lives forever.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "country": "Belgium",
+      "lb_director": "Leos Carax",
+      "lb_director_slug": "leos-carax",
+      "lb_year": 2021,
+      "lb_title": "Annette",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/6x/9u/k2/4b/annette-1920-1920-1080-1080-crop-000000.jpg?v=10e60c75e9",
+      "imdb_id": "tt6217926",
+      "tmdb_id": "424277"
+    },
+    "omdb": {
+      "Title": "Annette",
+      "Year": "2021",
+      "Rated": "R",
+      "Released": "20 Aug 2021",
+      "Runtime": "141 min",
+      "Genre": "Drama, Music, Musical",
+      "Director": "Leos Carax",
+      "Writer": "Ron Mael, Russell Mael",
+      "Actors": "Adam Driver, Marion Cotillard, Simon Helberg",
+      "Plot": "A stand-up comedian and his opera singer wife have a two-year-old daughter with a surprising gift.",
+      "Language": "English, French",
+      "Country": "France, Germany, Belgium, Japan, Mexico, Switzerland, United States",
+      "Awards": "19 wins & 58 nominations",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BOTQxODc0NTMtMTlhOS00YjM4LTgzMTMtNDkxYmQ3MjczZTY4XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "72%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "67/100"
+        }
+      ],
+      "Metascore": "67",
+      "imdbRating": "6.3",
+      "imdbVotes": "23,297",
+      "imdbID": "tt6217926",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2021,
+      "country": "França, Alemanha, Bélgica, Japão, México, Suíça e Estados Unidos",
+      "plot_pt": "Nove anos depois de Holy Motors, Leos Carax abre o festival de Cannes com Annette, um musical desconcertante, uma experiência de cinema total, e o seu primeiro filme em língua inglesa, protagonizado por Marion Cotillard e Adam Driver. Escrita pelos Sparks, que também assinam a banda sonora original, esta é uma história passada na Los Angeles dos dias de hoje. Henry, um comediante de stand up com um sentido de humor corrosivo e Ann, uma cantora de renome internacional, estão na ribalta e são um casal feliz e glamoroso. Mas o nascimento da primeira filha, a misteriosa Annette, mudará as suas vidas."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      53.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/6x/9u/k2/4b/annette-1920-1920-1080-1080-crop-000000.jpg?v=10e60c75e9"
+    ],
+    "tmdb_id": "424277"
+  },
+  "The Man I Love|2027": {
+    "lbxd": {
+      "rating": 3.31,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/6/0/4/3/1336043-the-man-i-love-2026-0-500-0-750-crop.jpg?v=5f98fe9df3",
+      "description": "In late 1980s New York, a theater artist living with AIDS takes on one possibly last great role.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Ira Sachs",
+      "lb_director_slug": "ira-sachs",
+      "lb_year": 2026,
+      "lb_title": "The Man I Love",
+      "backdrop": null,
+      "imdb_id": "tt37522972",
+      "tmdb_id": "1458914"
+    },
+    "omdb": {
+      "Title": "The Man I Love",
+      "Year": "2027",
+      "Rated": "N/A",
+      "Released": "27 Jan 2027",
+      "Runtime": "95 min",
+      "Genre": "Drama, Fantasy, Musical",
+      "Director": "Ira Sachs",
+      "Writer": "Ira Sachs, Mauricio Zacharias",
+      "Actors": "Rebecca Hall, Rami Malek, Maisy Stella",
+      "Plot": "In 1980s NYC, an artist experiences a precious window between sickness and mortality - a time when beauty and love remain within reach.",
+      "Language": "English",
+      "Country": "United States, France",
+      "Awards": "5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYjJkYjA5ZTctYzIxZC00OTFjLWE1NmYtMjBiNGVlZDA5ZDBkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.5/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "93%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "77/100"
+        }
+      ],
+      "Metascore": "77",
+      "imdbRating": "5.5",
+      "imdbVotes": "557",
+      "imdbID": "tt37522972",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2027,
+      "country": "Estados Unidos e França",
+      "plot_pt": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1458914"
+  },
+  "Disponível Para Amar|2000": {
+    "lbxd": {
+      "rating": 4.37,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/g1/7l/2j/qk/tSRdvZY1waXrTeMqeLBmq9IRs08-0-500-0-750-crop.jpg?v=938633fc19",
+      "description": "Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "country": "Hong Kong",
+      "lb_director": "Wong Kar-Wai",
+      "lb_director_slug": "wong-kar-wai",
+      "lb_year": 2000,
+      "lb_title": "In the Mood for Love",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/1a/ox/ht/6y/in-the-mood-for-love-1920-1920-1080-1080-crop-000000.jpg?v=1489906ac3",
+      "imdb_id": "tt0118694",
+      "tmdb_id": "843"
+    },
+    "omdb": {
+      "Title": "In the Mood for Love",
+      "Year": "2001",
+      "Rated": "PG",
+      "Released": "09 Mar 2001",
+      "Runtime": "98 min",
+      "Genre": "Drama, Romance",
+      "Director": "Wong Kar-Wai",
+      "Writer": "Wong Kar-Wai",
+      "Actors": "Maggie Cheung, Tony Leung Chiu-wai, Ping-Lam Siu",
+      "Plot": "Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.",
+      "Language": "Cantonese, Shanghainese, French, Spanish",
+      "Country": "Hong Kong, France",
+      "Awards": "Nominated for 1 BAFTA Award. 48 wins & 52 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BN2Q4NjllMDgtOTk2Zi00YzM1LWJmOTMtNmRiZDgyZGJmMjQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "92%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "87/100"
+        }
+      ],
+      "Metascore": "87",
+      "imdbRating": "8.0",
+      "imdbVotes": "192,046",
+      "imdbID": "tt0118694",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$3,596,859",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2000,
+      "plot_pt": "Um retrato delicado de uma história de amor pouco convencional. Enquadrado pela sublime paleta de cores e pelos íntimos slow-motions de Wong Kar Wai, o filme viaja através dos olhares enigmáticos de dois indivíduos que, depois de se mudarem para o mesmo prédio com os seus parceiros ausentes, começam a acreditar que os seus respectivos esposos estão a ter um caso. Na sua solidão e aborrecimento, Chow e Su tornam-se mais próximos à medida que fazem as pazes com os seus fracassos românticos. Uma exploração profunda do acaso, do vazio, da solidão, acompanhada pela melancólica banda sonora de Shigeru Umebayashi, Disponível para Amar é o trabalho mais emblemático e impressionante de Wong Kar Wai."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      18.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/1a/ox/ht/6y/in-the-mood-for-love-1920-1920-1080-1080-crop-000000.jpg?v=1489906ac3"
+    ],
+    "tmdb_id": "843"
+  },
+  "El Ser Querido|2027": {
+    "lbxd": {
+      "rating": 3.84,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/8/3/5/7/968357-the-beloved-2026-0-500-0-750-crop.jpg?v=4479b11471",
+      "description": "The acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his new project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Spain",
+      "lb_director": "Rodrigo Sorogoyen",
+      "lb_director_slug": "rodrigo-sorogoyen",
+      "lb_year": 2026,
+      "lb_title": "The Beloved",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341",
+      "imdb_id": "tt33451014",
+      "tmdb_id": "1074074"
+    },
+    "omdb": {
+      "Title": "El ser querido",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "N/A",
+      "Genre": "Drama",
+      "Director": "Rodrigo Sorogoyen",
+      "Writer": "Isabel Peña, Rodrigo Sorogoyen",
+      "Actors": "Javier Bardem, Victoria Luengo",
+      "Plot": "Acclaimed director reunites with estranged daughter, an unsuccessful actress, to shoot a film together, confronting their strained relationship and unresolved past issues that neither wants to address directly.",
+      "Language": "Spanish",
+      "Country": "Spain",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt33451014",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2027,
+      "country": "Espanha e França",
+      "plot_pt": "Um aclamado realizador espanhol reencontra a filha, de quem estava afastado — uma atriz sem sucesso —, para rodar um filme. Ambos têm de lidar com a sua relação tensa e com questões do passado que nenhum dos dois quer abordar diretamente."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      31.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341"
+    ],
+    "tmdb_id": "1074074"
   }
 }
