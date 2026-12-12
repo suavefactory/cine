@@ -26667,14 +26667,19 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Holy Motors",
+      "imdb_id": "tt2076220",
+      "extract_pt": "Holy Motors é um filme de drama francês de 2012 dirigido e escrito por Leos Carax. Protagonizado por Denis Lavant e Édith Scob, narra a história de Mr. Oscar, um homem que se transforma em diferentes figuras enquanto caminha com Céline em uma limousine."
+    },
     "cinema": {
       "year": 2012,
       "plot_pt": "De madrugada até à noite, algumas horas na existência do senhor Oscar (Denis Lavant), um ser que viaja de vida em vida. É alternadamente um abastado industrial, um assassino, um pedinte, uma criatura monstruosa, um pai de família… O senhor Oscar parece desempenhar papéis, interiorizando cada um de forma completa, mas onde estão as câmaras? Onde é a sua casa, onde está a sua família, o seu descanso?"
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "103328"
+    "tmdb_id": "103328",
+    "wiki_tries": 1
   },
   "Underground: Era Uma Vez Um País|1995": {
     "lbxd": {
@@ -113023,7 +113028,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
     ],
     "tmdb_id": "986",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Restos do Vento|2022": {
     "lbxd": {
@@ -113394,7 +113399,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "32618",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "O Dia Mais Curto 2026|2026": {
     "lbxd": null,
@@ -113466,7 +113471,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Fallen Angels (1995 film)",
+      "imdb_id": "tt0112913",
+      "extract_pt": "Duo Luo Tian Shi (堕落 天使, Duòluò Tiānshǐ; no Brasil: Anjos Caídos) é um filme hong-konguês de 1995, dirigido por Wong Kar-Wai e estrelado por Leon Lai, Takeshi Kaneshiro e Charlie Yeung. Seu argumento seria o terceiro episódio, não-filmado, de Chung Hing Sam Lam (Amores Expressos), mas acabou sendo lançado como um filme à parte.\nEstreou no Brasil em 15 de novembro de 1996."
+    },
     "cinema": {
       "year": 1995,
       "plot_pt": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de indivíduos inseridos no ritmo acelerado da vida distorcida da cidade."
@@ -113478,7 +113487,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/mr/p7/cy/5h/fallen-angels-1920-1920-1080-1080-crop-000000.jpg?v=b79bc8eb91"
     ],
-    "tmdb_id": "11220"
+    "tmdb_id": "11220",
+    "wiki_tries": 1
   },
   "Annete|2021": {
     "lbxd": {
@@ -113551,7 +113561,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/6x/9u/k2/4b/annette-1920-1920-1080-1080-crop-000000.jpg?v=10e60c75e9"
     ],
-    "tmdb_id": "424277"
+    "tmdb_id": "424277",
+    "wiki_tries": 1
   },
   "The Man I Love|2027": {
     "lbxd": {
@@ -113679,7 +113690,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "In the Mood for Love",
+      "imdb_id": "tt0118694",
+      "extract_pt": "Faa yeung nin wa (bra: Amor à Flor da Pele; prt: Disponível para Amar) é um filme de drama romântico de 2000 escrito, dirigido e produzido por Wong Kar-wai. de 2000, do gênero drama romântico, dirigido e escrito por Wong Kar-Wai. Uma coprodução entre Hong Kong e França, o filme acompanha um homem (Tony Leung) e uma mulher (Maggie Cheung) em 1962 que descobrem que seus cônjuges estão tendo um caso. Enquanto passam tempo juntos, eles gradualmente desenvolvem sentimentos um pelo outro."
+    },
     "cinema": {
       "year": 2000,
       "plot_pt": "Um retrato delicado de uma história de amor pouco convencional. Enquadrado pela sublime paleta de cores e pelos íntimos slow-motions de Wong Kar Wai, o filme viaja através dos olhares enigmáticos de dois indivíduos que, depois de se mudarem para o mesmo prédio com os seus parceiros ausentes, começam a acreditar que os seus respectivos esposos estão a ter um caso. Na sua solidão e aborrecimento, Chow e Su tornam-se mais próximos à medida que fazem as pazes com os seus fracassos românticos. Uma exploração profunda do acaso, do vazio, da solidão, acompanhada pela melancólica banda sonora de Shigeru Umebayashi, Disponível para Amar é o trabalho mais emblemático e impressionante de Wong Kar Wai."
@@ -113691,9 +113706,98 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/1a/ox/ht/6y/in-the-mood-for-love-1920-1920-1080-1080-crop-000000.jpg?v=1489906ac3"
     ],
-    "tmdb_id": "843"
+    "tmdb_id": "843",
+    "wiki_tries": 1
   },
   "El Ser Querido|2027": {
+    "lbxd": {
+      "rating": 3.84,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/8/3/5/7/968357-the-beloved-2026-0-500-0-750-crop.jpg?v=4479b11471",
+      "description": "The acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his new project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Spain",
+      "lb_director": "Rodrigo Sorogoyen",
+      "lb_director_slug": "rodrigo-sorogoyen",
+      "lb_year": 2026,
+      "lb_title": "The Beloved",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341",
+      "imdb_id": "tt33451014",
+      "tmdb_id": "1074074"
+    },
+    "omdb": {
+      "Title": "El ser querido",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "N/A",
+      "Genre": "Drama",
+      "Director": "Rodrigo Sorogoyen",
+      "Writer": "Isabel Peña, Rodrigo Sorogoyen",
+      "Actors": "Javier Bardem, Victoria Luengo",
+      "Plot": "Acclaimed director reunites with estranged daughter, an unsuccessful actress, to shoot a film together, confronting their strained relationship and unresolved past issues that neither wants to address directly.",
+      "Language": "Spanish",
+      "Country": "Spain",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt33451014",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "year": 2027,
+      "country": "Espanha e França",
+      "plot_pt": "Um aclamado realizador espanhol reencontra a filha, de quem estava afastado — uma atriz sem sucesso —, para rodar um filme. Ambos têm de lidar com a sua relação tensa e com questões do passado que nenhum dos dois quer abordar diretamente."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      31.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341"
+    ],
+    "tmdb_id": "1074074"
+  },
+  "The Man I Love|2026": {
+    "lbxd": {
+      "rating": 3.31,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/6/0/4/3/1336043-the-man-i-love-2026-0-500-0-750-crop.jpg?v=5f98fe9df3",
+      "description": "In late 1980s New York, a theater artist living with AIDS takes on one possibly last great role.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Ira Sachs",
+      "lb_director_slug": "ira-sachs",
+      "lb_year": 2026,
+      "lb_title": "The Man I Love",
+      "backdrop": null,
+      "imdb_id": "tt37522972",
+      "tmdb_id": "1458914"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "year": 2027,
+      "country": "Estados Unidos e França",
+      "plot_pt": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1458914"
+  },
+  "El Ser Querido|2026": {
     "lbxd": {
       "rating": 3.84,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/8/3/5/7/968357-the-beloved-2026-0-500-0-750-crop.jpg?v=4479b11471",
