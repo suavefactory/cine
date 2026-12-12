@@ -113399,7 +113399,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "32618",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "O Dia Mais Curto 2026|2026": {
     "lbxd": null,
@@ -113562,7 +113562,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/6x/9u/k2/4b/annette-1920-1920-1080-1080-crop-000000.jpg?v=10e60c75e9"
     ],
     "tmdb_id": "424277",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "The Man I Love|2027": {
     "lbxd": {
@@ -113795,7 +113795,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1458914"
+    "tmdb_id": "1458914",
+    "wiki_tries": 1
   },
   "El Ser Querido|2026": {
     "lbxd": {
@@ -113841,7 +113842,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Beloved (2026 film)",
+      "imdb_id": "tt33451014",
+      "extract_pt": "El ser querido (em inglês: The Beloved; bra: The Beloved) é um longa-metragem franco-espanhol de drama lançado em 2026 dirigido por Rodrigo Sorogoyen, responsável também pelo roteiro, escrito em colaboração com Isabel Peña. Protagonizado por Javier Bardem, o filme acompanha um aclamado diretor de cinema que escala sua filha (Victoria Luengo), de quem está afastado, para estrelar um filme de época. Durante as filmagens, os dois precisam lidar com os contratempos que surgem na relação entre pai e filha.\nO filme teve sua estreia mundial no 79º Festival de Cannes, em 16 de maio de 2026, na competição pela Palma de Ouro, mesmo dia em que estreou comercialmente nos cinemas da França, distribuído pela Le Pacte."
+    },
     "cinema": {
       "year": 2027,
       "country": "Espanha e França",
@@ -113854,6 +113859,7 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/yp/ic/a3/9p/7jdH0I7Vf3HtjFTIuoxvkjLwT4C-1920-1920-1080-1080-crop-000000.jpg?v=63da465341"
     ],
-    "tmdb_id": "1074074"
+    "tmdb_id": "1074074",
+    "wiki_tries": 1
   }
 }
