@@ -113805,7 +113805,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1458914",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "El Ser Querido|2026": {
     "lbxd": {
@@ -113890,7 +113890,11 @@
       "tmdb_id": "1318864"
     },
     "omdb": null,
-    "wiki": null,
+    "wiki": {
+      "title_en": "A Man of His Time",
+      "imdb_id": "tt41593304",
+      "extract_pt": "Notre Salut (em inglês: A Man of His Time, bra: Um Homem do seu Tempo) é um longa-metragem franco-belga de drama histórico e político lançado em 2026, escrito e dirigido por Emmanuel Marre. Estrelado por Swann Arlaud no papel de Henri Marre, o filme acompanha a Resistência Francesa durante a Segunda Guerra Mundial e a França de Vichy. \nO filme teve sua estreia mundial na competição principal do 79º Festival de Cannes, em 20 de maio de 2026, onde venceu o prêmio de Melhor Roteiro, além do Prix des Cinémas Art et Essai, da Menção Especial do Prix de la Citoyenneté e do Prêmio CST de Melhor Artista-Técnico. No Brasil, foi programado na seção Panorama Mundial no 28º Festival do Rio."
+    },
     "cinema": {
       "year": 2026,
       "original_title": "Notre Salut",
@@ -113904,6 +113908,7 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/3v/k9/oi/hu/vTm4FYI2Usc2StaWLTVY2A3EwIL-1920-1920-1080-1080-crop-000000.jpg?v=d1b10ca4a1"
     ],
-    "tmdb_id": "1318864"
+    "tmdb_id": "1318864",
+    "wiki_tries": 1
   }
 }
