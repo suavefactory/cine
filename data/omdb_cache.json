@@ -104028,16 +104028,7 @@
       ]
     },
     "dir_checked": true,
-    "stills_focus": [
-      20.7,
-      40.2,
-      41.8
-    ],
-    "stills": [
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
-      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
-    ]
+    "stills": null
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -108577,20 +108568,7 @@
   },
   "O Fim do Mundo|1993": {
     "lbxd": {
-      "rating": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/3/6/0/2/153602-the-end-of-the-world-1993-0-500-0-750-crop.jpg?v=0b228512d7",
-      "description": "In the quietness of rural life, small disputes about the right to use a rivulet may take the proportion of a life-and-death matter..",
-      "genres": [
-        "Drama"
-      ],
-      "country": "France",
-      "lb_director": "João Mário Grilo",
-      "lb_director_slug": "joao-mario-grilo",
-      "lb_year": 1993,
-      "lb_title": "The End of the World",
-      "backdrop": null,
-      "imdb_id": "tt0104262",
-      "tmdb_id": "216641"
+      "lb_title": "The End of the World (1992 film)"
     },
     "omdb": {
       "Title": "O Fim do Mundo",
@@ -109214,22 +109192,7 @@
     "tmdb_id": "1214539"
   },
   "Katei Nikki|1938": {
-    "lbxd": {
-      "rating": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/3/5/3/8/5/335385-family-diary-0-500-0-750-crop.jpg?v=554cd56783",
-      "description": "Two childhood friends go their own ways but meet again some years later after they have both married. They get re-acquainted, meet each others’ families, and all is well. Then the disagreements start...",
-      "genres": [
-        "Drama"
-      ],
-      "country": "Japan",
-      "lb_director": "Hiroshi Shimizu",
-      "lb_director_slug": "hiroshi-shimizu-2",
-      "lb_year": 1938,
-      "lb_title": "Family Diary",
-      "backdrop": null,
-      "imdb_id": "tt2982372",
-      "tmdb_id": "400619"
-    },
+    "lbxd": null,
     "omdb": {
       "Title": "Home Diary",
       "Year": "1938",
@@ -109265,8 +109228,7 @@
     "wiki": null,
     "cinema": {},
     "dir_checked": true,
-    "stills": null,
-    "tmdb_id": "400619"
+    "stills": null
   },
   "Linhas de Wellington|2012": {
     "lbxd": {
@@ -113634,7 +113596,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1458914",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Disponível Para Amar|2000": {
     "lbxd": {
@@ -113910,5 +113872,162 @@
     ],
     "tmdb_id": "1318864",
     "wiki_tries": 1
+  },
+  "Don't Give Up The Ship|1959": {
+    "lbxd": {
+      "rating": 3.21,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/8/3/2/108832-don-t-give-up-the-ship-0-500-0-750-crop.jpg?v=bcf3a6a070",
+      "description": "The Navy expects a veteran to pay for the ship he commanded, as they have no record of its return.",
+      "genres": [
+        "Comedy"
+      ],
+      "country": "USA",
+      "lb_director": "Norman Taurog",
+      "lb_director_slug": "norman-taurog",
+      "lb_year": 1959,
+      "lb_title": "Don't Give Up the Ship",
+      "backdrop": null,
+      "imdb_id": "tt0052749",
+      "tmdb_id": "143092"
+    },
+    "omdb": {
+      "Title": "Don't Give Up the Ship",
+      "Year": "1959",
+      "Rated": "Approved",
+      "Released": "03 Jul 1959",
+      "Runtime": "89 min",
+      "Genre": "Comedy",
+      "Director": "Norman Taurog",
+      "Writer": "Herbert Baker, Edmund Beloin, Henry Garson",
+      "Actors": "Jerry Lewis, Dina Merrill, Diana Spencer",
+      "Plot": "During the 1950s, a military panel grills Junior Officer John Paul Steckler to find the whereabouts of a Navy destroyer that he temporarily commanded during WWII and is missing.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BOWFiOTY2MjAtOTVmYS00MzUzLWJlYTktNTkzZjZiZGE5NGM3XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.3",
+      "imdbVotes": "892",
+      "imdbID": "tt0052749",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Don't Give Up the Ship (film)",
+      "imdb_id": "tt0052749",
+      "extract_pt": "Don't Give Up the Ship (no Brasil, A Canoa Virou/ em Portugal, O Capitão Sem Barco), é um filme de comédia de 1959, dirigido por Norman Taurog e protagonizado por Jerry Lewis."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "143092"
+  },
+  "Mikaeri No To|1941": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Lazybones|1925": {
+    "lbxd": {
+      "rating": 3.49,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/0/7/4/0/20740-lazybones-0-500-0-750-crop.jpg?v=136ece9a2b",
+      "description": "Steve Tuttle, the titular lazybones, takes on the responsibility of raising a fatherless girl, causing a scandal in his small town. Many years later, having returned from World War I, he discovers that he loves the grown-up girl.",
+      "genres": [
+        "Drama",
+        "War",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1925,
+      "lb_title": "Lazybones",
+      "backdrop": null,
+      "imdb_id": "tt0016013",
+      "tmdb_id": "44439"
+    },
+    "omdb": {
+      "Title": "Lazybones",
+      "Year": "1925",
+      "Rated": "Passed",
+      "Released": "06 Nov 1925",
+      "Runtime": "85 min",
+      "Genre": "Action, Comedy, Drama",
+      "Director": "Frank Borzage",
+      "Writer": "Owen Davis, Frances Marion",
+      "Actors": "Buck Jones, Madge Bellamy, Virginia Marshall",
+      "Plot": "Steve Tuttle, the titular lazybones, takes on the responsibility of raising a fatherless girl, causing a scandal in his small town. Many years later, having returned from World War I, he discovers that he loves the grown-up girl.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BY2U5ZGVmOGEtZGVhOS00ZjYyLWI0NjYtZTg5MDdhMThmMjczXkEyXkFqcGdeQXVyNjA5MTAzODY@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.2/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.2",
+      "imdbVotes": "561",
+      "imdbID": "tt0016013",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "44439"
+  },
+  "Adeus, Mundo Cruel|2026": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)|None": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/5/8/2/476582-cinema-is-coming-to-town-0-500-0-750-crop.jpg?v=cb85e04453",
+      "description": "A itinerant cinema comes to Rita’s small town and she has the opportunity to go to the movies for the first time in a long time.",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "country": "Brazil",
+      "lb_director": "Gabriela Queiroz",
+      "lb_director_slug": "gabriela-queiroz",
+      "lb_year": 2018,
+      "lb_title": "Sessão Especial",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "547712"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "547712"
   }
 }

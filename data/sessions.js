@@ -1,258 +1,6 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-13T23:39:35.233358+00:00",
+  "generated": "2026-12-15T04:38:03.353921+00:00",
   "movies": [
-    {
-      "id": "sao_jorge_12453",
-      "title": "DESNORTE | TRIBECA CINEMA SESSIONS",
-      "director": null,
-      "duration": 90,
-      "festival": null,
-      "poster": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Desnorte-Still-scaled.webp",
-      "genres": [],
-      "link": "https://cinemasaojorge.pt/evento/desnorte-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "17:45",
-          "cinema": "sao_jorge"
-        }
-      ]
-    },
-    {
-      "id": "sao_jorge_12455",
-      "title": "VINDIMA | TRIBECA CINEMA SESSIONS",
-      "director": null,
-      "duration": 178,
-      "festival": null,
-      "poster": null,
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://cinemasaojorge.pt/evento/vindima-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "cinema": "sao_jorge"
-        }
-      ],
-      "title_en": "Uma Vindima no Douro",
-      "year": 1936
-    },
-    {
-      "id": "sao_jorge_12445",
-      "title": "VIAGENS – ENTRE ESTRELAS E ONDAS | TRIBECA CINEMA SESSIONS",
-      "director": null,
-      "duration": 86,
-      "festival": null,
-      "poster": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Viagens-Still.webp",
-      "genres": [],
-      "link": "https://cinemasaojorge.pt/evento/viagens-entre-estrelas-e-ondas-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "12:00",
-          "cinema": "sao_jorge"
-        }
-      ]
-    },
-    {
-      "id": "sao_jorge_12457",
-      "title": "THE LAST DAY | TRIBECA CINEMA SESSIONS",
-      "director": "Rodolphe Marconi",
-      "duration": 99,
-      "festival": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/1/2/47612-the-last-day-0-500-0-750-crop.jpg?v=ac76047af1",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemasaojorge.pt/evento/the-last-day-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "cinema": "sao_jorge"
-        }
-      ],
-      "rating": 3.28,
-      "year": 2004,
-      "plot": "At Christmas time, 19-year-old Simon returns home to visit his dysfunctional family with Louise, a fearless girl he met during his train ride. While Simon struggles to cope with the growing distance between him and his parents, he starts to examine his feelings when Louise develop a liaison of her own with his childhood friend Mathieu.",
-      "country": "France",
-      "director_lbxd_slug": "rodolphe-marconi"
-    },
-    {
-      "id": "sao_jorge_12451",
-      "title": "O DIA MAIS FELIZ DA MINHA VIDA | TRIBECA CINEMA SESSIONS",
-      "director": null,
-      "duration": 99,
-      "festival": null,
-      "poster": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/O-Dia-Mais-Feliz-da-Minha-Vida-Still-scaled.webp",
-      "genres": [],
-      "link": "https://cinemasaojorge.pt/evento/o-dia-mais-feliz-da-minha-vida-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "15:30",
-          "cinema": "sao_jorge"
-        }
-      ]
-    },
-    {
-      "id": "sao_jorge_12449",
-      "title": "MULHERZINHA – documentário de Bárbara Tinoco | TRIBECA CINEMA SESSIONS",
-      "director": null,
-      "duration": 81,
-      "festival": null,
-      "poster": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Mulherzinha-Still-scaled.webp",
-      "genres": [],
-      "link": "https://cinemasaojorge.pt/evento/mulherzinha-documentario-de-barbara-tinoco-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "14:30",
-          "cinema": "sao_jorge",
-          "labels": [
-            "Q&A com os realizadores."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sao_jorge_12446",
-      "title": "THE INCOMER | TRIBECA CINEMA SESSIONS",
-      "director": "Louis Paxton",
-      "duration": 102,
-      "festival": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/8/9/8/3/1428983-the-incomer-0-500-0-750-crop.jpg?v=1c6aa17923",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://cinemasaojorge.pt/evento/the-incomer-tribeca-cinema-sessions/",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "12:30",
-          "cinema": "sao_jorge"
-        }
-      ],
-      "rating": 3.73,
-      "year": 2026,
-      "plot": "On an Orkney isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders. Their lives change when Daniel, an awkward official, arrives to relocate them.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/alternative-backdrop/1/4/2/8/9/8/3/tmdb/gdqm7D25PTLxnIaizZbCGXdqKMD-1920-1920-1080-1080-crop-000000.jpg?v=6ec70401a2"
-      ],
-      "stills_focus": [
-        12.2
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "louis-paxton"
-    },
-    {
-      "id": "cinemateca_20607",
-      "title": "Liliom",
-      "director": "Frank Borzage",
-      "year": 1930,
-      "duration": 94,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/8/5/109885-liliom-0-500-0-750-crop.jpg?v=918ebf0fbf",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20607",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "15:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.38,
-      "plot": "A carousel barker falls in love with a young woman. Both are fired from their jobs, and when the young woman becomes pregnant, the carousel barker tries to help pull off a robbery, which goes wrong. Because of the robbery, he dies, and after spending time in hell, is sent back to earth for one day to try to make amends. Preserved by the Academy Film Archive.",
-      "country": "USA",
-      "director_lbxd_slug": "frank-borzage"
-    },
-    {
-      "id": "cinemateca_20579",
-      "title": "Tokyo No Eiyu",
-      "director": "Hiroshi Shimizu",
-      "year": 1935,
-      "duration": 63,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/4/8/7/9/1/248791-a-hero-of-tokyo-0-500-0-750-crop.jpg?v=2e28ea6cbc",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20579",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "19:00",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.48,
-      "plot": "The story focuses on the widower Nemoto, ostensibly a businessman, who has one son, Kanichi, the hero of the title. Nemoto remarries; his new wife is a widow with a son and daughter of her own. However, Nemoto’s business turns out to be out a shady scam, and he disappears, leaving his wife to raise the three children alone. In order to support the family, she is obliged to become a bar hostess. She conceals this shameful employment from the children, but the truth comes out years later, after her daughter is rejected by her husband’s family when they investigate her background.",
-      "title_en": "A Hero of Tokyo",
-      "country": "Japan",
-      "director_lbxd_slug": "hiroshi-shimizu-2"
-    },
-    {
-      "id": "cinemateca_20608",
-      "title": "Shipmates Forever",
-      "director": "Frank Borzage",
-      "year": 1935,
-      "duration": 109,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/1/130201-shipmates-forever-0-500-0-750-crop.jpg?v=f39efcba3d",
-      "genres": [
-        "Music",
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20608",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "19:30",
-          "cinema": "cinemateca"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "15:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "plot": "An admiral's son with no interest in carrying on the family tradition is a successful crooner. He finally joins the Navy to prove he can, but with no real love in it.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/19/bh/nv/h3/aXxSWn5WzKsQfGNiF20ddHz6HeR-1920-1920-1080-1080-crop-000000.jpg?v=cc1859b49c"
-      ],
-      "stills_focus": [
-        20.2
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "frank-borzage"
-    },
-    {
-      "id": "cinemateca_20637",
-      "title": "Restos do Vento",
-      "director": "Tiago Guedes",
-      "year": 2022,
-      "duration": 127,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/6/8/9/7/8/868978-remains-of-the-wind-0-500-0-750-crop.jpg?v=7a86cffdc6",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20637",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.52,
-      "plot": "A pagan tradition in a village in the countryside of Portugal leaves painful traces in a group of young teenagers. 25 years later, when they meet again, the past resurfaces and tragedy sets in.",
-      "title_en": "Remains of the Wind",
-      "country": "France",
-      "director_lbxd_slug": "tiago-guedes"
-    },
     {
       "id": "cinemateca_20605",
       "title": "Desire",
@@ -317,7 +65,7 @@ window.CINEMA_DATA = {
       "director": "João Mário Grilo",
       "year": 1993,
       "duration": 63,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/3/6/0/2/153602-the-end-of-the-world-1993-0-500-0-750-crop.jpg?v=0b228512d7",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjk3MDAzMzU3OF5BMl5BanBnXkFtZTYwMDEwODc5._V1_SX300.jpg",
       "genres": [
         "Drama"
       ],
@@ -329,11 +77,10 @@ window.CINEMA_DATA = {
           "cinema": "cinemateca"
         }
       ],
-      "plot": "In the quietness of rural life, small disputes about the right to use a rivulet may take the proportion of a life-and-death matter..",
+      "plot": "In the quietness of rural life, small disputes about the right to use a rivulet may take the proportion of a life-and-death matter...",
       "plot_pt": "O Fim do Mundo é um filme português, realizado por João Mário Grilo e com José Viana, Adelaide João e Zita Duarte. Foi selecionado para o Festival de Cannes, em 1993, na secção Un certain regard.",
       "title_en": "The End of the World",
-      "country": "France",
-      "director_lbxd_slug": "joao-mario-grilo"
+      "country": "Portugal"
     },
     {
       "id": "cinemateca_20610",
@@ -433,8 +180,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20614",
@@ -570,10 +316,8 @@ window.CINEMA_DATA = {
       "director": "Hiroshi Shimizu",
       "year": 1938,
       "duration": 99,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/3/5/3/8/5/335385-family-diary-0-500-0-750-crop.jpg?v=554cd56783",
-      "genres": [
-        "Drama"
-      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjJlYjI3MjctMDM2NC00ZTNmLWEyZGEtMTIwNjUwYzEwM2VhXkEyXkFqcGdeQXVyNzU3NjUzNTc@._V1_SX300.jpg",
+      "genres": [],
       "link": "https://cinemateca.pt/programacao.aspx?id=20583",
       "sessions": [
         {
@@ -582,10 +326,8 @@ window.CINEMA_DATA = {
           "cinema": "cinemateca"
         }
       ],
-      "plot": "Two childhood friends go their own ways but meet again some years later after they have both married. They get re-acquainted, meet each others’ families, and all is well. Then the disagreements start...",
-      "title_en": "Family Diary",
-      "country": "Japan",
-      "director_lbxd_slug": "hiroshi-shimizu-2"
+      "title_en": "Home Diary",
+      "country": "Japan"
     },
     {
       "id": "cinemateca_20639",
@@ -825,23 +567,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "george-cukor"
     },
     {
-      "id": "cinemateca_20653",
-      "title": "Conversa com Paulo Branco",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20653",
-      "sessions": [
-        {
-          "date": "2026-12-22",
-          "time": "19:00",
-          "cinema": "cinemateca"
-        }
-      ]
-    },
-    {
       "id": "cinemateca_20587",
       "title": "Kanzashi",
       "director": "Hiroshi Shimizu",
@@ -865,29 +590,6 @@ window.CINEMA_DATA = {
       "title_en": "Ornamental Hairpin",
       "country": "Japan",
       "director_lbxd_slug": "hiroshi-shimizu-2"
-    },
-    {
-      "id": "cinemateca_20640",
-      "title": "Peixe Lua",
-      "director": "José Álvaro Morais",
-      "year": 2000,
-      "duration": 125,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/5/0/5/3/185053-peixe-lua-0-500-0-750-crop.jpg?v=ac7ee3ddae",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20640",
-      "sessions": [
-        {
-          "date": "2026-12-22",
-          "time": "21:00",
-          "cinema": "cinemateca"
-        }
-      ],
-      "plot": "A summer film. About summers. Two seasons splitting it apart by half a dozen years, the youth years – time it takes its characters to realise they’re getting lonely. Hellish summer ends and we’re on a little fishing village, river-side, in Lisbon’s south bank: people make life-changing decisions.",
-      "title_en": "Moonfish",
-      "country": "Portugal",
-      "director_lbxd_slug": "jose-alvaro-morais"
     },
     {
       "id": "cinemateca_20620",
@@ -934,6 +636,35 @@ window.CINEMA_DATA = {
       "plot": "Dumbo is a baby elephant born with over-sized ears and a supreme lack of confidence. But thanks to his even more diminutive buddy Timothy the Mouse, the pint-sized pachyderm learns to surmount all obstacles.",
       "country": "USA",
       "director_lbxd_slug": "ben-sharpsteen"
+    },
+    {
+      "id": "cinemateca_20609",
+      "title": "Shipmates Forever",
+      "director": "Frank Borzage",
+      "year": 1935,
+      "duration": 109,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/1/130201-shipmates-forever-0-500-0-750-crop.jpg?v=f39efcba3d",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20609",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "15:30",
+          "cinema": "cinemateca"
+        }
+      ],
+      "plot": "An admiral's son with no interest in carrying on the family tradition is a successful crooner. He finally joins the Navy to prove he can, but with no real love in it.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/19/bh/nv/h3/aXxSWn5WzKsQfGNiF20ddHz6HeR-1920-1920-1080-1080-crop-000000.jpg?v=cc1859b49c"
+      ],
+      "stills_focus": [
+        20.2
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20621",
@@ -1016,6 +747,72 @@ window.CINEMA_DATA = {
       ],
       "country": "USA",
       "director_lbxd_slug": "woody-allen"
+    },
+    {
+      "id": "cinemateca_20648",
+      "title": "Don't Give Up The Ship",
+      "director": "Norman Taurog",
+      "year": 1959,
+      "duration": 89,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/8/3/2/108832-don-t-give-up-the-ship-0-500-0-750-crop.jpg?v=bcf3a6a070",
+      "genres": [
+        "Comedy"
+      ],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20648",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "15:30",
+          "cinema": "cinemateca"
+        }
+      ],
+      "rating": 3.21,
+      "plot": "The Navy expects a veteran to pay for the ship he commanded, as they have no record of its return.",
+      "plot_pt": "Don't Give Up the Ship (no Brasil, A Canoa Virou/ em Portugal, O Capitão Sem Barco), é um filme de comédia de 1959, dirigido por Norman Taurog e protagonizado por Jerry Lewis.",
+      "country": "USA",
+      "director_lbxd_slug": "norman-taurog"
+    },
+    {
+      "id": "cinemateca_20589",
+      "title": "Mikaeri No To",
+      "director": "Hiroshi Shimizu",
+      "year": 1941,
+      "duration": 111,
+      "poster": null,
+      "genres": [],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20589",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "19:00",
+          "cinema": "cinemateca"
+        }
+      ]
+    },
+    {
+      "id": "cinemateca_20622",
+      "title": "Lazybones",
+      "director": "Frank Borzage",
+      "year": 1925,
+      "duration": 78,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/0/7/4/0/20740-lazybones-0-500-0-750-crop.jpg?v=136ece9a2b",
+      "genres": [
+        "Drama",
+        "War",
+        "Romance"
+      ],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20622",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "21:30",
+          "cinema": "cinemateca"
+        }
+      ],
+      "rating": 3.49,
+      "plot": "Steve Tuttle, the titular lazybones, takes on the responsibility of raising a fatherless girl, causing a scandal in his small town. Many years later, having returned from World War I, he discovers that he loves the grown-up girl.",
+      "country": "USA",
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20631_0",
@@ -1111,6 +908,58 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "daniel-soares"
     },
     {
+      "id": "cinemateca_20624_0",
+      "title": "O Ah! Das Coisas – «Nos Quartos Das Freiras Não Há Espelhos» 7 De Abril (2020)",
+      "director": "Rita Azevedo Gomes",
+      "year": 2020,
+      "duration": 4,
+      "poster": null,
+      "genres": [
+        "History"
+      ],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20624",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "19:30",
+          "cinema": "cinemateca"
+        }
+      ],
+      "plot_pt": "O Ah! das Coisas é uma pentalogia de curtas-metragens experimentais portuguesas de 2020, realizada, escrita e produzida por Rita Azevedo Gomes. Retratando reflexões e referências cinematográficas, literárias, musicais e plásticas da realizadora, os filmes do projeto intitulam-se: 6 de abril de 2020; \"Nos quartos das freiras não há espelhos.\"; 21 de abril de 2020; \"Um dia voltei ao quarto...\" e; O pecado de João Palolo. As curtas-metragens foram rodadas com recurso a smartphone e produzidas ao longo das primeiras semanas de confinamento pela pandemia de COVID-19 em Portugal.",
+      "title_en": "Rita Azevedo Gomes & Gurcius Gewdner in conversation with Lesha Artamanov",
+      "country": "Russia"
+    },
+    {
+      "id": "cinemateca_20624_1",
+      "title": "Performance",
+      "director": "Nicholas Roeg, Donald Cammell",
+      "year": 1970,
+      "duration": 100,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/1/8/9/35189-performance-0-500-0-750-crop.jpg?v=46653964f0",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "link": "https://cinemateca.pt/programacao.aspx?id=20624",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "19:30",
+          "cinema": "cinemateca"
+        }
+      ],
+      "rating": 3.57,
+      "plot": "In underworld terms, Chas Devlin is a 'performer,' a gangster with a talent for violence and intimidation. Turner is a reclusive rock superstar. When Chas and Turner meet, their worlds collide—and the impact is both exotic and explosive.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/dp/go/pl/ff/performance-1920-1920-1080-1080-crop-000000.jpg?v=8a1ab84cb2"
+      ],
+      "stills_focus": [
+        20.3
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "nicolas-roeg"
+    },
+    {
       "id": "nimas_club-kid-2026",
       "title": "Club Kid",
       "director": "Jordan Firstman",
@@ -1123,31 +972,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "18:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "18:40",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "21:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "15:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "19:15",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-15",
           "time": "19:15",
@@ -1189,14 +1013,39 @@ window.CINEMA_DATA = {
           "cinema": "nimas"
         },
         {
+          "date": "2026-12-18",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
           "date": "2026-12-19",
           "time": "17:30",
           "cinema": "nimas"
         },
         {
+          "date": "2026-12-19",
+          "time": "21:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:30",
+          "cinema": "fernando"
+        },
+        {
           "date": "2026-12-20",
           "time": "21:45",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:15",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-25",
@@ -1249,17 +1098,34 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/o-canto-das-florestas-2025",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "16:30",
-          "cinema": "fernando",
-          "labels": [
-            "Sessão especial"
-          ]
-        },
-        {
           "date": "2026-12-16",
           "time": "19:30",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "17:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "19:00",
+          "cinema": "fernando"
         }
       ],
       "rating": 3.94,
@@ -1409,11 +1275,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/victor-como-toda-a-gente-2026",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "14:45",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-18",
           "time": "15:30",
           "cinema": "nimas"
@@ -1450,32 +1311,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "10:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "17:45",
-          "cinema": "campo_alegre",
-          "labels": [
-            "Os êxitos do fim do ano"
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "time": "21:00",
-          "cinema": "campo_alegre",
-          "labels": [
-            "Os êxitos do fim do ano"
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-15",
           "time": "14:00",
           "cinema": "nimas"
@@ -1504,9 +1339,24 @@ window.CINEMA_DATA = {
           "cinema": "trindade"
         },
         {
+          "date": "2026-12-19",
+          "time": "11:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:00",
+          "cinema": "fernando"
+        },
+        {
           "date": "2026-12-23",
           "time": "21:00",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:15",
+          "cinema": "ideal"
         }
       ],
       "rating": 4.32,
@@ -1540,11 +1390,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/solaris-1972",
       "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "21:00",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-27",
           "time": "17:45",
@@ -1602,19 +1447,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "15:30",
-          "cinema": "campo_alegre",
-          "labels": [
-            "Os êxitos do fim do ano"
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-15",
           "time": "19:00",
           "cinema": "trindade"
@@ -1668,32 +1500,17 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/the-loneliest-man-in-town-2026",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "13:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "14:30",
-          "cinema": "fernando"
-        },
-        {
           "date": "2026-12-16",
           "time": "17:30",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:15",
+          "cinema": "fernando"
         }
       ],
-      "plot_pt": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical.",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
-        "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
-        "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
-      ],
-      "stills_focus": [
-        20.7,
-        40.2,
-        41.8
-      ]
+      "plot_pt": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical."
     },
     {
       "id": "nimas_fatherland-2026",
@@ -1708,26 +1525,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "11:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "16:45",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "17:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-15",
           "time": "14:30",
@@ -1760,13 +1557,53 @@ window.CINEMA_DATA = {
         },
         {
           "date": "2026-12-17",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-17",
           "time": "22:00",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "11:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:45",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-20",
           "time": "17:00",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:45",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-29",
@@ -1797,42 +1634,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "pawel-pawlikowski-1"
     },
     {
-      "id": "nimas_a-via-lactea-1969",
-      "title": "A Via Láctea",
-      "director": "Luis Buñuel",
-      "year": 1969,
-      "duration": 105,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/8/8/0/1/28801-the-milky-way-0-500-0-750-crop.jpg?v=b22fca5a70",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-via-lactea-1969",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "13:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.65,
-      "plot": "Two men, part tramp, part pilgrim, are on their way from France to Santiago de Compostela in Spain. On their way, they meet a vast assortment of characters—some truculent, some violent, and some bizarre; they experience many adventures—some mysterious, some erotic, some even supernatural.",
-      "plot_pt": "Pierre e Paul são dois peregrinos que estão a caminho de Santiago de Compostela. É uma viagem no espaço que se desdobra pelo tempo, e que lhes permite percorrer os grandes dogmas que pontuaram a história do catolicismo. Encontram um padre fugido de um asilo psiquiátrico, um chefe de mesa que estuda teologia e testemunham um duelo de esgrima entre um jesuíta e um jansenista. E assistem às Bodas de Canã, à cura falhada de dois cegos por Jesus Cristo, à Virgem Maria a dizer ao filho que se barbeie...",
-      "title_en": "The Milky Way",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/c8ae37fd-368e-4b66-a7d4-dd0b4657a9d71.jpg",
-        "https://medeiafilmes.com/uploads/library/08cf739e-386e-4675-869c-9a1a1a5d01941.jpg",
-        "https://medeiafilmes.com/uploads/library/4613988d-99ff-4cf8-8db3-26c6acb25f9d.jpg"
-      ],
-      "stills_focus": [
-        33.1,
-        43.3,
-        49.8
-      ],
-      "country": "Germany",
-      "director_lbxd_slug": "luis-bunuel"
-    },
-    {
       "id": "nimas_mulholland-drive-2001",
       "title": "Mulholland Drive",
       "director": "David Lynch",
@@ -1846,11 +1647,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/mulholland-drive-2001",
       "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "21:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-25",
           "time": "21:00",
@@ -1882,41 +1678,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "david-lynch"
-    },
-    {
-      "id": "nimas_andrei-rublev-1966",
-      "title": "Andrei Rublev",
-      "director": "Andrei Tarkovsky",
-      "year": 1966,
-      "duration": 189,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/5/7/51257-andrei-rublev-0-500-0-750-crop.jpg?v=150a45be3c",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/andrei-rublev-1966",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "17:45",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.44,
-      "plot": "An expansive Russian drama, this film focuses on the life of revered religious icon painter Andrei Rublev. Drifting from place to place in a tumultuous era, the peace-seeking monk eventually gains a reputation for his art. But after Rublev witnesses a brutal battle and unintentionally becomes involved, he takes a vow of silence and spends time away from his work. As he begins to ease his troubled soul, he takes steps towards becoming a painter once again.",
-      "plot_pt": "Um conto medieval arrebatador sobre a vida do maior pintor iconográfico russo. O fresco de um período turbulento do século XV na Rússia, marcado por lutas intermináveis entre príncipes rivais e invasões. Um filme sobre o poder das imagens e das sensações.",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/and_photo3.jpg",
-        "https://medeiafilmes.com/uploads/library/and_photo4.jpg",
-        "https://medeiafilmes.com/uploads/library/movie-70605198.jpg"
-      ],
-      "stills_focus": [
-        43.7,
-        41.0,
-        29.8
-      ],
-      "country": "USSR",
-      "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
       "id": "nimas_2046-2004",
@@ -2064,6 +1825,16 @@ window.CINEMA_DATA = {
           "cinema": "campo_alegre"
         },
         {
+          "date": "2026-12-17",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
           "date": "2026-12-18",
           "time": "21:00",
           "cinema": "campo_alegre"
@@ -2077,6 +1848,16 @@ window.CINEMA_DATA = {
           "date": "2026-12-19",
           "time": "18:45",
           "cinema": "campo_alegre"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "11:00",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-20",
@@ -2095,13 +1876,28 @@ window.CINEMA_DATA = {
         },
         {
           "date": "2026-12-21",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-21",
           "time": "21:30",
           "cinema": "nimas"
         },
         {
           "date": "2026-12-22",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-22",
           "time": "21:00",
           "cinema": "campo_alegre"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:00",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-23",
@@ -2518,11 +2314,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/you-can-see-everything-2026",
       "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "18:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-21",
           "time": "13:30",
@@ -4528,31 +4319,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "19:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "21:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "14:00",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "18:45",
-          "cinema": "ideal"
-        },
-        {
           "date": "2026-12-15",
           "time": "14:00",
           "cinema": "ideal"
@@ -4601,6 +4367,81 @@ window.CINEMA_DATA = {
           "date": "2026-12-16",
           "time": "21:00",
           "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:15",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "fernando"
         }
       ],
       "rating": 3.71,
@@ -4616,90 +4457,81 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrey-zvyagintsev-1"
     },
     {
-      "id": "batalha_sCyBpARr4GN6nHfc",
-      "title": "Coração, Coração",
-      "director": "João Canijo",
-      "year": 1990,
-      "duration": 3,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/8/7/0/152870-lovely-child-0-500-0-750-crop.jpg?v=243bcc9956",
+      "id": "fernando_adeus_mundo_cruel",
+      "title": "Adeus, Mundo Cruel",
+      "director": "Félix de Givry",
+      "year": 2026,
+      "duration": 93,
+      "poster": "https://freight.cargo.site/t/original/i/85b1ef57c30f66b3c939d5273db2007f938017f62a2c8ba5affeb2a9e76ce074/ADEUSMUNDOCRUEL_site.jpeg",
       "genres": [
-        "Crime",
         "Drama"
       ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/01-coracao-coracao",
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/ADEUS-MUNDO-CRUEL",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "18:15",
-          "cinema": "batalha"
+          "date": "2026-12-16",
+          "time": "19:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "19:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "14:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "17:00",
+          "cinema": "fernando"
         }
-      ],
-      "plot_pt": "“Coração, Coração” é o single (música de Manuel João Vieira e letra de Paulo Tunhas) e metáfora central das complicadas histórias de amor e solidão que caracterizam Filha da Mãe, segunda longa-metragem de João Canijo. A partir do universo do filme, este vídeo musical, protagonizado por Diogo Dória e Rita Blanco, é um divertido exercício kitsch que imita a estética da música popular portuguesa.",
-      "plot": "Maria is a sweet child. She hasn’t father and doesn’t like her mother. She has a boyfriend, A bandit who would like to change his class.",
-      "country": "Portugal",
-      "title_en": "Lovely Child",
-      "director_lbxd_slug": "joao-canijo"
+      ]
     },
     {
-      "id": "batalha_s9C8JzuWHHV8DviS",
-      "title": "Three Less Me",
-      "director": "João Canijo",
-      "year": 1988,
-      "duration": 3,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/9/5/5/6/369556-three-less-me-0-500-0-750-crop.jpg?v=d5d001f86f",
+      "id": "fernando_os_quatrocentos_golpes_ciclo_cinema_e_direito_sessa_o_especial",
+      "title": "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)",
+      "director": null,
+      "year": 2018,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/5/8/2/476582-cinema-is-coming-to-town-0-500-0-750-crop.jpg?v=cb85e04453",
       "genres": [
-        "Drama",
-        "Music",
-        "Romance"
+        "Family",
+        "Drama"
       ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/02-tres-menos-eu",
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/OS-QUATROCENTOS-GOLPES-CICLO-CINEMA-E-DIREITO-SESSAO-ESPECIAL",
       "sessions": [
         {
-          "date": "2026-12-13",
-          "time": "18:15",
-          "cinema": "batalha"
+          "date": "2026-12-18",
+          "time": "21:30",
+          "cinema": "fernando",
+          "labels": [
+            "Sessão especial"
+          ]
         }
       ],
-      "original_title": "Três Menos Eu",
-      "plot": "A young woman, working as sales-girl at a shopping center's music shop, wants someone with whom to share her secrets. A distant mother separating from her father, an aunt who emigrated to France, and her pre-adolescent sister, can't do - neither the boyfriend. Such a confident arrives unexpectedly - but then there are three of them, one too much. One leaves, but then another young man arrives, and there are three again. One must go. A sad young adult love story, told in the first person, singular - and ultimately alone, under the rain.",
-      "country": "France",
-      "director_lbxd_slug": "joao-canijo"
-    },
-    {
-      "id": "batalha_sw7YUBn5fdBbtdAM",
-      "title": "Hair",
-      "director": "Miloš Forman",
-      "year": 1979,
-      "duration": 121,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/0/2/0/46020-hair-0-500-0-750-crop.jpg?v=1316a198cb",
-      "genres": [
-        "Drama",
-        "Music",
-        "Comedy"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/hair",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "20:15",
-          "cinema": "batalha"
-        }
-      ],
-      "plot_pt": "As aventuras e desventuras de um grupo de adolescentes num colégio interno de freiras, em que Rosalind Russell interpreta a Madre Superiora. Com um elenco quase exclusivamente feminino, THE TROUBLE WITH ANGELS é o último filme que Ida Lupino realizou para o grande ecrã, quando voltou ao cinema como realizadora após dez anos de interregno passados na televisão. A exibir em cópia digital.",
-      "plot": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
-      "country": "Germany",
-      "rating": 3.71,
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/4yeRx7cGDMIzIkzLRhcw1LymSYC.jpg",
-        "https://image.tmdb.org/t/p/w1280/e7cTxDnHGQIozy0Os5r6HauL1Gz.jpg",
-        "https://image.tmdb.org/t/p/w1280/yCzHnuS9zH2T179UcD0wvFvTLOO.jpg"
-      ],
-      "stills_focus": [
-        28.8,
-        34.8,
-        22.1
-      ],
-      "director_lbxd_slug": "milos-forman"
+      "plot": "A itinerant cinema comes to Rita’s small town and she has the opportunity to go to the movies for the first time in a long time.",
+      "country": "Brazil",
+      "director_lbxd_slug": "gabriela-queiroz"
     },
     {
       "id": "batalha_sbRbad0w8Rp3CQUv",
@@ -5242,6 +5074,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5613,31 +5446,6 @@ window.CINEMA_DATA = {
       "country": "France",
       "rating": 3.49,
       "director_lbxd_slug": "joao-canijo"
-    },
-    {
-      "id": "trindade_9973",
-      "title": "Adeus a Matiora",
-      "director": "Elem Klimov",
-      "year": 1983,
-      "duration": 112,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/6/4/7/2/106472-farewell-0-500-0-750-crop.jpg?v=154a95f64d",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/adeus-a-matiora",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "21:30",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 3.98,
-      "plot": "Matyora is a small village on a beautiful island with the same name. The existence of the village is threatened with flooding by the construction of a dam. This is the story of the inhabitants of Matyora and their farewell to their homeland.",
-      "plot_pt": "Matiora é uma pequena aldeia, numa ilha com o mesmo nome. A existência da aldeia é ameaçada pela construção de uma barragem. Esta é a história dos habitantes de Matiora, que assistem ao fim da aldeia e se despedem da sua terra.",
-      "title_en": "Farewell",
-      "country": "USSR",
-      "director_lbxd_slug": "elem-klimov"
     },
     {
       "id": "trindade_9979",
@@ -6378,38 +6186,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "rodrigo-sorogoyen"
     },
     {
-      "id": "ideal_wild_horse_nine",
-      "title": "WILD HORSE NINE",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "festival": null,
-      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=75208",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "21:15",
-          "cinema": "ideal"
-        }
-      ],
-      "rating": 4.15,
-      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/alternative-backdrop/8/0/2/6/3/2/tmdb/tk3NDKJYKBAUOKJaH0qshGwCV01-1920-1920-1080-1080-crop-000000.jpg?v=1693d6f7b7"
-      ],
-      "stills_focus": [
-        59.6
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "martin-mcdonagh"
-    },
-    {
       "id": "ideal_os_christophers",
       "title": "OS CHRISTOPHERS",
       "director": "Steven Soderbergh",
@@ -6431,6 +6207,7 @@ window.CINEMA_DATA = {
       ],
       "rating": 3.52,
       "plot": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
+      "plot_pt": "Contagion (bra/prt: Contágio) é um filme estadunidense de 2011 dirigido por Steven Soderbergh e protagonizado por Matt Damon, Jude Law, Kate Winslet, Laurence Fishburne, Marion Cotillard, Gwyneth Paltrow, Bryan Cranston, Jennifer Ehle e Sanaa Lathan. Seu enredo trata da propagação de um vírus transmitido por fômites e das tentativas de pesquisadores, médicos e funcionários de saúde pública para identificar e conter a doença, da consequente perda de ordem social com o avanço da pandemia e a introdução de uma vacina para impedir sua propagação. Como outros filmes de Soderbergh, o espectador acompanha várias tramas interativas que se entrelaçam e complementam.\nApós trabalharem juntos em The Informant!, Soderbergh e o roteirista Scott Z. Burns discutiram um filme que descreve a rápida disseminação de um vírus, inspirado por eventos como o surto de SARS de 2002-2004 e a pandemia de gripe A de 2009.",
       "title_en": "The Christophers",
       "stills": [
         "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77"
@@ -6455,13 +6232,13 @@ window.CINEMA_DATA = {
       "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=75655",
       "sessions": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "time": "16:30",
           "cinema": "ideal"
         },
         {
-          "date": "2026-12-15",
-          "time": "16:30",
+          "date": "2026-12-21",
+          "time": "14:00",
           "cinema": "ideal"
         }
       ],
@@ -6477,52 +6254,9 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "judith-godreche"
-    },
-    {
-      "id": "campo_alegre_naza-2026",
-      "title": "Naza",
-      "director": "Yuval Abraham, Rachel Szor",
-      "year": 2026,
-      "duration": 80,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-500-0-750-crop.jpg?v=c34667d5c5",
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://medeiafilmes.com/filmes/naza-2026",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "21:30",
-          "cinema": "campo_alegre",
-          "labels": [
-            "Os êxitos do fim do ano"
-          ]
-        }
-      ],
-      "rating": 4.38,
-      "plot": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-      "plot_pt": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1920-1920-1080-1080-crop-000000.jpg?v=48df2c0386"
-      ],
-      "stills_focus": [
-        61.2
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "yuval-abraham"
     }
   ],
   "directors": {
-    "Rodolphe Marconi": {
-      "lbxd_slug": "rodolphe-marconi",
-      "photo": null,
-      "bio": "French film director"
-    },
-    "Louis Paxton": {
-      "lbxd_slug": "louis-paxton",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sundance_awards_2026_-_The_Incomer_-_Louis_Paxton_%2802%29.jpg/500px-Sundance_awards_2026_-_The_Incomer_-_Louis_Paxton_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "bio": "British filmmaker"
-    },
     "Frank Borzage": {
       "lbxd_slug": "frank-borzage",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Frank_Borzage_Best_Dramatic_Director_1929.jpg/500px-Frank_Borzage_Best_Dramatic_Director_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6533,13 +6267,8 @@ window.CINEMA_DATA = {
       "photo": null,
       "bio": "Hiroshi Shimizu  may refer to:"
     },
-    "Tiago Guedes": {
-      "lbxd_slug": "tiago-guedes",
-      "photo": null,
-      "bio": "Tiago Guedes (born 20 June 1971) is a Portuguese filmmaker. Most known for his films The Domain (2019) and Aquí (2026), and the television series Glória (2021)."
-    },
     "João Mário Grilo": {
-      "lbxd_slug": "joao-mario-grilo",
+      "lbxd_slug": null,
       "photo": null,
       "bio": "João Mário Lourenço Bagão Grilo (born 8 November 1958) is a Portuguese film director, author and professor, born in Figueira da Foz. He attended economics at the University of Coimbra but dropped out. In 1983, he graduated in sociology at Lisbon's ISCTE and in 1994 earned a Ph.D."
     },
@@ -6568,11 +6297,6 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/06/George_Cukor_-_1946.jpg/500px-George_Cukor_-_1946.jpg",
       "bio": "George Dewey Cukor ( KEW-kor; July 7, 1899 – January 24, 1983) was an American film director and producer. He mainly concentrated on comedies and literary adaptations. His career flourished at RKO when David O."
     },
-    "José Álvaro Morais": {
-      "lbxd_slug": "jose-alvaro-morais",
-      "photo": null,
-      "bio": "José Álvaro Morais (September 2, 1943 - January 30, 2004) was a Portuguese film director. His film O Bobo won the Golden Leopard at the 1987 Locarno International Film Festival."
-    },
     "Ben Sharpsteen": {
       "lbxd_slug": "ben-sharpsteen",
       "photo": null,
@@ -6587,6 +6311,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "woody-allen",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Woody_Allen_Cannes_2016.jpg/500px-Woody_Allen_Cannes_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Woody Allen (born Allan Stewart Konigsberg; November 30, 1935) is an American filmmaker, actor, writer, and comedian. In a career spanning more than seven decades, he has written for film, television, and theater. As a screenwriter, Allen holds the record of most wins (3) and nominations (16) for the Academy Award for Best Original Screenplay."
+    },
+    "Norman Taurog": {
+      "lbxd_slug": "norman-taurog",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Norman_Taurog_%281899%E2%80%931981%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bio": "Norman Rae Taurog (February 23, 1899 – April 7, 1981) was an American film director and screenwriter. From 1920 to 1968, Taurog directed 180 films. At the age of 32, he received the Academy Award for Best Director for Skippy (1931), becoming the youngest person to win the award for eight and a half decades."
     },
     "Filipe Melo": {
       "lbxd_slug": "filipe-melo-1",
@@ -6607,6 +6336,16 @@ window.CINEMA_DATA = {
       "lbxd_slug": "daniel-soares",
       "photo": null,
       "bio": "Daniel Soares Brites (born 9 November 1992) is a Portuguese footballer who plays for Swiss club Stade Nyonnais on loan from Servette FC, as a forward."
+    },
+    "Rita Azevedo Gomes": {
+      "lbxd_slug": null,
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Rita_Azevedo_Bilbon.jpg/500px-Rita_Azevedo_Bilbon.jpg",
+      "bio": "Rita Azevedo Gomes (born in 1952) is a Portuguese filmmaker. Her work, Characterized by its experimental style, have been recognized at many film festivals such as the Berlin International Film Festival, DocLisboa, and the Las Palmas de Gran Canaria International Film Festival."
+    },
+    "Nicholas Roeg, Donald Cammell": {
+      "lbxd_slug": "nicolas-roeg",
+      "photo": null,
+      "bio": null
     },
     "Jordan Firstman": {
       "lbxd_slug": "jordan-firstman",
@@ -6662,11 +6401,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "pawel-pawlikowski-1",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg/500px-Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Paweł Aleksander Pawlikowski (Polish: [ˈpavɛw alɛˈksandɛr pavliˈkɔfskʲi]; born 15 September 1957) is a Polish filmmaker. He garnered early praise for a string of documentaries in the 1990s and for his award-winning feature films of the 2000s, Last Resort (2000) and My Summer of Love (2004). His success continued into the 2010s with Ida (2013), which won the Academy Award for Best International Feature Film representing Poland."
-    },
-    "Luis Buñuel": {
-      "lbxd_slug": "luis-bunuel",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/LuisBu%C3%B1uel1929.jpg/500px-LuisBu%C3%B1uel1929.jpg",
-      "bio": "Luis Buñuel Portolés (Spanish: [ˈlwis βuˈɲwel poɾtoˈles]; 22 February 1900 – 29 July 1983) was a Spanish and Mexican filmmaker who worked in France, Mexico, and Spain. He has been widely considered by many film critics, historians, and directors to be one of the greatest and most influential filmmakers of all time. Buñuel's works are known for their avant-garde surrealism which was also infused with political commentary."
     },
     "David Lynch": {
       "lbxd_slug": "david-lynch",
@@ -6803,6 +6537,11 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Victor_Fleming_%281927_headshot%29.jpg/500px-Victor_Fleming_%281927_headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Victor Lonzo Fleming (February 23, 1889 – January 6, 1949) was an American film director, cinematographer, and producer. His most popular films were the historical drama Gone with the Wind, for which he won an Academy Award for Best Director, and the fantasy film The Wizard of Oz (both 1939). Those films are also in the top 10 of the American Film Institute's 2007 AFI's 100 Years...100 Movies list."
     },
+    "Tiago Guedes": {
+      "lbxd_slug": "tiago-guedes",
+      "photo": null,
+      "bio": "Tiago Guedes (born 20 June 1971) is a Portuguese filmmaker. Most known for his films The Domain (2019) and Aquí (2026), and the television series Glória (2021)."
+    },
     "Robert Eggers": {
       "lbxd_slug": "robert-eggers",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6818,15 +6557,15 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg/500px-Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Andrey Petrovich Zvyagintsev (Russian: Андрей Петрович Звягинцев, pronounced [ˈzvʲæɡʲɪntsɨf]; born 6 February 1964) is a Russian filmmaker. His films usually explore Russian society and politics in the 21st century, featuring bleak atmosphere and neo-noir style. His debut film The Return (2003) won the Golden Lion at the Venice Film Festival."
     },
+    "Félix de Givry": {
+      "lbxd_slug": null,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/F%C3%A9lix_de_Givry_2015.jpg/500px-F%C3%A9lix_de_Givry_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bio": "French actor and entrepreneur"
+    },
     "João Canijo": {
       "lbxd_slug": "joao-canijo",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/MKr25870_Jo%C3%A3o_Canijo_%28Mal_Viver%2C_Berlinale_2023%29.jpg/500px-MKr25870_Jo%C3%A3o_Canijo_%28Mal_Viver%2C_Berlinale_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "João Canijo (10 December 1957 – 29 January 2026) was a Portuguese film director. His film Get a Life was screened in the Un Certain Regard section at the 2001 Cannes Film Festival. His 2011 film Blood of My Blood was selected as the Portuguese entry for the Best Foreign Language Oscar at the 85th Academy Awards, but it did not make the final shortlist."
-    },
-    "Miloš Forman": {
-      "lbxd_slug": "milos-forman",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Milo%C5%A1_Forman_1999.jpg/500px-Milo%C5%A1_Forman_1999.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Jan Tomáš \"Miloš\" Forman (; Czech: [ˈmɪloʃ ˈforman]; 18 February 1932 – 13 April 2018) was a Czech and American film director, screenwriter, actor, and professor. He rose to fame in his native Czechoslovakia before emigrating to the United States in 1968. Over a career spanning six decades, Forman won two Academy Awards, a BAFTA Award, three Golden Globe Awards, a Golden Bear, a César Award, and the Czech Lion."
     },
     "Paulo Rocha": {
       "lbxd_slug": "paulo-rocha-1",
@@ -6917,11 +6656,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "leos-carax",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Leos_Carax_Cannes_2012.jpg/500px-Leos_Carax_Cannes_2012.jpg",
       "bio": "Alex Christophe Dupont (born 22 November 1960), best known as Leos Carax (French: [leɔs kaʁaks]), is a French film director, critic, and writer. Carax is noted for his poetic style and his tortured depictions of love. His first major work was Boy Meets Girl (1984), and his notable works include Les Amants du Pont-Neuf (1991), Pola X (1999), Holy Motors (2012) and Annette (2021)."
-    },
-    "Elem Klimov": {
-      "lbxd_slug": "elem-klimov",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Moscow_20200916_122131.jpg/500px-Moscow_20200916_122131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "bio": "Elem Germanovich Klimov (Russian: Элем Германович Климов; 9 July 1933 – 26 October 2003) was a Soviet and Russian filmmaker. He studied at the Gerasimov Institute of Cinematography, and was married to film director Larisa Shepitko. Klimov is best known for his final film, Come and See (Иди и смотри), which follows a teenage boy in German-occupied Byelorussia during World War Two and which received universal acclaim."
     },
     "Denis Villeneuve": {
       "lbxd_slug": "denis-villeneuve",
@@ -7032,12 +6766,16 @@ window.CINEMA_DATA = {
       "lbxd_slug": "judith-godreche",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Judith_Godr%C3%A8che_2007.jpg/500px-Judith_Godr%C3%A8che_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Judith Godrèche (French pronunciation: [ʒydit ɡɔdʁɛʃ]; born 23 March 1972 in Paris) is a French actress, author and feminist activist, who has appeared in more than 30 films."
-    },
-    "Yuval Abraham, Rachel Szor": {
-      "lbxd_slug": "yuval-abraham",
-      "photo": null,
-      "bio": null
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "cinema": "Medeia Nimas",
+      "error": "Não foi possível extrair global.data para Nimas"
+    },
+    {
+      "cinema": "Campo Alegre",
+      "error": "Não foi possível extrair global.data para Campo Alegre"
+    }
+  ]
 };
