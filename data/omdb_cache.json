@@ -104028,7 +104028,16 @@
       ]
     },
     "dir_checked": true,
-    "stills": null
+    "stills_focus": [
+      20.7,
+      40.2,
+      41.8
+    ],
+    "stills": [
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
+    ]
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -113995,7 +114004,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "44439"
+    "tmdb_id": "44439",
+    "wiki_tries": 1
   },
   "Adeus, Mundo Cruel|2026": {
     "lbxd": null,
@@ -114006,6 +114016,31 @@
     "stills": null
   },
   "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)|None": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/5/8/2/476582-cinema-is-coming-to-town-0-500-0-750-crop.jpg?v=cb85e04453",
+      "description": "A itinerant cinema comes to Rita’s small town and she has the opportunity to go to the movies for the first time in a long time.",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "country": "Brazil",
+      "lb_director": "Gabriela Queiroz",
+      "lb_director_slug": "gabriela-queiroz",
+      "lb_year": 2018,
+      "lb_title": "Sessão Especial",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "547712"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "547712"
+  },
+  "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)|2018": {
     "lbxd": {
       "rating": null,
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/5/8/2/476582-cinema-is-coming-to-town-0-500-0-750-crop.jpg?v=cb85e04453",

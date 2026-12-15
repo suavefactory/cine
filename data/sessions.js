@@ -180,7 +180,8 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage"
+      "director_lbxd_slug": "frank-borzage",
+      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
     },
     {
       "id": "cinemateca_20614",
@@ -1510,7 +1511,17 @@ window.CINEMA_DATA = {
           "cinema": "fernando"
         }
       ],
-      "plot_pt": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical."
+      "plot_pt": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical.",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
+        "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
+        "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
+      ],
+      "stills_focus": [
+        20.7,
+        40.2,
+        41.8
+      ]
     },
     {
       "id": "nimas_fatherland-2026",
@@ -5074,7 +5085,6 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
-      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -6207,7 +6217,6 @@ window.CINEMA_DATA = {
       ],
       "rating": 3.52,
       "plot": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
-      "plot_pt": "Contagion (bra/prt: Contágio) é um filme estadunidense de 2011 dirigido por Steven Soderbergh e protagonizado por Matt Damon, Jude Law, Kate Winslet, Laurence Fishburne, Marion Cotillard, Gwyneth Paltrow, Bryan Cranston, Jennifer Ehle e Sanaa Lathan. Seu enredo trata da propagação de um vírus transmitido por fômites e das tentativas de pesquisadores, médicos e funcionários de saúde pública para identificar e conter a doença, da consequente perda de ordem social com o avanço da pandemia e a introdução de uma vacina para impedir sua propagação. Como outros filmes de Soderbergh, o espectador acompanha várias tramas interativas que se entrelaçam e complementam.\nApós trabalharem juntos em The Informant!, Soderbergh e o roteirista Scott Z. Burns discutiram um filme que descreve a rápida disseminação de um vírus, inspirado por eventos como o surto de SARS de 2002-2004 e a pandemia de gripe A de 2009.",
       "title_en": "The Christophers",
       "stills": [
         "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77"
