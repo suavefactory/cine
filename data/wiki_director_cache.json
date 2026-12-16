@@ -3599,5 +3599,20 @@
     "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Norman_Taurog_%281899%E2%80%931981%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "bio": "Norman Rae Taurog (February 23, 1899 – April 7, 1981) was an American film director and screenwriter. From 1920 to 1968, Taurog directed 180 films. At the age of 32, he received the Academy Award for Best Director for Skippy (1931), becoming the youngest person to win the award for eight and a half decades.",
     "tries": 1
+  },
+  "Max Nosseck": {
+    "photo": null,
+    "bio": "Max Nosseck (1902 – 1972) was a German film director, actor and screenwriter. Having entered the German film industry during the Weimar Republic he was forced into exile from Nazi Germany. He worked in a variety of countries the next few years before settling in Hollywood.",
+    "tries": 1
+  },
+  "Arthur Duarte": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Arthur_Duarte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bio": "Arthur Duarte (1895–1982) was a Portuguese actor, screenwriter, production designer  and film director. Originally beginning his career in cinema as an actor, he played several small roles in Germany, France, Switzerland and Austria. He made his feature film debut with the 1938 adaptation of Júlio Dinis's novel, Os Fidalgos da Casa Mourisca.",
+    "tries": 1
+  },
+  "NOVAS CURTAS PORTUGUESAS": {
+    "photo": null,
+    "bio": null,
+    "tries": 1
   }
 }

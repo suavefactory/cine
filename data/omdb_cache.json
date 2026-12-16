@@ -104028,7 +104028,16 @@
       ]
     },
     "dir_checked": true,
-    "stills": null
+    "stills_focus": [
+      20.7,
+      40.2,
+      41.8
+    ],
+    "stills": [
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0001_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0007_web.jpg",
+      "https://medeiafilmes.com/uploads/library/tlmit_still_0005_web.jpg"
+    ]
   },
   "Barry Lyndon|1975": {
     "lbxd": {
@@ -113996,15 +114005,47 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "44439",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "Adeus, Mundo Cruel|2026": {
     "lbxd": null,
-    "omdb": null,
+    "omdb": {
+      "Title": "Adieu monde cruel",
+      "Year": "2026",
+      "Rated": "N/A",
+      "Released": "20 May 2026",
+      "Runtime": "93 min",
+      "Genre": "Drama, Romance",
+      "Director": "Félix de Givry",
+      "Writer": "Félix de Givry, Marie-Stéphane Imbert",
+      "Actors": "Milo Machado-Graner, Jane Beever, Françoise Lebrun",
+      "Plot": "14-year-old Otto vanishes after writing goodbye letters to his classmates. Everyone thinks he's dead, but his classmate Léna spots him walking the streets one night.",
+      "Language": "N/A",
+      "Country": "France, Belgium",
+      "Awards": "1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BY2M0ZmNjZGQtMGJiYy00ZGQ0LWFjZWItN2E3NTRkYWVlZTg1XkEyXkFqcGc@._V1_QL75_UY562_CR277,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.8/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "5.8",
+      "imdbVotes": "14",
+      "imdbID": "tt34427439",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
     "wiki": null,
     "cinema": {},
     "dir_checked": true,
-    "stills": null
+    "stills": null,
+    "tmdb_id": "1352304"
   },
   "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)|None": {
     "lbxd": {
@@ -114055,5 +114096,211 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "547712"
+  },
+  "Brinquedos Óticos|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Black Beauty|1946": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/7/7/9/4/9/177949-black-beauty-0-500-0-750-crop.jpg?v=9ce4ffbfb6",
+      "description": "Based on Anna Sewell's novel. In rural England of the 1880's, widower Squire Wendon is rearing his young daughter Anne. Her father has forbidden her to be present when their mare, \"Duchess,\" gives birth. Anne sneaks out to the stable, however, and is discovered by her father who forbids her ever to ride Duchess again. Despite this punishment, he gives Anne Duchess's colt because it is her birthday, and she names him \"Black Beauty.\"",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Max Nosseck",
+      "lb_director_slug": "max-nosseck",
+      "lb_year": 1946,
+      "lb_title": "Black Beauty",
+      "backdrop": null,
+      "imdb_id": "tt0038361",
+      "tmdb_id": "254138"
+    },
+    "omdb": {
+      "Title": "Black Beauty",
+      "Year": "1946",
+      "Rated": "Passed",
+      "Released": "29 Aug 1946",
+      "Runtime": "74 min",
+      "Genre": "Drama, Family, Romance",
+      "Director": "Max Nosseck",
+      "Writer": "Anna Sewell, Lillie Hayward, Agnes Christine Johnston",
+      "Actors": "Mona Freeman, Richard Denning, Evelyn Ankers",
+      "Plot": "A young English girl is raising a horse named Black Beauty into a prize-winner. The motherless girl is thrown into a panic after Beauty disappears.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMzYzNDc4MTYzMF5BMl5BanBnXkFtZTgwMDU3ODUwMjE@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.9/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "5.9",
+      "imdbVotes": "293",
+      "imdbID": "tt0038361",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "254138"
+  },
+  "Utaonna Oboegaki|1941": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Notes of an Itinerant Performer",
+      "Year": "1941",
+      "Rated": "N/A",
+      "Released": "16 Mar 1941",
+      "Runtime": "98 min",
+      "Genre": "Drama",
+      "Director": "Hiroshi Shimizu",
+      "Writer": "Kihan Nagase, Taketaka Yagisawa",
+      "Actors": "Yaeko Mizutani, Ken Uehara, Hideo Fujino",
+      "Plot": "N/A",
+      "Language": "Japanese, English",
+      "Country": "Japan",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMGMzMTU4MGEtNDVlNC00YWNhLWI4YjQtNWFjNDljYTY0OTYyXkEyXkFqcGdeQXVyMzMyMjAzNg@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.3",
+      "imdbVotes": "96",
+      "imdbID": "tt0428002",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Parabéns, Senhor Vicente!|1954": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Nubes de verano",
+      "Year": "1955",
+      "Rated": "N/A",
+      "Released": "19 Sep 1955",
+      "Runtime": "88 min",
+      "Genre": "Drama, Comedy",
+      "Director": "Arthur Duarte",
+      "Writer": "Arthur Duarte, Silva Tavares",
+      "Actors": "Manuel Santos Carvalho, Anna Paula, Maria Olguim",
+      "Plot": "Vicente a simple and honest shopkeeper, who is desperate as he can't pay a letter of credit the next day. He humbly asks a few people he knows are well-off to lend him the money, and one by one they all refuse, with lame excuses. Lat",
+      "Language": "Portuguese",
+      "Country": "Spain, Portugal",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMjEzOTE5NjgwN15BMl5BanBnXkFtZTcwMzgyNDMzMQ@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.5/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "5.5",
+      "imdbVotes": "9",
+      "imdbID": "tt0047289",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "The River|1929": {
+    "lbxd": {
+      "rating": 3.71,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/6/88766-the-river-0-500-0-750-crop.jpg?v=f88c4f16b1",
+      "description": "Passion carried an innocent boy and a worldly woman beyond the barriers of conscience.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1928,
+      "lb_title": "The River",
+      "backdrop": null,
+      "imdb_id": "tt0020335",
+      "tmdb_id": "110736"
+    },
+    "omdb": {
+      "Title": "The River",
+      "Year": "1928",
+      "Rated": "N/A",
+      "Released": "06 Oct 1929",
+      "Runtime": "84 min",
+      "Genre": "Drama, Romance",
+      "Director": "Frank Borzage",
+      "Writer": "John Hunter Booth, Dwight Cummins, Philip Klein",
+      "Actors": "Charles Farrell, Mary Duncan, Ivan Linow",
+      "Plot": "A naïve young man is working on a logging camp beside a turbulent river. When it closes for winter, he opts to stay for the experience. He meets a woman who was the girlfriend of the outfit's boss--who was recently locked up for m...",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "3 wins",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTAzNDM2YmUtMDNjMS00NWY0LTk5MDUtYjcwZGU1N2EzOTRmXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.3",
+      "imdbVotes": "675",
+      "imdbID": "tt0020335",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "110736"
+  },
+  "O DIA MAIS CURTO|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }
