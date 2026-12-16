@@ -114302,5 +114302,61 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null
+  },
+  "The River|1928": {
+    "lbxd": {
+      "rating": 3.71,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/6/88766-the-river-0-500-0-750-crop.jpg?v=f88c4f16b1",
+      "description": "Passion carried an innocent boy and a worldly woman beyond the barriers of conscience.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "country": "USA",
+      "lb_director": "Frank Borzage",
+      "lb_director_slug": "frank-borzage",
+      "lb_year": 1928,
+      "lb_title": "The River",
+      "backdrop": null,
+      "imdb_id": "tt0020335",
+      "tmdb_id": "110736"
+    },
+    "omdb": {
+      "Title": "The River",
+      "Year": "1928",
+      "Rated": "N/A",
+      "Released": "06 Oct 1929",
+      "Runtime": "84 min",
+      "Genre": "Drama, Romance",
+      "Director": "Frank Borzage",
+      "Writer": "John Hunter Booth, Dwight Cummins, Philip Klein",
+      "Actors": "Charles Farrell, Mary Duncan, Ivan Linow",
+      "Plot": "A naïve young man is working on a logging camp beside a turbulent river. When it closes for winter, he opts to stay for the experience. He meets a woman who was the girlfriend of the outfit's boss--who was recently locked up for m...",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "3 wins",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTAzNDM2YmUtMDNjMS00NWY0LTk5MDUtYjcwZGU1N2EzOTRmXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.3",
+      "imdbVotes": "675",
+      "imdbID": "tt0020335",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "110736"
   }
 }
