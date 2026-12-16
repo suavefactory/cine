@@ -86387,7 +86387,9 @@
     },
     "omdb": null,
     "wiki": null,
-    "cinema": {},
+    "cinema": {
+      "plot_pt": "Ao longo da última década, Paula Gaitán visitou e filmou Ken e Flo Jacobs em Nova Iorque. Entre a casa do casal, arca de tesouros onde as imagens proliferam e as memórias de mais de 60 anos de fabricação de filmes se materializam em todos os objetos, e a esquina do Anthology Film Archive, este filme é um encontro entre três artistas numa cidade atravessada pela história do cinema experimental. Conversas, estranhamentos, distâncias e aproximações, resgatam o filme da biografia e transformam-no num ensaio poético sobre três vidas dedicadas à experiência radical do cinema. About Space and Depth, o mais recente filme de Gaitán, teve estreia mundial no Doclisboa."
+    },
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1796047"
@@ -114293,7 +114295,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "110736"
+    "tmdb_id": "110736",
+    "wiki_tries": 1
   },
   "O DIA MAIS CURTO|None": {
     "lbxd": null,
@@ -114359,5 +114362,2544 @@
     "stills": null,
     "tmdb_id": "110736",
     "wiki_tries": 1
+  },
+  "Minnie and Moskowitz|1971": {
+    "lbxd": {
+      "rating": 3.86,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/8/3/6/36836-minnie-and-moskowitz-0-500-0-750-crop.jpg?v=a4b961c8a7",
+      "description": "Depressed and jaded after being dumped by her married boyfriend, aging beauty Minnie Moore wonders if she'll ever find love. After shaggy-haired parking lot attendant Seymour Moskowitz comes to her defense from an angry and rebuffed blind date, he falls hopelessly in love with her despite their myriad differences. Minnie reluctantly agrees to a date with Moskowitz, and, slowly but surely, an unlikely romance blossoms between the two.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "country": "USA",
+      "lb_director": "John Cassavetes",
+      "lb_director_slug": "john-cassavetes",
+      "lb_year": 1971,
+      "lb_title": "Minnie and Moskowitz",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/2v/hc/0t/ac/minnie-1920-1920-1080-1080-crop-000000.jpg?v=8d0d5a0aa5",
+      "imdb_id": "tt0067433",
+      "tmdb_id": "24349"
+    },
+    "omdb": {
+      "Title": "Minnie and Moskowitz",
+      "Year": "1972",
+      "Rated": "GP",
+      "Released": "21 Jul 1972",
+      "Runtime": "114 min",
+      "Genre": "Comedy, Drama, Romance",
+      "Director": "John Cassavetes",
+      "Writer": "John Cassavetes",
+      "Actors": "Gena Rowlands, Seymour Cassel, Val Avery",
+      "Plot": "A museum curator falls in love with a crazy parking attendant.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "2 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNjc2N2MxYzUtMTFhOS00MmZmLWIyNDktMTEwNTEzNjRjMjAzXkEyXkFqcGc@._V1_QL75_UX380_CR0,6,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.2/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "82%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "67/100"
+        }
+      ],
+      "Metascore": "67",
+      "imdbRating": "7.2",
+      "imdbVotes": "5,912",
+      "imdbID": "tt0067433",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Seymour Moskowitz (Seymour Cassel), um beatnik desajeitado, troca Nova Iorque por Los Angeles, onde conhece Minnie Moore (Gena Rowlands), uma funcionária de museu, desencantada pelo amor e presa à memória de um homem casado. Apesar das diferenças e de uma desastrada aproximação, Seymour apaixona-se perdidamente e Minnie aceita, a custo, dar uma oportunidade à relação. No meio da profunda solidão de ambos, nasce um romance inesperado, tão cómico quanto comovente. Uma história de afetos marginais e personagens à deriva, que consolida um método de trabalho com os atores e com a realidade que os circunda, que muito influenciou João Canijo."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      22.2
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/2v/hc/0t/ac/minnie-1920-1920-1080-1080-crop-000000.jpg?v=8d0d5a0aa5"
+    ],
+    "tmdb_id": "24349"
+  },
+  "The Devil's Backbone|2001": {
+    "lbxd": {
+      "rating": 3.82,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/3/4/51034-the-devils-backbone-0-500-0-750-crop.jpg?v=f537c23425",
+      "description": "Spain, 1939. In the last days of the Spanish Civil War, the young Carlos arrives at the Santa Lucía orphanage, where he will make friends and enemies as he follows the quiet footsteps of a mysterious presence eager for revenge.",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Drama",
+        "Fantasy"
+      ],
+      "country": "Spain",
+      "lb_director": "Guillermo del Toro",
+      "lb_director_slug": "guillermo-del-toro",
+      "lb_year": 2001,
+      "lb_title": "The Devil's Backbone",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/mm/ij/04/3v/the-devils-backbone-1920-1920-1080-1080-crop-000000.jpg?v=5f08e0ff2a",
+      "imdb_id": "tt0256009",
+      "tmdb_id": "1433"
+    },
+    "omdb": {
+      "Title": "The Devil's Backbone",
+      "Year": "2001",
+      "Rated": "R",
+      "Released": "20 Apr 2001",
+      "Runtime": "106 min",
+      "Genre": "Drama, Horror, Thriller",
+      "Director": "Guillermo del Toro",
+      "Writer": "Guillermo del Toro, Antonio Trashorras, David Muñoz",
+      "Actors": "Marisa Paredes, Eduardo Noriega, Federico Luppi",
+      "Plot": "After Carlos - a 12-year-old whose father has died in the Spanish Civil War - arrives at an ominous boys' orphanage, he discovers the school is haunted and has many dark secrets which he must uncover.",
+      "Language": "Spanish",
+      "Country": "Spain, Mexico",
+      "Awards": "6 wins & 11 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZmUzNWM1NTktMTkwNC00OGFhLTgyNmEtYjE3ZTg5MmE3NzlmXkEyXkFqcGc@._V1_QL75_UX380_CR0,11,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "92%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "78/100"
+        }
+      ],
+      "Metascore": "78",
+      "imdbRating": "7.3",
+      "imdbVotes": "76,833",
+      "imdbID": "tt0256009",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$755,249",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Espanha, finais da década de 1930. Após perder o pai, Carlos é deixado no colégio de Santa Lucía, uma instituição que acolhe crianças órfãs num país marcado pelo conflito. Sob a autoridade da diretora Carmen e do afável professor Casares, o local esconde um passado sombrio. Imerso neste universo fechado, cujas regras desconhece, Carlos desvenda, pouco a pouco, os segredos escondidos entre aquelas paredes, incluindo o fantasma de um jovem que vagueia pelos corredores. Produzido e agora restaurado pela El Deseo, dos irmãos Almodóvar, e com Marisa Paredes e Eduardo Noriega no elenco, o filme recorre ao terror gótico para expor os traumas da Guerra Civil Espanhola e tecer uma crítica ao fascismo."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      39.8
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/mm/ij/04/3v/the-devils-backbone-1920-1920-1080-1080-crop-000000.jpg?v=5f08e0ff2a"
+    ],
+    "tmdb_id": "1433"
+  },
+  "Memory of Memory|2013": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "&gt;Memory of Memory",
+      "Year": "2013",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "N/A",
+      "Genre": "Documentary, Short",
+      "Director": "Paula Gaitán",
+      "Writer": "Paula Gaitán",
+      "Actors": "N/A",
+      "Plot": "Reviewing home videos, filmmaker Paula Gaitán constructs a curious narrative about her youth while talking to her children. A filmic note in the form of an essay based on material made in Super 8. \"Of which there are no limits, an...",
+      "Language": "Portuguese",
+      "Country": "Brazil",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BOGI5ZDFjYjktOGMwMS00ZGFlLThkOTEtOTkyMWJhYWE0OTI0XkEyXkFqcGdeQXVyMTMxNjE3MzUy._V1_SX300.jpg",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt15041888",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Paula Gaitán reuniu, desde a adolescência, um conjunto de imagens e materiais, do Super 8 ao digital, que viriam a ser não só pontos de partida para os seus filmes, mas também elementos de uma cosmogonia idiossincrática, matérias prontas a oferecer formas de ordenar, sentir e pensar o mundo. Muito longe da biografia, este filme é uma colagem eloquente de memórias não só da vida, como das suas imagens. Conversas com os filhos, fragmentos de histórias ou, como diz a cineasta, “uma espécie de ‘filme-anotações’, pequenas composições musicais, ensaios do quotidiano”."
+    },
+    "dir_checked": true,
+    "stills": null
+  },
+  "Uaka|1988": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/1/1/1/5/421115-uaka-0-500-0-750-crop.jpg?v=70fc342a94",
+      "description": "In Xingu, the Quarup - a great festive event in which men steal the divine fire, spreading it over the earth - is celebrated every year in the Kamaiurá village. Nine tribes take part in the ritual to the sound of uruá flutes, where the pajés (shamans) Tucuma, Sapaim and Prepori, among others, are present.",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "Brazil",
+      "lb_director": "Paula Gaitán",
+      "lb_director_slug": "paula-gaitan",
+      "lb_year": 1988,
+      "lb_title": "Uaka",
+      "backdrop": null,
+      "imdb_id": "tt5214278",
+      "tmdb_id": "490566"
+    },
+    "omdb": {
+      "Title": "Sky",
+      "Year": "1988",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "62 min",
+      "Genre": "Documentary",
+      "Director": "Paula Gaitán",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "In the midst of the Brazilian jungle, near the mountains separating the Amazon River from Bolivia lies the Xingu, a region unknown to outsiders as recently as twenty years ago. The Xingu creation myth is the subject of this first ...",
+      "Language": "Portuguese",
+      "Country": "Brazil",
+      "Awards": "1 win",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZTNlZTc4ZTQtZmIyNC00OWU5LWEzYjMtNTdiMTAxYzViMTViXkEyXkFqcGdeQXVyNDY2NDMxNDY@._V1_SX300.jpg",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "10",
+      "imdbID": "tt5214278",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Na sua primeira longa-metragem, Paula Gaitán acompanha, no coração do Xingu, a comunidade Kamaiurá e o Kuarup, ritual fúnebre que celebra os mortos numa grande festa em que os homens roubam o fogo divino e o espalham pela terra. Nove nações reúnem-se ao som de flautas de uruá. Numa montagem ágil e surpreendente, revela-se uma cosmovisão e as suas formas de vida. Paralelamente, a paisagem de Brasília irrompe gradualmente, como um oponente. O filme compõe um testemunho sensorial das memórias e da resistência deste povo, da sua força cultural e ambição de diversidade."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "490566"
+  },
+  "Film this!|2025": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/8/2/2/3/2/1582232-film-this-0-500-0-750-crop.jpg?v=432c4ac3d5",
+      "description": "Two filmmakers must set aside their history to film a crucial scene. Egos clash and tensions rise as everything unravels before day's end. A film that could only have been made once, shot sequentially, without takes, always in character.",
+      "genres": [
+        "Comedy"
+      ],
+      "country": "Portugal",
+      "lb_director": "Ricardo Teixeira",
+      "lb_director_slug": "ricardo-teixeira-4",
+      "lb_year": 2025,
+      "lb_title": "Film this!",
+      "backdrop": null,
+      "imdb_id": "tt33317612",
+      "tmdb_id": "1714470"
+    },
+    "omdb": {
+      "Title": "Film this!",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "01 Jun 2025",
+      "Runtime": "99 min",
+      "Genre": "Comedy",
+      "Director": "Ricardo Teixeira",
+      "Writer": "Ricardo Teixeira, Diana da Piedade",
+      "Actors": "Fábio Alves, Bruno Miguel Vieira, Sara Cecília",
+      "Plot": "Two filmmakers must set aside their history to film a crucial scene. Egos clash and tensions rise as everything unravels before day's end. A film that could only have been made once, shot sequentially, without takes, always in cha...",
+      "Language": "Portuguese, English",
+      "Country": "Portugal",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNGI4MmY2ZGItOTM0OS00ZjIxLWJmOTgtODkzNjJjMGIxYmE1XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "8.0",
+      "imdbVotes": "49",
+      "imdbID": "tt33317612",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Sessão apresentada por Ricardo Teixeira. Entrada gratuita, mediante levantamento de bilhete no próprio dia. Limitado a dois bilhetes por pessoa."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1714470"
+  },
+  "The Devils|1971": {
+    "lbxd": {
+      "rating": 4.28,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-500-0-750-crop.jpg?v=368cfcdfad",
+      "description": "A charismatic 17th-century French priest becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​",
+      "genres": [
+        "Drama",
+        "History",
+        "Horror"
+      ],
+      "country": "UK",
+      "lb_director": "Ken Russell",
+      "lb_director_slug": "ken-russell",
+      "lb_year": 1971,
+      "lb_title": "The Devils",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/7s/38/js/nr/devils-1920-1920-1080-1080-crop-000000.jpg?v=647a960c7d",
+      "imdb_id": "tt0066993",
+      "tmdb_id": "31767"
+    },
+    "omdb": {
+      "Title": "The Devils",
+      "Year": "1971",
+      "Rated": "NC-17",
+      "Released": "16 Jul 1971",
+      "Runtime": "111 min",
+      "Genre": "Biography, Drama, History",
+      "Director": "Ken Russell",
+      "Writer": "Ken Russell, John Whiting, Aldous Huxley",
+      "Actors": "Vanessa Redgrave, Oliver Reed, Dudley Sutton",
+      "Plot": "In 17th-century France, Father Urbain Grandier's protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun's accusation of witchcraft.",
+      "Language": "English, Latin",
+      "Country": "United Kingdom",
+      "Awards": "4 wins total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTU0MDhkNGMtOGU5ZC00ZThlLWE5YmItNWVkZDY4MzY2ZDJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.8/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "55%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "68/100"
+        }
+      ],
+      "Metascore": "68",
+      "imdbRating": "7.8",
+      "imdbVotes": "26,363",
+      "imdbID": "tt0066993",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$3,940,146",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Considerado um dos filmes mais controversos e censurados da história do cinema, a obra de Russell baseia-se em The Devils of Loudun, de Aldous Huxley, para retratar a ascensão e queda de Urbain Grandier (Oliver Reed), um padre francês do século XVII. As suas visões pouco ortodoxas sobre sexo e religião despertam a devoção de um grupo fervoroso de freiras, com destaque para a irmã Jeanne (Vanessa Redgrave). Quando um ambicioso Cardeal vê em Grandier uma ameaça ao seu poder, acusa-o de satanismo na sequência das alegadas possessões de Loudun. A cópia que apresentamos, fiel à visão do realizador, foi recentemente restaurada pela Warner Bros e exibida na secção Cannes Classics."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      44.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/7s/38/js/nr/devils-1920-1920-1080-1080-crop-000000.jpg?v=647a960c7d"
+    ],
+    "tmdb_id": "31767"
+  },
+  "Mouchette|1967": {
+    "lbxd": {
+      "rating": 4.01,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/7/3/50973-mouchette-0-500-0-750-crop.jpg?v=60e4c66e18",
+      "description": "A young girl living in the French countryside suffers constant indignities at the hand of alcoholism and her fellow man.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Robert Bresson",
+      "lb_director_slug": "robert-bresson",
+      "lb_year": 1967,
+      "lb_title": "Mouchette",
+      "backdrop": null,
+      "imdb_id": "tt0061996",
+      "tmdb_id": "1561"
+    },
+    "omdb": {
+      "Title": "Mouchette",
+      "Year": "1967",
+      "Rated": "Not Rated",
+      "Released": "12 Mar 1970",
+      "Runtime": "81 min",
+      "Genre": "Drama",
+      "Director": "Robert Bresson",
+      "Writer": "Georges Bernanos, Robert Bresson",
+      "Actors": "Nadine Nortier, Jean-Claude Guilbert, Marie Cardinal",
+      "Plot": "A young girl living in the French countryside suffers constant indignities at the hand of alcoholism and her fellow man.",
+      "Language": "French",
+      "Country": "France",
+      "Awards": "5 wins & 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTZkOTU2M2QtYzQxOS00MGIxLWIyNTUtN2Q1MWEzZGVlYmFiXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.7/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "88%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.7",
+      "imdbVotes": "13,316",
+      "imdbID": "tt0061996",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Num meio rural pobre e isolado, Mouchette cresce entre um pai negligente e uma mãe doente. Uma noite, assiste ao confronto entre um guarda e um caçador — e o encontro com este último revela-se devastador. Partindo de um romance de Georges Bernanos — autor de Journal d’un curé de campagne, que Bresson já adaptara para cinema em 1951 —, Mouchette acompanha o destino de uma jovem a quem o mundo parece negar qualquer amparo. Segundo o cineasta, a obra é um “testemunho da miséria e da crueldade, que estão por todo o lado”."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1561"
+  },
+  "Valmont|1989": {
+    "lbxd": {
+      "rating": 3.41,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/8/8/9/26889-valmont-0-500-0-750-crop.jpg?v=a461eb3417",
+      "description": "Set in Baroque France, a scheming widow and her lover make a bet regarding the corruption of a recently married woman. The lover, Valmont, bets that he can seduce her, even though she is an honorable woman. If he wins, he can have his lover to do as he will. However, in the process of seducing the married woman, Valmont falls in love.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "country": "France",
+      "lb_director": "Miloš Forman",
+      "lb_director_slug": "milos-forman",
+      "lb_year": 1989,
+      "lb_title": "Valmont",
+      "backdrop": null,
+      "imdb_id": "tt0098575",
+      "tmdb_id": "37606"
+    },
+    "omdb": {
+      "Title": "Valmont",
+      "Year": "1989",
+      "Rated": "R",
+      "Released": "17 Nov 1989",
+      "Runtime": "137 min",
+      "Genre": "Drama, Romance",
+      "Director": "Miloš Forman",
+      "Writer": "Choderlos de Laclos, Jean-Claude Carrière, Miloš Forman",
+      "Actors": "Colin Firth, Annette Bening, Meg Tilly",
+      "Plot": "France before 1789: When a widow hears that her lover is to marry her cousin's daughter, she asks playboy Valmont to take the girl's virginity. But first she wagers him, with her body as prize, to seduce a virtuous young married w...",
+      "Language": "English",
+      "Country": "United Kingdom, France, United States",
+      "Awards": "Nominated for 1 Oscar. 3 wins & 5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNjU3Nzk0NTAyNl5BMl5BanBnXkFtZTcwMzIwMzc3NA@@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "50%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "55/100"
+        }
+      ],
+      "Metascore": "55",
+      "imdbRating": "7.0",
+      "imdbVotes": "15,558",
+      "imdbID": "tt0098575",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$1,132,112",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Protagonizado por Colin Firth, Annette Bening e Meg Tilly, este elegante romance de época transporta-nos para a aristocracia francesa do século XVIII. A manipuladora Marquesa de Merteuil convence o sedutor Visconde de Valmont a arruinar o casamento do antigo amante, seduzindo a jovem Cécile antes do matrimónio. Como parte do jogo, Valmont deve ainda conquistar a virtuosa e casada Madame de Tourvel, mas acaba inesperadamente apaixonado por ela. Baseado no célebre romance Les liaisons dangereuses, de Choderlos de Laclos, o filme apresenta personagens inconformadas que desafiam e transgridem as regras sociais e morais da sua época, num universo de intriga, desejo, vingança e decadência moral."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "37606"
+  },
+  "Goya’s Ghosts|2006": {
+    "lbxd": {
+      "rating": 3.23,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/2/3/3/45233-goya-s-ghosts-0-500-0-750-crop.jpg?v=4b16eb395a",
+      "description": "Painter Francisco Goya becomes involved with the Spanish Inquisition after his muse, Inés, is arrested by the church for heresy. Her family turns to him, hoping that his connection with fanatical Inquisitor Lorenzo, whom he is painting, can secure her release.",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "country": "Spain",
+      "lb_director": "Miloš Forman",
+      "lb_director_slug": "milos-forman",
+      "lb_year": 2006,
+      "lb_title": "Goya's Ghosts",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1920-1920-1080-1080-crop-000000.jpg?v=80cdb980d0",
+      "imdb_id": "tt0455957",
+      "tmdb_id": "11515"
+    },
+    "omdb": {
+      "Title": "Goya's Ghosts",
+      "Year": "2006",
+      "Rated": "R",
+      "Released": "10 Nov 2006",
+      "Runtime": "113 min",
+      "Genre": "Biography, Drama, History",
+      "Director": "Milos Forman",
+      "Writer": "Milos Forman, Jean-Claude Carrière",
+      "Actors": "Javier Bardem, Natalie Portman, Stellan Skarsgård",
+      "Plot": "Painter Francisco Goya faces a scandal involving his muse, who is labeled a heretic by a monk.",
+      "Language": "English",
+      "Country": "Spain, United States",
+      "Awards": "2 wins & 5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BOTY4YmI0ZmEtNWY5NS00NzM1LTk4N2ItZGQwN2EwYjFkOGY5XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "31%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "52/100"
+        }
+      ],
+      "Metascore": "52",
+      "imdbRating": "6.9",
+      "imdbVotes": "32,274",
+      "imdbID": "tt0455957",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$1,000,626",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em Goya’s Ghosts, um dos últimos filmes de Miloš Forman, o realizador recupera uma ideia concebida na juventude, na Checoslováquia comunista: retratar Francisco de Goya e a Inquisição Espanhola. No final do século XVIII, em Espanha, Goya é acusado pela Igreja de sensualidade e violência nas suas obras. Embora absolvido, vê a sua jovem modelo Inés (Natalie Portman) ser presa e torturada por heresia. Paralelamente, Javier Bardem interpreta Lorenzo, um inquisidor ambicioso cuja trajetória cruza a das personagens. A obra constrói uma história de amores cruzados, juventude e violência, denunciando intolerância, repressão e abuso de poder."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      25.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1920-1920-1080-1080-crop-000000.jpg?v=80cdb980d0"
+    ],
+    "tmdb_id": "11515"
+  },
+  "The Volcano Exiles|2013": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/0/4/2/161042-the-volcano-exiles-0-500-0-750-crop.jpg?v=3fe45730e1",
+      "description": "She menage to save from a fire a bunch of pictures and a diary written by hand. Those words and faces becomes the last traces left from the man she one day knew and loved. Crossing mountains and roads, she tries to remake his steps. The places she vists bring people, gestures, memories and histories that slowly become part of her life.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Brazil",
+      "lb_director": "Paula Gaitán",
+      "lb_director_slug": "paula-gaitan",
+      "lb_year": 2013,
+      "lb_title": "The Volcano Exiles",
+      "backdrop": null,
+      "imdb_id": "tt3129920",
+      "tmdb_id": "229059"
+    },
+    "omdb": {
+      "Title": "The Volcano Exiles",
+      "Year": "2013",
+      "Rated": "N/A",
+      "Released": "28 Apr 2016",
+      "Runtime": "125 min",
+      "Genre": "Drama",
+      "Director": "Paula Gaitán",
+      "Writer": "Paula Gaitán, Rodrigo de Oliveira",
+      "Actors": "Vincenzo Amato, Bruno Cesário, Clara Choveaux",
+      "Plot": "She managed to save from the fire a stack of photographs and a diary with handwritten phrases. These words and faces are the only traces left by the man she once knew and loved. Crossing mountains and roads, she tries to retrace h...",
+      "Language": "Portuguese, English",
+      "Country": "Brazil",
+      "Awards": "2 wins & 1 nomination",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZTViMTQyNjItY2UyNS00MjI2LTlhNGMtMzViMzJhNjQ3ZDdiXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "5.0",
+      "imdbVotes": "63",
+      "imdbID": "tt3129920",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Depois de um incêndio, uma mulher salva algumas fotografias e um diário: os únicos vestígios do homem que um dia conheceu e amou. Entre montanhas e estradas, esta procura refazer os passos do seu amante. Os lugares por onde passa guardam pessoas, gestos, lembranças e histórias que, pouco a pouco, passam a fazer parte da sua vida. Entre a escala das paisagens e da memória geológica e a escala dos gestos íntimos e do corpo, a perda e o desejo fazem nascer uma gramática de imagens que dá forma à busca, à solidão e à carne entregue ao mundo."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "229059"
+  },
+  "Kate and the Crocodile|1965": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Káta a krokodýl",
+      "Year": "1966",
+      "Rated": "N/A",
+      "Released": "11 Apr 1966",
+      "Runtime": "66 min",
+      "Genre": "Comedy, Family",
+      "Director": "Vera Plívová-Simková",
+      "Writer": "Nina Gernet, Ota Hofman, Vera Plívová-Simková",
+      "Actors": "Ywetta Hollauerová, Ondrej Jandera, Minka Malá",
+      "Plot": "It is the summer holiday and little Mísa Horák has taken a few animals from the school's so-called \"Corner of Living Nature\" home to care for. But when he brings home two Angora rabbits, a starling, a little monkey, a tortoise and...",
+      "Language": "Czech",
+      "Country": "Czechoslovakia",
+      "Awards": "1 win",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTQwMDY1OTUwNV5BMl5BanBnXkFtZTgwMTgzMzM1MTE@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.0",
+      "imdbVotes": "42",
+      "imdbID": "tt0059350",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "471912"
+  },
+  "2 Lizards|2020": {
+    "lbxd": {
+      "rating": 3.67,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/6/5/5/7/616557-2-lizards-0-500-0-750-crop.jpg?v=e6bd0027a7",
+      "description": "Two lizards are grappling with the reality of the first wave of the COVID-19 pandemic in New York.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Orian Barki",
+      "lb_director_slug": "orian-barki",
+      "lb_year": 2020,
+      "lb_title": "2 Lizards",
+      "backdrop": null,
+      "imdb_id": "tt36625950",
+      "tmdb_id": "692552"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "2 Lizards é uma série surrealista criada em Nova Iorque durante o confinamento, no início da pandemia de covid-19, e lançada originalmente no Instagram. Através de dois lagartos antropomórficos CGI, acompanhamos uma cidade atravessada pela incerteza, pela solidão e pelos protestos que exigiam reformas na justiça social. Captando a atmosfera tensa daquele período, mas revelando também momentos inesperados de humor e cumplicidade, esta abordagem hipercontemporânea do cinema em formato de diário cruza o comentário cultural com a capacidade paradoxal da arte de, simultaneamente, se distanciar do quotidiano e estabelecer com ele uma ligação próxima."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "692552"
+  },
+  "Who Framed Roger Rabbit|1988": {
+    "lbxd": {
+      "rating": 3.98,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/9/6/51296-who-framed-roger-rabbit-0-500-0-750-crop.jpg?v=3f0b3cec6d",
+      "description": "'Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Crime",
+        "Comedy"
+      ],
+      "country": "USA",
+      "lb_director": "Robert Zemeckis",
+      "lb_director_slug": "robert-zemeckis",
+      "lb_year": 1988,
+      "lb_title": "Who Framed Roger Rabbit",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/y6/xl/q3/pm/who-framed-roger-rabbit-1920-1920-1080-1080-crop-000000.jpg?v=4e540d3300",
+      "imdb_id": "tt0096438",
+      "tmdb_id": "856"
+    },
+    "omdb": {
+      "Title": "Who Framed Roger Rabbit",
+      "Year": "1988",
+      "Rated": "PG",
+      "Released": "22 Jun 1988",
+      "Runtime": "104 min",
+      "Genre": "Animation, Adventure, Comedy",
+      "Director": "Robert Zemeckis",
+      "Writer": "Jeffrey Price, Peter S. Seaman, Gary K. Wolf",
+      "Actors": "Bob Hoskins, Christopher Lloyd, Joanna Cassidy",
+      "Plot": "When a cartoon rabbit is accused of murder, he enlists the help of a burnt out private investigator to prove his innocence.",
+      "Language": "English",
+      "Country": "United States, United Kingdom",
+      "Awards": "Won 3 Oscars. 26 wins & 25 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMDc5ZGRiM2EtMWRmMC00YjViLWEwMjYtNGE5MWVlZGEzZGM0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.7/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "96%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "83/100"
+        }
+      ],
+      "Metascore": "83",
+      "imdbRating": "7.7",
+      "imdbVotes": "235,846",
+      "imdbID": "tt0096438",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$156,452,370",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "O detetive privado Eddie Valiant (Bob Hoskins), outrora bem-sucedido, é contratado para investigar um alegado adultério entre a sedutora Jessica Rabbit e o marido, Roger. Quando Marvin Acme, proprietário de Toontown, é assassinado, Roger torna-se o principal suspeito e passa a ser perseguido pelo sinistro juiz Doom. Apesar da sua aversão aos desenhos animados, Eddie une-se a Roger para provar a sua inocência e desvendar uma conspiração. Combinando personagens reais e animadas numa sátira à Hollywood dos anos 40, o filme venceu o Óscar e o BAFTA de Melhores Efeitos Visuais."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      21.3
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/y6/xl/q3/pm/who-framed-roger-rabbit-1920-1920-1080-1080-crop-000000.jpg?v=4e540d3300"
+    ],
+    "tmdb_id": "856"
+  },
+  "Lusitanian Illusion|2010": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/9/4/9/5/129495-lusitanian-illusion-0-500-0-750-crop.jpg?v=0c0b019b10",
+      "description": "Images and sounds expose the duality of Portugal during the days of WW2: a peaceful, god-loving, rural country, providing an escape route for over one hundred thousand European refugees to the Americas; and a political and cultural elite that disguised their Nazi inclinations just enough to play its neutral role in international politics.",
+      "genres": [
+        "History",
+        "Documentary"
+      ],
+      "country": "Portugal",
+      "lb_director": "João Canijo",
+      "lb_director_slug": "joao-canijo",
+      "lb_year": 2010,
+      "lb_title": "Lusitanian Illusion",
+      "backdrop": null,
+      "imdb_id": "tt1661832",
+      "tmdb_id": "177189"
+    },
+    "omdb": {
+      "Title": "Lusitania Illusion",
+      "Year": "2010",
+      "Rated": "N/A",
+      "Released": "29 Apr 2010",
+      "Runtime": "65 min",
+      "Genre": "Documentary, History",
+      "Director": "João Canijo",
+      "Writer": "João Canijo, António de Oliveira Salazar, Alfred Döblin",
+      "Actors": "Hanna Schygulla, Rüdiger Vogler, Christian Patey",
+      "Plot": "Images and sounds expose the duality of Portugal during the days of WW2: a peaceful, god-loving, rural country, providing an escape route for over one hundred thousand European refugees to the Americas; and a political and cultura...",
+      "Language": "Portuguese, German, French",
+      "Country": "Portugal",
+      "Awards": "1 win total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYzEwYmUyYjUtNzE4NC00MTQwLWJmMGYtZDQxMTJjYWEzMzMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.3",
+      "imdbVotes": "156",
+      "imdbID": "tt1661832",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": null,
+      "imdb_id": "tt1661832",
+      "extract_pt": "Fantasia Lusitana é um documentário histórico português de 2010, realizado por João Canijo e produzido por João Trabulo. A longa-metragem explora a relação do povo português com os estrangeiros refugiados da Segunda Guerra Mundial, a forma como a sua estadia no país poderá ter influenciado a perspetiva portuguesa sobre o conflito, e uma procura pela herança cultural que possa ter sido deixada pela sua passagem. O filme assume-se como uma leitura interpelante da história portuguesa do século XX, construída com base em imagens de arquivo e da leitura de testemunhos escritos pelos refugiados Erika Mann, Alfred Döblin e Antoine de Saint-Exupéry, interpretados respetivamente nas vozes de Hanna Schygulla, Rudiger Vogler e Christian Patey. O documentário foi apresentado na abertura do IndieLisboa, a 22 de abril de 2010."
+    },
+    "cinema": {
+      "plot_pt": "Utilizando imagens do Jornal Português (1938–1951), e outras fontes não oficiais, Fantasia Lusitana observa a sociedade portuguesa durante o Estado Novo, e em especial no período da Segunda Guerra Mundial. Através desse material de arquivo, evidencia-se a propaganda salazarista, contrapondo com testemunhos de refugiados famosos (Alfred Döblin, Erika Mann, Antoine de Saint-Exupéry), que passavam por Portugal em fuga para os Estados Unidos. Desconstruindo as imagens idílicas propostas pelo regime, João Canijo demonstra como a realidade estava longe dessa ilusória sensação de progresso e neutralidade que ainda hoje ocupa o nosso imaginário."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "177189"
+  },
+  "Mãe Há Só Uma|2006": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/0/9/9/4/500994-mae-ha-so-uma-0-500-0-750-crop.jpg?v=9da3ef53e9",
+      "description": "A moment in the life of a grievieng mother with the identity crisis of her teenage daughter. The mother insists on wanting to understand what she only should accept, the daughter can not explain what should be accepted.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Portugal",
+      "lb_director": "João Canijo",
+      "lb_director_slug": "joao-canijo",
+      "lb_year": 2006,
+      "lb_title": "Mãe Há Só Uma",
+      "backdrop": null,
+      "imdb_id": "tt8225782",
+      "tmdb_id": "572652"
+    },
+    "omdb": {
+      "Title": "Mãe Há Só Uma",
+      "Year": "2006",
+      "Rated": "N/A",
+      "Released": "14 Oct 2006",
+      "Runtime": "21 min",
+      "Genre": "Short, Drama",
+      "Director": "João Canijo",
+      "Writer": "Vera Barreto, Rita Blanco",
+      "Actors": "Rita Blanco, Vera Barreto",
+      "Plot": "A moment in the life of a grievieng mother with the identity crisis of her teenage daughter. The mother insists on wanting to understand what she only should accept, the daughter can not explain what should be accepted.",
+      "Language": "Portuguese",
+      "Country": "Portugal",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.3/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.3",
+      "imdbVotes": "6",
+      "imdbID": "tt8225782",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Uma mãe tenta reconstruir a relação com a filha adolescente, que atravessa uma crise de identidade. Enquanto a mãe insiste em compreender aquilo que talvez apenas devesse aceitar, a filha debate-se com a impossibilidade de explicar quem é e o que sente. Entre o amor, a perda e a incomunicabilidade, ambas procuram um caminho para se reencontrarem num momento de transformação que desafia tudo o que julgavam saber uma sobre a outra. Comissariado pelo Festival Temps d’Images, esta curta-metragem ensaia o dispositivo cinematográfico que seria comum na obra tardia do realizador."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "572652"
+  },
+  "The Firemen’s Ball|1967": {
+    "lbxd": {
+      "rating": 3.71,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/1/2/8/26128-the-firemen-s-ball-0-500-0-750-crop.jpg?v=ad35f3bc17",
+      "description": "The firemen of a provincial Czechoslovakian town throw a ball in honor of the old chief's retirement. There will be music and dancing, a beauty pageant and a raffle. The whole town will be in attendance. However, the proceedings are dogged by difficulty at every step. Workplace injuries, stolen prizes, a shortage of pretty girls... and fire.",
+      "genres": [
+        "Comedy"
+      ],
+      "country": "Czechoslovakia",
+      "lb_director": "Miloš Forman",
+      "lb_director_slug": "milos-forman",
+      "lb_year": 1967,
+      "lb_title": "The Firemen's Ball",
+      "backdrop": null,
+      "imdb_id": "tt0061781",
+      "tmdb_id": "38442"
+    },
+    "omdb": {
+      "Title": "The Firemen's Ball",
+      "Year": "1967",
+      "Rated": "Not Rated",
+      "Released": "29 Sep 1968",
+      "Runtime": "73 min",
+      "Genre": "Comedy, Drama",
+      "Director": "Milos Forman",
+      "Writer": "Milos Forman, Jaroslav Papousek, Ivan Passer",
+      "Actors": "Jan Vostrcil, Josef Sebánek, Josef Valnoha",
+      "Plot": "A volunteer fire department throws a party for their former boss with the whole town invited, but nothing goes as planned.",
+      "Language": "Czech",
+      "Country": "Czechoslovakia, Italy",
+      "Awards": "Nominated for 1 Oscar. 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNzQ3YzYyMjUtZGU0Yy00YTdjLWEyMTQtMzA5ZDk2MTliNGU4XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.4/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "90%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.4",
+      "imdbVotes": "12,566",
+      "imdbID": "tt0061781",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Durante o baile anual de uma corporação de bombeiros voluntários de uma pequena cidade, organizado em homenagem ao antigo chefe do quartel, uma sucessão de incidentes transforma a noite num caos. Entre música, dança, rifas e até um concurso de beleza, a comédia acompanha peripécias marcadas por boas intenções frustradas, expondo a corrupção e  satirizando o sistema comunista. Realizado com atores não profissionais — muitos deles bombeiros locais —, foi o primeiro filme a cores de Forman e o último rodado no seu país natal antes da invasão soviética. Pouco depois da rodagem, a obra foi banida e o realizador fugiu para os EUA."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "38442"
+  },
+  "Killer of Sheep|1977": {
+    "lbxd": {
+      "rating": 3.97,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/5/2/9/34529-killer-of-sheep-0-500-0-750-crop.jpg?v=f589a84c3d",
+      "description": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Charles Burnett",
+      "lb_director_slug": "charles-burnett",
+      "lb_year": 1978,
+      "lb_title": "Killer of Sheep",
+      "backdrop": null,
+      "imdb_id": "tt0076263",
+      "tmdb_id": "27432"
+    },
+    "omdb": {
+      "Title": "Killer of Sheep",
+      "Year": "1978",
+      "Rated": "Not Rated",
+      "Released": "14 Nov 1978",
+      "Runtime": "80 min",
+      "Genre": "Drama",
+      "Director": "Charles Burnett",
+      "Writer": "Charles Burnett",
+      "Actors": "Henry G. Sanders, Kaycee Moore, Charles Bracy",
+      "Plot": "Set in the Watts area of Los Angeles, a slaughterhouse worker must suspend his emotions to continue working at a job he finds repugnant, and then he finds he has little sensitivity for the family he works so hard to support.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "4 wins & 3 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMWNmMjgwMzQtYWRkYS00YzA3LTkwNTgtMmY4MjMyZDAxNDk2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.2/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "98%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "96/100"
+        }
+      ],
+      "Metascore": "96",
+      "imdbRating": "7.2",
+      "imdbVotes": "8,793",
+      "imdbID": "tt0076263",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$513,863",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "27432"
+  },
+  "A Trip to the Moon|1902": {
+    "lbxd": {
+      "rating": 3.92,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/7/7/51377-a-trip-to-the-moon-0-500-0-750-crop.jpg?v=e82c2a36f3",
+      "description": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet.",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "country": "France",
+      "lb_director": "Georges Méliès",
+      "lb_director_slug": "georges-melies-1",
+      "lb_year": 1902,
+      "lb_title": "A Trip to the Moon",
+      "backdrop": null,
+      "imdb_id": "tt0000417",
+      "tmdb_id": "775"
+    },
+    "omdb": {
+      "Title": "A Trip to the Moon",
+      "Year": "1902",
+      "Rated": "TV-Y",
+      "Released": "04 Oct 1902",
+      "Runtime": "13 min",
+      "Genre": "Short, Adventure, Comedy",
+      "Director": "Georges Méliès",
+      "Writer": "Jules Verne, H.G. Wells, Georges Méliès",
+      "Actors": "Georges Méliès, Victor André, Bleuette Bernon",
+      "Plot": "A group of astronomers go on an expedition to the Moon.",
+      "Language": "French, English",
+      "Country": "France",
+      "Awards": "1 win total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BODM2ODk2OTgtYzEwMy00MDVlLWE0Y2ItMDFjNGEwNjYzZWViXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.1/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "100%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "8.1",
+      "imdbVotes": "61,878",
+      "imdbID": "tt0000417",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Um grupo de cientistas viaja até à Lua a bordo de um projétil disparado por um gigantesco canhão. À chegada, depara-se com paisagens fantásticas e criaturas insólitas, acabando por ser capturado pelos habitantes lunares. Através de cenários pintados, maquetas, sobreposições, cortes de montagem e truques de substituição, Georges Méliès constrói um universo visual extraordinário, dando forma ao primeiro filme de ficção científica da história do cinema. Entre a aventura e a fantasia, Le voyage dans la lune é uma obra fundadora da sétima arte, que revelou o potencial dos efeitos especiais para criar mundos imaginários no ecrã."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "775"
+  },
+  "Kwaidan|1965": {
+    "lbxd": {
+      "rating": 4.22,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/hx/mh/nt/mz/kwaidan-0-500-0-750-crop.jpg?v=02c4c5b569",
+      "description": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Masaki Kobayashi",
+      "lb_director_slug": "masaki-kobayashi",
+      "lb_year": 1964,
+      "lb_title": "Kwaidan",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db",
+      "imdb_id": "tt0058279",
+      "tmdb_id": "30959"
+    },
+    "omdb": {
+      "Title": "Kwaidan",
+      "Year": "1965",
+      "Rated": "Not Rated",
+      "Released": "22 Nov 1965",
+      "Runtime": "183 min",
+      "Genre": "Drama, Fantasy, Horror",
+      "Director": "Masaki Kobayashi",
+      "Writer": "Yoko Mizuki, Lafcadio Hearn",
+      "Actors": "Rentaro Mikuni, Michiyo Aratama, Misako Watanabe",
+      "Plot": "A collection of four Japanese folk tales with supernatural themes.",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "Nominated for 1 Oscar. 5 wins & 3 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTYwYmVkNzktMzA0My00NmYyLTg3ZjktYjFlMDVlNzEwN2I0XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "91%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.9",
+      "imdbVotes": "23,355",
+      "imdbID": "tt0058279",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      41.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db"
+    ],
+    "tmdb_id": "30959"
+  },
+  "Japanese Butterflies|1908": {
+    "lbxd": {
+      "rating": 3.29,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/1/7/6/152176-japanese-butterflies-0-500-0-750-crop.jpg?v=b476171f18",
+      "description": "This early silent era film was released in France circa 1908 by Segundo de Chomón. It is partially hand coloured and shows several Japanese characters and eventually a worm change into a butterfly which while flapping it's wings changes colours as it flies.",
+      "genres": [
+        "Fantasy"
+      ],
+      "country": "France",
+      "lb_director": "Segundo de Chomón",
+      "lb_director_slug": "segundo-de-chomon",
+      "lb_year": 1908,
+      "lb_title": "Japanese Butterflies",
+      "backdrop": null,
+      "imdb_id": "tt1825049",
+      "tmdb_id": "214280"
+    },
+    "omdb": {
+      "Title": "Japanese Butterflies",
+      "Year": "1908",
+      "Rated": "N/A",
+      "Released": "16 May 1908",
+      "Runtime": "4 min",
+      "Genre": "Short",
+      "Director": "Segundo de Chomón",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "A Japanese magician and two boys bring to life a silkscreen of a woman. The woman then gets on a pedestal and the man wraps her in paper. He sets fire to the paper, and she disappears. He jumps in the fire and also disappears. Fiv...",
+      "Language": "None, French",
+      "Country": "France",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BZjQ1MTBkZDgtZmI0YS00MzcwLWI5ZTUtYzUxNWJmM2VhNDRhXkEyXkFqcGdeQXVyMTYzMjc0Nzc3._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "5.6/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "5.6",
+      "imdbVotes": "186",
+      "imdbID": "tt1825049",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "214280"
+  },
+  "The Birth of the Robot|1936": {
+    "lbxd": {
+      "rating": 3.44,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/5/4/3/3/145433-the-birth-of-the-robot-0-500-0-750-crop.jpg?v=a1c15cb083",
+      "description": "This experiment was a “prestige advertisement” for Shell Motor Oil. As conventional animation became dominated by Walt Disney, many European filmmakers turned to puppets as an alternative, and Lye enlisted the help of avant-garde friends such as Humphrey Jennings and John Banting to make the amusing puppets. Exploring the still-complex color process, which involved the combination of three separate images, Lye creates such a vivid storm scene that reviewers hailed it as “proof that the color film has entered a new stage.” The music is Holst’s The Planets. - Harvard Film Archive",
+      "genres": [
+        "Animation"
+      ],
+      "country": "UK",
+      "lb_director": "Len Lye",
+      "lb_director_slug": "len-lye",
+      "lb_year": 1936,
+      "lb_title": "The Birth of the Robot",
+      "backdrop": null,
+      "imdb_id": "tt0027364",
+      "tmdb_id": "203089"
+    },
+    "omdb": {
+      "Title": "The Birth of the Robot",
+      "Year": "1936",
+      "Rated": "N/A",
+      "Released": "01 Oct 1936",
+      "Runtime": "6 min",
+      "Genre": "Animation, Short",
+      "Director": "Len Lye",
+      "Writer": "C.H. David",
+      "Actors": "N/A",
+      "Plot": "From a surreal paradise a shower of oil revives the thirsty cars and creatures.",
+      "Language": "English",
+      "Country": "United Kingdom",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BM2Q5ZjJmZmItMDQ4MC00YmIwLThmZjYtY2JmOGIwZWI3ZTljXkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.7/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.7",
+      "imdbVotes": "212",
+      "imdbID": "tt0027364",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "203089"
+  },
+  "Calypso|1955": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/6/0/9/8/236098-calypso-0-500-0-750-crop.jpg?v=6218738891",
+      "description": "Hand painted directly onto film stock by Margaret Tait, this film features animated dancing figures, accompanied by authentic calypso music.",
+      "genres": [
+        "Animation",
+        "Music"
+      ],
+      "country": "UK",
+      "lb_director": "Margaret Tait",
+      "lb_director_slug": "margaret-tait",
+      "lb_year": 1955,
+      "lb_title": "Calypso",
+      "backdrop": null,
+      "imdb_id": "tt10431308",
+      "tmdb_id": "309041"
+    },
+    "omdb": {
+      "Title": "Calypso",
+      "Year": "1955",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "4 min",
+      "Genre": "Animation, Short",
+      "Director": "Margaret Tait",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "Hand painted directly onto film stock by Margaret Tait, this film features animated dancing figures, accompanied by authentic calypso music.",
+      "Language": "English",
+      "Country": "United Kingdom",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.2/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.2",
+      "imdbVotes": "8",
+      "imdbID": "tt10431308",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "309041"
+  },
+  "Abstronic|1952": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Abstronic",
+      "Year": "1952",
+      "Rated": "Not Rated",
+      "Released": "06 Feb 2021",
+      "Runtime": "6 min",
+      "Genre": "Short",
+      "Director": "Mary Ellen Bute, Ted Nemeth",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "I wanted to manipulate light to produce visual compositions in time continuity much as a musician manipulates sound to produce music. It was particularly while I listened to music that I felt an overwhelming urge to translate my r...",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMWEyODc4ZWYtYjk1YS00YmZmLWI3NWUtNTZhMjFjOGRmYjQ0XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.9/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.9",
+      "imdbVotes": "88",
+      "imdbID": "tt0044326",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Loose Corner|1986": {
+    "lbxd": {
+      "rating": 3.54,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/2/8/9/1/702891-loose-corner-0-500-0-750-crop.jpg?v=3d4bbc4f02",
+      "description": "Mysterious cinematographic events unfold in a very neat little space, like a theatre. A ball gets bigger and bigger and then suddenly disappears: there’s a dog a good head or two taller than a child; a young woman miniscule one second is huge the next… We don’t get it, but just enjoy taking part in a phantasmagorical experience like an audience in the early days of cinema, with filmmakers that have made an illusion out of this art.",
+      "genres": null,
+      "country": "USA",
+      "lb_director": "Anita Thacher",
+      "lb_director_slug": "anita-thacher",
+      "lb_year": 1986,
+      "lb_title": "Loose Corner",
+      "backdrop": null,
+      "imdb_id": "tt13842422",
+      "tmdb_id": "784457"
+    },
+    "omdb": {
+      "Title": "Loose Corner",
+      "Year": "1986",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "10 min",
+      "Genre": "Short",
+      "Director": "Anita Thacher",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "Issues of scale, materiality, and relationships are raised within a child's \"game-like\" structure in this film/installation work.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "21",
+      "imdbID": "tt13842422",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "784457"
+  },
+  "Aug(De)mented Reality 7|2021": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/7/0/8/4/1527084-de-0-500-0-750-crop.jpg?v=acbab273ff",
+      "description": "2005 release",
+      "genres": null,
+      "country": "Japan",
+      "lb_director": null,
+      "lb_director_slug": null,
+      "lb_year": 2005,
+      "lb_title": "安川まどか マドカDEサンバ",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "1663818"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1663818"
+  },
+  "Striking Land|2022": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/3/4/4/5/833445-striking-land-0-500-0-750-crop.jpg?v=ac2854bc8a",
+      "description": "In this film people appear, but only as one factor amongst others. Callused hands sow, weed, build and rake; stooped backs bring in the harvest.",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "Portugal",
+      "lb_director": "Raul Domingues",
+      "lb_director_slug": "raul-domingues",
+      "lb_year": 2022,
+      "lb_title": "Striking Land",
+      "backdrop": null,
+      "imdb_id": "tt17555634",
+      "tmdb_id": "928009"
+    },
+    "omdb": {
+      "Title": "Terra que marca",
+      "Year": "2022",
+      "Rated": "N/A",
+      "Released": "12 Oct 2023",
+      "Runtime": "66 min",
+      "Genre": "Documentary, Drama",
+      "Director": "Raul Domingues",
+      "Writer": "N/A",
+      "Actors": "Manuel Carpalhoso, Manual Jesus Duro, Luís Mil Homens",
+      "Plot": "In this film people appear, but only as one factor amongst others. Callused hands sow, weed, build and rake; stooped backs bring in the harvest.",
+      "Language": "N/A",
+      "Country": "Portugal",
+      "Awards": "2 nominations",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYjU4NjA5ZmMtZGFlYi00MTI2LTkwZTAtMDQ0MjJhYTQ2YWIwXkEyXkFqcGdeQXVyODA0MjgyNzM@._V1_SX300.jpg",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "17",
+      "imdbID": "tt17555634",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em Terra Que Marca, Raul Domingues observa o quotidiano de uma comunidade agrícola do interior do país, acompanhando os gestos, os ritmos e as relações de quem trabalha a terra. Entre mãos que semeiam, colhem e cuidam do solo, o filme constrói um retrato sensorial e contemplativo da ligação entre o ser humano e a natureza. Praticamente sem diálogos, esta obra observacional afasta-se do olhar antropocêntrico para revelar a terra como um ecossistema vivo, onde todos os elementos coexistem e se transformam. Terra que Marca, teve estreia mundial na Berlinale."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "928009"
+  },
+  "Hipogeus|2026": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/5/7/2/7/7/1657277-hypogea-0-500-0-750-crop.jpg?v=3226379cef",
+      "description": null,
+      "genres": null,
+      "country": "Portugal",
+      "lb_director": "Raul Domingues",
+      "lb_director_slug": "raul-domingues",
+      "lb_year": 2026,
+      "lb_title": "Hypogea",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "1802604"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em grutas artificiais pré-históricas, uma ressonância intemporal ecoa pelos afloramentos de calcário, despertando memórias ancestrais. Inspirado na arqueoacústica, campo interdisciplinar que investiga a relação entre o ser humano e o som, Hipogeus propõe uma experiência sensorial que atravessa os mistérios da vida e da morte, explora a origem das imagens e revela as propriedades curativas do som."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1802604"
+  },
+  "Millennium Mambo|2001": {
+    "lbxd": {
+      "rating": 3.81,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-500-0-750-crop.jpg?v=0ef842bc87",
+      "description": "In 2011, Vicky looks back on her life a decade earlier, recalling her turbulent relationship with her controlling boyfriend Hao Hao and her growing connection to a compassionate gangster amid the neon haze of Taipei's nightlife.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Taiwan",
+      "lb_director": "Hou Hsiao-hsien",
+      "lb_director_slug": "hou-hsiao-hsien",
+      "lb_year": 2001,
+      "lb_title": "Millennium Mambo",
+      "backdrop": null,
+      "imdb_id": "tt0283283",
+      "tmdb_id": "11553"
+    },
+    "omdb": {
+      "Title": "Millennium Mambo",
+      "Year": "2001",
+      "Rated": "R",
+      "Released": "31 Oct 2001",
+      "Runtime": "119 min",
+      "Genre": "Drama, Romance",
+      "Director": "Hsiao-Hsien Hou",
+      "Writer": "T&apos;ien-wen Chu",
+      "Actors": "Shu Qi, Jack Kao, Chun-hao Tuan",
+      "Plot": "The ethereally beautiful Vicky recalls her romances with Hao Hao and Jack in the neon-lit clubs of Taipei.",
+      "Language": "Mandarin, Japanese, English",
+      "Country": "Taiwan, France",
+      "Awards": "6 wins & 11 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNDVmZmRlZDctMDJhMi00M2Y3LWFhNDktMTQyYmFiODcxZmJlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "84%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "72/100"
+        }
+      ],
+      "Metascore": "72",
+      "imdbRating": "6.9",
+      "imdbVotes": "8,837",
+      "imdbID": "tt0283283",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$14,904",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "No futuro de 2011, Vicky (Shu Qi) percorre a noite de Taipei em busca de liberdade, amor e identidade. Recorda a sua juventude dez anos antes marcada por uma relação turbulenta com Hao-Hao, um DJ possessivo e ciumento de quem não consegue libertar-se, e pela aproximação a Jack, um homem mais velho que lhe oferece uma alternativa ao seu quotidiano instável. Entre clubes iluminados por luzes néon, batidas techno e amores fugazes, Millennium Mambo traça o retrato melancólico de uma geração à deriva. Figura essencial para o pensamento de João Canijo, Hou Hsiao-Hsien demonstra como o cinema é uma construção performativa do real, através dos seus planos longos, do jogo da mise-en-scène e da utilização da profundidade de campo. Uma estética que provoca, em ambos os realizadores, um diálogo contemporâneo entre o cinema e o mundo."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "11553"
+  },
+  "A Gorgeous Bird Like Me|1972": {
+    "lbxd": {
+      "rating": 3.33,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/1/8/8/49188-a-gorgeous-girl-like-me-0-500-0-750-crop.jpg?v=20792c65a4",
+      "description": "Young sociologist Stanislas Previne is writing a thesis on criminal women, so he visits Camille Bliss in prison for an interview. Accused of murdering her husband and her lover, Camille recounts her life and love affairs.",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "country": "France",
+      "lb_director": "François Truffaut",
+      "lb_director_slug": "francois-truffaut",
+      "lb_year": 1972,
+      "lb_title": "A Gorgeous Kid Like Me",
+      "backdrop": null,
+      "imdb_id": "tt0069442",
+      "tmdb_id": "4683"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Stanislas Previne, um jovem sociólogo, prepara uma tese sobre a criminalidade feminina e encontra em Camille Bliss o caso de estudo perfeito. Presa por matar um dos seus muitos amantes, a jovem é também suspeita de outros crimes. Durante as entrevistas, Camille vai relatando a história da sua vida e, com o seu charme irresistível, planta dúvidas sobre a sua culpabilidade na mente de Stanislas. Nesta incursão pela comédia e pelo conto imoral, recebida negativamente pelo público e pela crítica aquando da estreia, Truffaut adapta um romance de Henry Farrell para explorar os meandros da manipulação."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "4683"
+  },
+  "Light in the Tropics|2020": {
+    "lbxd": {
+      "rating": 3.65,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/9/0/2/6/3/590263-light-in-the-tropics-0-500-0-750-crop.jpg?v=5cf0bb509a",
+      "description": "A film like a monument: Luz nos Trópicos is a tribute to the rich greens of the Amazon and the forests of New England in winter, celebrating the indigenous peoples of continental America and flowing as a film as freely as a winding river.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Brazil",
+      "lb_director": "Paula Gaitán",
+      "lb_director_slug": "paula-gaitan",
+      "lb_year": 2020,
+      "lb_title": "Light in the Tropics",
+      "backdrop": null,
+      "imdb_id": "tt9790536",
+      "tmdb_id": "665406"
+    },
+    "omdb": {
+      "Title": "Light in the Tropics",
+      "Year": "2020",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "259 min",
+      "Genre": "Drama",
+      "Director": "Paula Gaitán",
+      "Writer": "Paula Gaitán",
+      "Actors": "Carloto Cotta, Clara Choveaux, Kanu Kuikuro",
+      "Plot": "A film like a monument: Luz nos trópicos is a tribute to the rich greens of the Amazon and the forests of New England in winter, celebrating the indigenous peoples of both Americas and flowing as a film as freely as a winding river.",
+      "Language": "Portuguese, French, Russian, English",
+      "Country": "Brazil",
+      "Awards": "1 win",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BODE5YmFlNjktNmRkNS00ZTQ5LWFhODUtZWIzZGIxMDJhMTE4XkEyXkFqcGdeQXVyNTU3MTY2Mg@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.9/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.9",
+      "imdbVotes": "54",
+      "imdbID": "tt9790536",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Memória e retrato das Américas na sua diversidade, do Pantanal e da Amazónia às florestas da Nova Inglaterra e às ruas de Nova Iorque, entre a mitologia das viagens, a abundância cultural dos povos nativos e a coexistência de múltiplas presenças da história. Luz nos trópicos desenha uma densa estrutura de histórias e linhas temporais, entrelaçando cosmogonias indígenas, cadernos de viagem e literatura antropológica. Para lá de géneros e cânones, o filme articula uma riqueza impressionante, que renova o imaginário dos lugares e das gentes. De navegação livre como um rio sinuoso, mais poético do que épico, é um dos filmes mais singulares desta década."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "665406"
+  },
+  "Gertie the Dinosaur|1914": {
+    "lbxd": {
+      "rating": 3.65,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/1/8/9/9/81899-gertie-the-dinosaur-0-500-0-750-crop.jpg?v=2c55a1b6e4",
+      "description": "Although not the first feature-length animated film, as is sometimes thought, it was the first cartoon to feature a character with an appealing personality. The appearance of a true character distinguished it from earlier animated \"trick films\", such as those of Blackton and Cohl, and makes it the predecessor to later popular cartoons such as those by Walt Disney. The film was also the first to be created using keyframe animation.",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "country": "USA",
+      "lb_director": "Winsor McCay",
+      "lb_director_slug": "winsor-mccay",
+      "lb_year": 1914,
+      "lb_title": "Gertie the Dinosaur",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/rv/si/bq/z8/gertie-1920-1920-1080-1080-crop-000000.jpg?v=834dbabf09",
+      "imdb_id": "tt0004008",
+      "tmdb_id": "100246"
+    },
+    "omdb": {
+      "Title": "Gertie the Dinosaur",
+      "Year": "1914",
+      "Rated": "Not Rated",
+      "Released": "28 Dec 1914",
+      "Runtime": "12 min",
+      "Genre": "Animation, Short, Comedy",
+      "Director": "Winsor McCay",
+      "Writer": "Winsor McCay",
+      "Actors": "Winsor McCay, George McManus, Roy L. McCardell",
+      "Plot": "The cartoonist, Winsor McCay, brings the Dinosaurs back to life in the figure of his latest creation, Gertie the Dinosaur.",
+      "Language": "None, English",
+      "Country": "United States",
+      "Awards": "1 win",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTQxNzI4ODQ3NF5BMl5BanBnXkFtZTgwNzY5NzMwMjE@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.1/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.1",
+      "imdbVotes": "3,733",
+      "imdbID": "tt0004008",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Gertie the Dinosaur é considerada uma das primeiras obras de animação da história do cinema. Depois de McCay apostar que consegue trazer os dinossauros de volta à vida através da magia dos seus desenhos, somos apresentados a Gertie, um dinossauro fêmea amigável que executa truques seguindo as instruções do seu mestre. Com um naturalismo inédito para a época, e uma personagem dotada de personalidade e expressividade, o filme foi inicialmente exibido como parte do número de vaudeville de McCay, antes da sua adaptação para o cinema. Pioneiro na utilização de animação por keyframes, influenciou gerações de animadores, incluindo Walt Disney."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      43.3
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/rv/si/bq/z8/gertie-1920-1920-1080-1080-crop-000000.jpg?v=834dbabf09"
+    ],
+    "tmdb_id": "100246"
+  },
+  "When Pigs Fly|1993": {
+    "lbxd": {
+      "rating": 3.35,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/9/8/5/112985-when-pigs-fly-0-500-0-750-crop.jpg?v=d8285f6546",
+      "description": "The ghosts of a middle-aged woman and a precocious little girl help an unwed jazz musician and a bar dancer reverse their bad fortune.",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "country": "Netherlands",
+      "lb_director": "Sara Driver",
+      "lb_director_slug": "sara-driver",
+      "lb_year": 1993,
+      "lb_title": "When Pigs Fly",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/tv/ea/ho/xq/Screenshot%202024-04-18%20at%2011.40.34%E2%80%AFAM-1920-1920-1080-1080-crop-000000.jpg?v=a592d526b5",
+      "imdb_id": "tt0108554",
+      "tmdb_id": "149933"
+    },
+    "omdb": {
+      "Title": "When Pigs Fly",
+      "Year": "1993",
+      "Rated": "Not Rated",
+      "Released": "12 May 1994",
+      "Runtime": "94 min",
+      "Genre": "Comedy",
+      "Director": "Sara Driver",
+      "Writer": "Ray Dobbins, Sara Driver",
+      "Actors": "Alfred Molina, Marianne Faithfull, Rachael Bella",
+      "Plot": "Marty (Alfred Molina) is a down-and-out jazz musician with colorful dreams of making it big, but right now he's living on the edge and making small money by giving music lessons to people who don't seem to want them.",
+      "Language": "English",
+      "Country": "Germany, United States, Netherlands",
+      "Awards": "1 nomination",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYmRmMDcyOTQtZmIzOC00Mjc0LWJhNDYtMGE5YmIyNDcwZWYzXkEyXkFqcGdeQXVyMjUyNDk2ODc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.0",
+      "imdbVotes": "315",
+      "imdbID": "tt0108554",
+      "Type": "movie",
+      "DVD": "30 Jun 1998",
+      "BoxOffice": "N/A",
+      "Production": "Pandora Film",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "A segunda longa-metragem de Sara Driver acompanha Marty (Alfred Molina), um músico de jazz desencantado que vive com o seu enorme cão. Quando a namorada, Sheila (Maggie O’Neill), lhe oferece um cadeirão assombrado por dois fantasmas — Lilly (Marianne Faithfull), uma mulher, e Ruthie (Rachael Bella), uma criança —, estas presenças vêm transformar a sua perceção do mundo. Entre o humor e o sobrenatural, o filme reflete sobre a perda, a redenção e as formas misteriosas como o passado persiste no quotidiano. Uma visão singular, marcada pela experiência pessoal da realizadora e pela sensibilidade de uma das figuras de referência do cinema independente nova-iorquino dos anos 90."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      14.8
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/tv/ea/ho/xq/Screenshot%202024-04-18%20at%2011.40.34%E2%80%AFAM-1920-1920-1080-1080-crop-000000.jpg?v=a592d526b5"
+    ],
+    "tmdb_id": "149933"
+  },
+  "The Execution of Mary Stuart, Queen of Scots|1895": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "The Execution of Mary, Queen of Scots",
+      "Year": "1895",
+      "Rated": "Not Rated",
+      "Released": "28 Aug 1895",
+      "Runtime": "1 min",
+      "Genre": "Short, History",
+      "Director": "Alfred Clark",
+      "Writer": "N/A",
+      "Actors": "Robert Thomae, Mrs. Robert L. Thomas",
+      "Plot": "This short film, one of the first to use camera tricks, depicts the execution of Mary, Queen of Scots.",
+      "Language": "None",
+      "Country": "United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNjMwZjJmMDMtMjc2ZC00Mzg0LTg1OTktNDMzMDkwYWUxNmEyXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.6/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.6",
+      "imdbVotes": "2,651",
+      "imdbID": "tt0132134",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "The Execution of Mary Stuart recria a execução de Maria da Escócia e ocupa um lugar pioneiro na história dos efeitos especiais. Numa época em que o cinema ainda dava os primeiros passos, esta curta-metragem recorre à montagem para criar a ilusão da decapitação, interrompendo a ação para substituir a atriz por um manequim no momento do golpe. Este simples, mas engenhoso, truque permitiu representar no ecrã aquilo que seria impossível filmar, revelando desde cedo o potencial da manipulação cinematográfica."
+    },
+    "dir_checked": true,
+    "stills": null
+  },
+  "Fly|2012": {
+    "lbxd": {
+      "rating": 3.89,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/9/7/1/111971-eega-0-500-0-750-crop.jpg?v=b9e3caa5b3",
+      "description": "Nani is a flower decorator, madly in love with his neighbor Bindhu. He gets killed by the baddie, Sudeep, a powerful businessman. Nani comes back as a housefly to get his revenge.",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Romance",
+        "Comedy"
+      ],
+      "country": "India",
+      "lb_director": "S. S. Rajamouli",
+      "lb_director_slug": "s-s-rajamouli-1",
+      "lb_year": 2012,
+      "lb_title": "Eega",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/cj/hu/sk/7d/eega-1920-1920-1080-1080-crop-000000.jpg?v=b34b661033",
+      "imdb_id": "tt2258337",
+      "tmdb_id": "148265"
+    },
+    "omdb": {
+      "Title": "Eega",
+      "Year": "2012",
+      "Rated": "Not Rated",
+      "Released": "05 Jul 2012",
+      "Runtime": "145 min",
+      "Genre": "Action, Comedy, Drama",
+      "Director": "S.S. Rajamouli",
+      "Writer": "S.S. Rajamouli, Janardhana Maharshi, Crazy Mohan",
+      "Actors": "Sudeep, Nani, Samantha Ruth Prabhu",
+      "Plot": "Nani loves Bindu but is killed by a jealous Sudeep, who lusts after Bindu. Nani is reincarnated as a fly and decides to avenge his death. He teams up with Bindu to make Sudeep's life a living hell.",
+      "Language": "Telugu, Tamil",
+      "Country": "India",
+      "Awards": "43 wins & 23 nominations",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTA0MDFmMDMtMTE5OC00YWQ0LWIwZTUtOWIwMjk4Yjc3NGY1XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.7/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "100%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.7",
+      "imdbVotes": "28,014",
+      "imdbID": "tt2258337",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Sucesso de bilheteira na Índia, Eega combina ação, humor, ficção científica, romance e fantasia numa invulgar história de amor e vingança, que tem origem num conto de embalar. Nani, um jovem florista apaixonado por Bindu, é assassinado por Sudeep, um empresário que também a deseja. Reencarnado como uma mosca, Nani regressa para atormentar o seu assassino e fazer justiça. Com uma profusão de efeitos visuais em CGI inventivos, que exploram a perspetiva da mosca através de uma estética digital estilizada, Eega distingue-se pela imaginação ousada, pelos mais de 2.000 planos de animação sobre imagem real e pela interpretação marcante de Sudeep no papel de vilão."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      37.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/cj/hu/sk/7d/eega-1920-1920-1080-1080-crop-000000.jpg?v=b34b661033"
+    ],
+    "tmdb_id": "148265"
+  },
+  "Riverock|2020": {
+    "lbxd": {
+      "rating": 3.6,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/9/1/9/4/6/591946-e-rocha-e-rio-negro-leo-0-500-0-750-crop.jpg?v=1e7460a0f5",
+      "description": "A meeting with music, composer, poet and sociologist Negro Léo. He gives his thoughts on the development of music, Brazilian and international politics, the rise of neo-pentecostal evangelical churches and obsession over social media, in parallel with his own life story.",
+      "genres": [
+        "Documentary"
+      ],
+      "country": "Brazil",
+      "lb_director": "Paula Gaitán",
+      "lb_director_slug": "paula-gaitan",
+      "lb_year": 2020,
+      "lb_title": "Riverock",
+      "backdrop": null,
+      "imdb_id": "tt11938628",
+      "tmdb_id": "667248"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Uma conversa com o músico, poeta, sociólogo e pensador Negro Leo, que partilha as suas ideias sobre o desenvolvimento da música, a política brasileira e internacional, a ascensão das religiões neopentecostais e a obsessão pelas redes sociais, cruzando estas reflexões com a sua própria vida. O filme abre com a chegada de Paula à casa de Leo, onde vivem também a filha da cineasta, Ava, e a sua neta, Uma. Entramos num tempo experimental, vertiginoso, em que a câmara, de certa forma musical, responde à fluidez do pensamento de Leo através de continuidades e desvios, consonâncias e dissonâncias."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "667248"
+  },
+  "Meat Love|1989": {
+    "lbxd": {
+      "rating": 3.56,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/0/2/6/40026-meat-love-0-500-0-750-crop.jpg?v=95b363bc33",
+      "description": "Two pieces of meat fall in love.",
+      "genres": [
+        "Romance",
+        "Animation",
+        "Comedy"
+      ],
+      "country": "Czechoslovakia",
+      "lb_director": "Jan Švankmajer",
+      "lb_director_slug": "jan-svankmajer",
+      "lb_year": 1989,
+      "lb_title": "Meat Love",
+      "backdrop": null,
+      "imdb_id": "tt0170232",
+      "tmdb_id": "18888"
+    },
+    "omdb": {
+      "Title": "Meat Love",
+      "Year": "1989",
+      "Rated": "AO",
+      "Released": "N/A",
+      "Runtime": "1 min",
+      "Genre": "Animation, Short, Comedy",
+      "Director": "Jan Svankmajer",
+      "Writer": "Jan Svankmajer",
+      "Actors": "N/A",
+      "Plot": "Two pieces of meat fall in love.",
+      "Language": "N/A",
+      "Country": "United Kingdom, United States, West Germany",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTgwMzE3OWUtMzJmOS00ZGJlLWFhODMtMDg2Y2M2OTg1ZWMwXkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.0",
+      "imdbVotes": "2,412",
+      "imdbID": "tt0170232",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Antes de Jamón Jamón, neste Dia de São Valentim, propomos um conto surreal sobre outros prazeres carnais: uma história de amor entre dois bifes, tão intensa quanto fugaz. Uma saborosa entrada cinematográfica, assinada pelo mestre da animação em stop motion Jan Švankmajer, cujo universo singular influenciou cineastas como Tim Burton, Terry Gilliam e os irmãos Quay."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "18888"
+  },
+  "Jamon Jamon|1992": {
+    "lbxd": {
+      "rating": 3.16,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/8/9/49289-jamon-jamon-0-500-0-750-crop.jpg?v=0c526e84c5",
+      "description": "José Luis has a cushy corporate job at the lingerie factory his mom owns. After he falls in love and proposes to Silvia, a beautiful laborer on the underwear assembly line, his mom enlists Raul, a potential underwear model and would-be bullfighter, to seduce Silvia.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "country": "Spain",
+      "lb_director": "Bigas Luna",
+      "lb_director_slug": "bigas-luna",
+      "lb_year": 1992,
+      "lb_title": "Jamon Jamon",
+      "backdrop": null,
+      "imdb_id": "tt0104545",
+      "tmdb_id": "4507"
+    },
+    "omdb": {
+      "Title": "Jamon Jamon",
+      "Year": "1994",
+      "Rated": "R",
+      "Released": "04 Feb 1994",
+      "Runtime": "95 min",
+      "Genre": "Comedy, Drama, Romance",
+      "Director": "Bigas Luna",
+      "Writer": "Cuca Canals, Bigas Luna, Quim Monzó",
+      "Actors": "Penélope Cruz, Stefania Sandrelli, Anna Galiena",
+      "Plot": "When a mother disapproves of her son's lover, she hires an underwear model and former bullfighter to seduce her away.",
+      "Language": "Spanish",
+      "Country": "Spain",
+      "Awards": "6 wins & 12 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMmRhMTU2OWUtNjIwMS00ZjkwLWEyYmEtNTUyMzQwYzEwMDgyXkEyXkFqcGc@._V1_QL75_UY562_CR12,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.4/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "67%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.4",
+      "imdbVotes": "17,177",
+      "imdbID": "tt0104545",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$938,473",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Entre o erotismo e a sátira social, Jamón Jamón mergulha nas tensões entre desejo, classe e tradição. Sílvia (Penélope Cruz), operária de uma fábrica de lingerie, engravida do seu patrão, José Luís, mas a mãe dele desaprova o namoro e contrata Raúl (Javier Bardem), modelo e aspirante a toureiro, para a seduzir. O resultado é um retrato provocador e delirante da paixão e do poder, que mistura humor, kitsch e drama. O filme venceu o Leão de Prata em Veneza e marcou a estreia de Penélope Cruz no cinema — e o encontro com Bardem, que viria a tornar-se o seu parceiro dentro e fora do grande ecrã."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "4507"
+  },
+  "Ragtime|1981": {
+    "lbxd": {
+      "rating": 3.69,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/9/6/4/35964-ragtime-0-500-0-750-crop.jpg?v=bc2e862940",
+      "description": "A young black pianist becomes embroiled in the lives of an upper-class white family set among the racial tensions, infidelity, violence, and other nostalgic events in early 1900s New York City.",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Miloš Forman",
+      "lb_director_slug": "milos-forman",
+      "lb_year": 1981,
+      "lb_title": "Ragtime",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/ol/kt/co/4l/cx6wDUcKHmVnB5NZqoiwvtPb0Xt-1920-1920-1080-1080-crop-000000.jpg?v=ac426cf543",
+      "imdb_id": "tt0082970",
+      "tmdb_id": "25566"
+    },
+    "omdb": {
+      "Title": "Ragtime",
+      "Year": "1981",
+      "Rated": "PG",
+      "Released": "25 Dec 1981",
+      "Runtime": "155 min",
+      "Genre": "Drama",
+      "Director": "Miloš Forman",
+      "Writer": "E.L. Doctorow, Michael Weller, Heinrich von Kleist",
+      "Actors": "James Cagney, Elizabeth McGovern, Howard E. Rollins Jr.",
+      "Plot": "A young black pianist becomes embroiled in the lives of an upper-class white family set among the racial tensions, infidelity, violence and other tumultuous events of early 1900s New York City.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "Nominated for 8 Oscars. 2 wins & 22 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNzhhY2UxNWMtMjlmZi00YmUyLTkxYmUtM2UzMDcyMTU0OGJlXkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.3/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "85%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "57/100"
+        }
+      ],
+      "Metascore": "57",
+      "imdbRating": "7.3",
+      "imdbVotes": "11,706",
+      "imdbID": "tt0082970",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$14,920,781",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Adaptado do bestseller de E. L. Doctorow, Ragtime acompanha várias personagens nos Estados Unidos no início do século XX, período intenso, marcado pelo progresso e pela imigração. Entre elas está um jovem pianista negro de jazz que procura justiça depois de ver o seu automóvel novo ser intencionalmente destruído por um grupo de bombeiros. A sua luta contra o racismo e as instituições que o perpetuam faz dele mais uma figura do “eu contra o mundo”, tema recorrente na obra de Forman. A sua vida cruza-se com a de uma família branca da alta sociedade, num retrato das tensões raciais, desigualdades e contradições da sociedade americana."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      46.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/ol/kt/co/4l/cx6wDUcKHmVnB5NZqoiwvtPb0Xt-1920-1920-1080-1080-crop-000000.jpg?v=ac426cf543"
+    ],
+    "tmdb_id": "25566"
+  },
+  "The Sealed Soil|1977": {
+    "lbxd": {
+      "rating": 3.68,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/1/1/8/9/21189-the-sealed-soil-0-500-0-750-crop.jpg?v=bc81802216",
+      "description": "A young woman in pre-revolution Iran is caught between the traditional values of her small village and her own yearnings for independence and individuality. Her persistent refusal of marriage proposals coupled with her unseemly removal of her hood causes her family to seek the help of an exorcist, convinced she must be possessed by evil spirits. Made surreptitiously in 1977 just as the Ayatollah Khomeini regime was coming to power, a rough cut of ‘The Sealed Soil” was smuggled out of Iran by the director in a false-bottomed suitcase, and taken to the U.S., where she completed her final cut. The film has never been seen in Iran.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "Iran",
+      "lb_director": "Marva Nabili",
+      "lb_director_slug": "marva-nabili",
+      "lb_year": 1977,
+      "lb_title": "The Sealed Soil",
+      "backdrop": "https://a.ltrbxd.com/resized/alternative-backdrop/2/1/1/8/9/tmdb/tQk2umtfUarLIZ9kJ7TiJ9QSBiH-1920-1920-1080-1080-crop-000000.jpg?v=f4c011a898",
+      "imdb_id": "tt0154728",
+      "tmdb_id": "43972"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "No Irão pré-revolucionário, uma jovem de uma aldeia do sul recusa as propostas de casamento que a família lhe impõe. A sua resistência é interpretada como sinal de possessão por espíritos malignos, revelando o conflito entre tradição, patriarcado e desejo de liberdade. Filmado em apenas seis dias e protagonizado por uma atriz não profissional, The Sealed Soil acompanha silenciosamente o quotidiano opressivo da jovem. Entre longos planos e momentos de beleza poética, Marva Nabili constrói um retrato austero e profundamente humano da condição feminina numa sociedade marcada pelo confinamento. Este filme, que agora apresentamos numa versão em 4K, é o mais antigo realizado integralmente por uma mulher no Irão."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      41.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/alternative-backdrop/2/1/1/8/9/tmdb/tQk2umtfUarLIZ9kJ7TiJ9QSBiH-1920-1920-1080-1080-crop-000000.jpg?v=f4c011a898"
+    ],
+    "tmdb_id": "43972"
+  },
+  "Starship|2002": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em Starship, Bernard Gigounon desafia a nossa perceção através de um simples jogo de reflexão horizontal, transformando barcos no Mar do Norte em naves espaciais extraterrestres, numa ilusão acentuada por uma banda sonora clássica de tom militarista. Inspirado pelo imaginário de filmes como Star Trek e Star Wars, o artista revela objetos alienígenas que se escondem à vista de todos. Uma viagem visual que explora as possibilidades da perceção e mostra como uma simples mudança de perspetiva pode transformar radicalmente o mundo que nos rodeia."
+    },
+    "dir_checked": true,
+    "stills": null
+  },
+  "Jaws|1975": {
+    "lbxd": {
+      "rating": 3.91,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/4/2/51542-jaws-0-500-0-750-crop.jpg?v=03299455f6",
+      "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+      "genres": [
+        "Adventure",
+        "Thriller",
+        "Horror"
+      ],
+      "country": "USA",
+      "lb_director": "Steven Spielberg",
+      "lb_director_slug": "steven-spielberg",
+      "lb_year": 1975,
+      "lb_title": "Jaws",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/r0/oj/7p/ys/jaws-1920-1920-1080-1080-crop-000000.jpg?v=85434e92cf",
+      "imdb_id": "tt0073195",
+      "tmdb_id": "578"
+    },
+    "omdb": {
+      "Title": "Jaws",
+      "Year": "1975",
+      "Rated": "PG",
+      "Released": "20 Jun 1975",
+      "Runtime": "124 min",
+      "Genre": "Adventure, Drama, Horror",
+      "Director": "Steven Spielberg",
+      "Writer": "Peter Benchley, Carl Gottlieb",
+      "Actors": "Roy Scheider, Robert Shaw, Richard Dreyfuss",
+      "Plot": "When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "Won 3 Oscars. 16 wins & 21 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYjViNDQzNmUtYzkxZi00NTk5LTljMmItYjJlZmZkODIxNjU1XkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "8.1/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "97%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "87/100"
+        }
+      ],
+      "Metascore": "87",
+      "imdbRating": "8.1",
+      "imdbVotes": "751,535",
+      "imdbID": "tt0073195",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$280,083,300",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Os habitantes de uma comunidade do litoral da Nova Inglaterra vivem aterrorizados pelos ataques de um tubarão-branco, que já causou a morte a vários banhistas. O chefe da polícia local junta-se a um cientista e a um caçador de tubarões numa tentativa de eliminar o animal. Um dos maiores sucessos de sempre do cinema americano, este blockbuster de Steven Spielberg mudou a indústria e destacou-se também pelos desafios técnicos da sua produção. Rodado em grande parte no oceano Atlântico, o filme contou com soluções engenhosas para criar uma ameaça que raramente se vê por completo."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      30.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/r0/oj/7p/ys/jaws-1920-1920-1080-1080-crop-000000.jpg?v=85434e92cf"
+    ],
+    "tmdb_id": "578"
+  },
+  "Nanook of the North|1922": {
+    "lbxd": {
+      "rating": 3.52,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/5/51455-nanook-of-the-north-0-500-0-750-crop.jpg?v=32029a3216",
+      "description": "This pioneering documentary film depicts the lives of the indigenous Inuit people of Canada's northern Quebec region. Although the production contains some fictional elements, it vividly shows how its resourceful subjects survive in such a harsh climate, revealing how they construct their igloo homes and find food by hunting and fishing. The film also captures the beautiful, if unforgiving, frozen landscape of the Great White North, far removed from conventional civilization.",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Robert Flaherty",
+      "lb_director_slug": "robert-flaherty-1",
+      "lb_year": 1922,
+      "lb_title": "Nanook of the North",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/df/u3/ud/ib/nanook-1920-1920-1080-1080-crop-000000.jpg?v=da367f9baf",
+      "imdb_id": "tt0013427",
+      "tmdb_id": "669"
+    },
+    "omdb": {
+      "Title": "Nanook of the North",
+      "Year": "1922",
+      "Rated": "Passed",
+      "Released": "11 Jun 1922",
+      "Runtime": "78 min",
+      "Genre": "Documentary",
+      "Director": "Robert J. Flaherty",
+      "Writer": "Frances H. Flaherty, Robert J. Flaherty",
+      "Actors": "Allakariallak, Alice Nevalinga, Cunayou",
+      "Plot": "In this silent predecessor to the modern documentary, film-maker Robert J. Flaherty spends one year following the lives of Nanook and his family, Inuits living in the Arctic Circle.",
+      "Language": "English",
+      "Country": "France, United States",
+      "Awards": "2 wins total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTg4Njk3MjU5Ml5BMl5BanBnXkFtZTgwOTIyODg5MTE@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.6/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "100%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.6",
+      "imdbVotes": "14,558",
+      "imdbID": "tt0013427",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições.\nSessão apresentada por Maribel Mendes Sobreira (filósofa e professora)"
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      60.6
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/df/u3/ud/ib/nanook-1920-1920-1080-1080-crop-000000.jpg?v=da367f9baf"
+    ],
+    "tmdb_id": "669"
+  },
+  "The People Vs. Larry Flynt|1996": {
+    "lbxd": {
+      "rating": 3.61,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/1/1/50911-the-people-vs-larry-flynt-0-500-0-750-crop.jpg?v=bf3911585f",
+      "description": "Larry Flynt is the hedonistically obnoxious, but indomitable, publisher of Hustler magazine. The film recounts his struggle to make an honest living publishing his girlie magazine and how it changes into a battle to protect the freedom of speech for all people.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Miloš Forman",
+      "lb_director_slug": "milos-forman",
+      "lb_year": 1996,
+      "lb_title": "The People vs. Larry Flynt",
+      "backdrop": null,
+      "imdb_id": "tt0117318",
+      "tmdb_id": "1630"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em The People vs. Larry Flynt, Miloš Forman regressa ao drama biográfico para retratar a vida polémica de Larry Flynt, fundador da revista Hustler. O filme acompanha a sua ascensão no universo da pornografia e as batalhas judiciais travadas em defesa da liberdade de expressão nos Estados Unidos. Entre escândalos, atentados e confrontos com setores conservadores, Flynt tornou-se uma figura central no debate sobre censura e direitos civis. Com Woody Harrelson, Courtney Love e Edward Norton, o filme combina humor mordaz, crítica social e drama político, encerrando esta retrospetiva com mais uma história de confronto entre o indivíduo e as instituições."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1630"
+  },
+  "The All-Round Reduced Personality — Redupers|1978": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Die Allseitig reduzierte Persönlichkeit - Redupers",
+      "Year": "1978",
+      "Rated": "N/A",
+      "Released": "27 Feb 1978",
+      "Runtime": "98 min",
+      "Genre": "Drama",
+      "Director": "Helke Sander",
+      "Writer": "Helke Sander",
+      "Actors": "Joachim Baumann, Frank Burckner, Eva Gagel",
+      "Plot": "Through the imagined life of a single mother, the filmmaker and figure of German feminism Helke Sander creates a lively and committed photograph of 1970s West Berlin, between documentary and fiction.",
+      "Language": "German",
+      "Country": "West Germany",
+      "Awards": "1 win",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTM5MDg5NTg4Ml5BMl5BanBnXkFtZTcwODM3NzIyMQ@@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.2/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.2",
+      "imdbVotes": "210",
+      "imdbID": "tt0077150",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "Basis-Film-Verleih GmbH",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Em 1977, na Berlim Ocidental, Edda tenta conciliar o trabalho enquanto fotógrafa freelancer com os seus projetos artísticos e as suas responsabilidades de mãe solteira. Quando é contratada, em conjunto com outras fotógrafas, para fazer um retrato da cidade, decide aproveitar a oportunidade para mostrar uma Berlim diferente daquela que os seus clientes esperam. Entre trabalhos precários, exigências familiares e pressões profissionais, a artista luta para defender o seu olhar e a sua autonomia. Pioneira do cinema feminista alemão, a cineasta Helke Sander realiza e protagoniza uma obra singular que navega entre a ficção e o documental."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "188165"
+  },
+  "Removed|1999": {
+    "lbxd": {
+      "rating": 3.66,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/8/3/1/114831-removed-0-500-0-750-crop.jpg?v=735e59f6c9",
+      "description": "Starting with a piece of vintage porn, filmmaker Naomi Uman painstakingly removed each female figure from the footage using nail polish remover, leaving a striking absence where there's usually a fleshy presence. Uman's celebrated film is a smart retort to pornography's obsessive gaze at the female body.",
+      "genres": [
+        "Animation"
+      ],
+      "country": "Mexico",
+      "lb_director": "Naomi Uman",
+      "lb_director_slug": "naomi-uman",
+      "lb_year": 1999,
+      "lb_title": "removed",
+      "backdrop": null,
+      "imdb_id": "tt0285979",
+      "tmdb_id": "152921"
+    },
+    "omdb": {
+      "Title": "Removed",
+      "Year": "1999",
+      "Rated": "N/A",
+      "Released": "11 Nov 2001",
+      "Runtime": "6 min",
+      "Genre": "Short",
+      "Director": "Naomi Uman",
+      "Writer": "N/A",
+      "Actors": "Hans-Walter Clasen, Ingrid Steeger, Claus Tinney",
+      "Plot": "Starting with a piece of vintage West German porn from 1972, filmmaker Naomi Uman painstakingly removed each female figure from the footage using nail polish remover, leaving a striking absence where there's usually a fleshy prese...",
+      "Language": "English",
+      "Country": "Mexico, United States",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNTE5ZDRkYTgtOTVmZS00YjczLTllMmEtYzFiNTIxOGIzNmNlXkEyXkFqcGdeQXVyNzI4MDMyMTU@._V1_SX300.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.4/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "6.4",
+      "imdbVotes": "227",
+      "imdbID": "tt0285979",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Partindo de um filme pornográfico recuperado dos anos 70, Naomi Uman remove manualmente cada figura feminina da película, aplicando acetona sobre a superfície dos fotogramas. O processo cria uma ausência marcante onde antes existia a presença do corpo feminino, transformando a peça original numa nova obra. Nesta experiência, Uman subverte o olhar obsessivo da pornografia sobre o corpo feminino e questiona a sua representação através da manipulação direta da película."
+    },
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "152921"
+  },
+  "Border|2018": {
+    "lbxd": {
+      "rating": 3.56,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/1/4/447514-border-0-500-0-750-crop.jpg?v=e90e75631d",
+      "description": "When a border guard with a sixth sense for identifying smugglers encounters the first person she cannot prove is guilty, she is forced to confront terrifying revelations about herself and humankind.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Fantasy"
+      ],
+      "country": "Denmark",
+      "lb_director": "Ali Abbasi",
+      "lb_director_slug": "ali-abbasi",
+      "lb_year": 2018,
+      "lb_title": "Border",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/d1/4t/jw/af/border-1920-1920-1080-1080-crop-000000.jpg?v=c970541d0f",
+      "imdb_id": "tt5501104",
+      "tmdb_id": "517839"
+    },
+    "omdb": {
+      "Title": "Border",
+      "Year": "2018",
+      "Rated": "R",
+      "Released": "26 Oct 2018",
+      "Runtime": "110 min",
+      "Genre": "Crime, Drama, Fantasy",
+      "Director": "Ali Abbasi",
+      "Writer": "John Ajvide Lindqvist, Ali Abbasi, Isabella Eklöf",
+      "Actors": "Eva Melander, Eero Milonoff, Jörgen Thorsson",
+      "Plot": "A customs officer who can smell fear develops an unusual attraction to a strange traveler while aiding a police investigation which will call into question her entire existence.",
+      "Language": "Swedish, English",
+      "Country": "Sweden, Denmark",
+      "Awards": "Nominated for 1 Oscar. 20 wins & 30 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMzc5MWVlZWYtM2E2MS00OWM5LTg5ODgtZDJmMzM0ZTc0YzFlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "97%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "75/100"
+        }
+      ],
+      "Metascore": "75",
+      "imdbRating": "7.0",
+      "imdbVotes": "37,801",
+      "imdbID": "tt5501104",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$771,930",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Tina, uma agente alfandegária, é conhecida pelo seu extraordinário olfato — capaz de detetar tanto as emoções como o contrabando. Mas, quando Vore, um homem suspeito que parece partilhar a sua fisionomia singular, passa pelo seu controlo, as capacidades e as próprias emoções de Tina são postas à prova. À medida que Tina desvenda uma série de crimes horríveis, os dois, que se encontram à margem da sociedade, desenvolvem um laço intenso de contornos românticos. Mas, com esta crescente aproximação, Tina depara-se com uma verdade inesperada sobre o seu lugar no mundo."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      32.2
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/d1/4t/jw/af/border-1920-1920-1080-1080-crop-000000.jpg?v=c970541d0f"
+    ],
+    "tmdb_id": "517839"
+  },
+  "The Song of the Poppies|2023": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "O Canto das Amapolas",
+      "Year": "2023",
+      "Rated": "N/A",
+      "Released": "N/A",
+      "Runtime": "107 min",
+      "Genre": "Documentary",
+      "Director": "Paula Gaitán",
+      "Writer": "Paula Gaitán",
+      "Actors": "N/A",
+      "Plot": "N/A",
+      "Language": "Portuguese",
+      "Country": "Brazil",
+      "Awards": "N/A",
+      "Poster": "N/A",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt31418328",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Numa casa em Berlim, Paula Gaitán reencontra-se com a sua história, revisita fragmentos da sua vida e das suas imagens, ensaiando possíveis jogos entre o espaço, a memória e os gestos do seu cinema. Num movimento próximo de um autorretrato enquanto artista, Gaitán convoca, como é característico da sua obra, a multiplicidade da vida e dos afetos. As longas conversas com a mãe abrem caminho a novas curiosidades e abismos, enquanto os reflexos, a luz e a presença do seu corpo no espaço da casa sugerem novos pontos de fuga. Depois, um passeio pela cidade, outros encontros e novas afinidades eletivas. Através da visualidade sonora da voz materna, O Canto das Amapolas evoca paisagens históricas e afetivas.\nSessão seguida de conversa com Paula Gaitán e Cíntia Gil (curadora)"
+    },
+    "dir_checked": true,
+    "stills": null
+  },
+  "[with screening of the film AGINCOURT]|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "AGINCOURT|None": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/5/8/7/9/525879-agincourt-0-500-0-750-crop.jpg?v=b94301f8bf",
+      "description": "This ten-minute short follows two Jewish-American soldiers stationed in Northern France in 1944. The film takes its name from the small French farming town of Agincourt, which in turn takes its name from the Battle of Agincourt, which was fought there in 1415 and features prominently in Shakespeare's \"King Henry the Fifth.\" The film plays out in a series of vignettes, much of the narration drawn directly from Shakespeare's play.",
+      "genres": [
+        "Action",
+        "Drama",
+        "War",
+        "History"
+      ],
+      "country": "USA",
+      "lb_director": null,
+      "lb_director_slug": null,
+      "lb_year": 2017,
+      "lb_title": "Agincourt",
+      "backdrop": null,
+      "imdb_id": "tt8399990",
+      "tmdb_id": "598402"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "598402"
   }
 }

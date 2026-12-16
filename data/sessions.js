@@ -1,5 +1,5 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-16T03:37:18.533119+00:00",
+  "generated": "2026-12-16T18:52:18.833983+00:00",
   "movies": [
     {
       "id": "cinemateca_20562",
@@ -74,8 +74,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20614",
@@ -1295,6 +1294,273 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "john-g-avildsen"
     },
     {
+      "id": "nimas_aqui-2026",
+      "title": "Aquí",
+      "director": "Tiago Guedes",
+      "year": 2026,
+      "duration": 204,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/3/7/6/5/1423765-aqui-3-0-500-0-750-crop.jpg?v=784de7665f",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/aqui-2026",
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "time": "19:30",
+          "cinema": "nimas",
+          "labels": [
+            "Conversa com Tiago Guedes"
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "20:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "15:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "18:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "19:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "10:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "15:30",
+          "cinema": "campo_alegre",
+          "labels": [
+            "Apresentação por Tiago Guedes"
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "time": "17:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "19:30",
+          "cinema": "campo_alegre",
+          "labels": [
+            "Apresentação por Tiago Guedes"
+          ]
+        },
+        {
+          "date": "2027-01-11",
+          "time": "18:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-12",
+          "time": "19:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-12",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "18:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "15:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "19:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "15:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "19:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "20:00",
+          "cinema": "campo_alegre"
+        }
+      ],
+      "rating": 3.25,
+      "plot": "In a new land where everyone receives a new name and begins again without a past, Simón takes responsibility for David, a child he met on the crossing to a new life. Driven by an inexplicable conviction, he sets out to find the boy’s mother despite the fact David remembers nothing about her. When he recognizes Inés as the right woman, she accepts the role and an unlikely bond forms between them. While society imposes rules and treats difference as a threat, David resists being shaped and stands for imagination and freedom.",
+      "plot_pt": "Estreado este ano em Cannes, Aquí adapta a Trilogia de Jesus, do Prémio Nobel J. M. Coetzee. Num mundo distópico, Simón acolhe David, uma criança que conhece durante uma travessia marítima rumo a uma terra sem nome. À chegada, juntam-se a Inés e, entre os três, forma-se um núcleo afetivo invulgar, onde a ideia de família se reinventa a cada gesto. Mas, enquanto a sociedade impõe regras e desconfia da diferença, David não se deixa moldar e afirma-se como o seu oposto: imaginação e liberdade, tornando a parentalidade uma travessia incerta, uma busca sem respostas, onde amar é também aceitar não compreender.",
+      "country": "France",
+      "director_lbxd_slug": "tiago-guedes"
+    },
+    {
+      "id": "nimas_a-bola-negra-2026",
+      "title": "A Bola Negra",
+      "director": "Javier Calvo, Javier Ambrossi",
+      "year": 2026,
+      "duration": 155,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-500-0-750-crop.jpg?v=d8dd544a16",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "21:00",
+          "cinema": "campo_alegre",
+          "labels": [
+            "Os êxitos do fim do ano"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "time": "21:15",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "18:30",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "14:30",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "21:15",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "11:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:15",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:15",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "14:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:15",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:15",
+          "cinema": "ideal"
+        }
+      ],
+      "rating": 4.32,
+      "plot": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "plot_pt": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+      "title_en": "La Bola Negra",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "https://image.tmdb.org/t/p/w1280/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg"
+      ],
+      "stills_focus": [
+        31.8,
+        21.5,
+        39.7
+      ],
+      "country": "Spain",
+      "director_lbxd_slug": "javier-ambrossi"
+    },
+    {
       "id": "nimas_the-loneliest-man-in-town-2026",
       "title": "The Loneliest Man in Town",
       "director": "Tizza Covi e Rainer Frimmel",
@@ -1346,16 +1612,6 @@ window.CINEMA_DATA = {
           "date": "2026-12-16",
           "time": "13:00",
           "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "17:30",
-          "cinema": "trindade"
         },
         {
           "date": "2026-12-17",
@@ -1531,115 +1787,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "david-lynch"
-    },
-    {
-      "id": "nimas_a-bola-negra-2026",
-      "title": "A Bola Negra",
-      "director": "Javier Calvo, Javier Ambrossi",
-      "year": 2026,
-      "duration": 155,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-500-0-750-crop.jpg?v=d8dd544a16",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "21:00",
-          "cinema": "campo_alegre",
-          "labels": [
-            "Os êxitos do fim do ano"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "18:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "11:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "14:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:15",
-          "cinema": "ideal"
-        }
-      ],
-      "rating": 4.32,
-      "plot": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "plot_pt": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-      "title_en": "La Bola Negra",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
-        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-        "https://image.tmdb.org/t/p/w1280/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg"
-      ],
-      "stills_focus": [
-        31.8,
-        21.5,
-        39.7
-      ],
-      "country": "Spain",
-      "director_lbxd_slug": "javier-ambrossi"
     },
     {
       "id": "nimas_gradiva-2026",
@@ -1958,6 +2105,42 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "roberto-rossellini"
     },
     {
+      "id": "nimas_the-grand-budapest-hotel-2014",
+      "title": "The Grand Budapest Hotel",
+      "director": "Wes Anderson",
+      "year": 2014,
+      "duration": 100,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-500-0-750-crop.jpg?v=6ac71cf4ba",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "15:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.23,
+      "plot": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+      "plot_pt": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/iz/zi/e3/3y/45AFDE44-4A07-4ADC-92B3-702BABCBBC05-1920-1920-1080-1080-crop-000000.jpg?v=26cded064b"
+      ],
+      "stills_focus": [
+        34.5
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "wes-anderson"
+    },
+    {
       "id": "nimas_lawrence-da-arabia-1962",
       "title": "Lawrence da Arábia",
       "director": "David Lean",
@@ -2089,42 +2272,6 @@ window.CINEMA_DATA = {
       ],
       "country": "USSR",
       "director_lbxd_slug": "andrei-tarkovsky"
-    },
-    {
-      "id": "nimas_the-grand-budapest-hotel-2014",
-      "title": "The Grand Budapest Hotel",
-      "director": "Wes Anderson",
-      "year": 2014,
-      "duration": 100,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-500-0-750-crop.jpg?v=6ac71cf4ba",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "15:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "21:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.23,
-      "plot": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
-      "plot_pt": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/iz/zi/e3/3y/45AFDE44-4A07-4ADC-92B3-702BABCBBC05-1920-1920-1080-1080-crop-000000.jpg?v=26cded064b"
-      ],
-      "stills_focus": [
-        34.5
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "wes-anderson"
     },
     {
       "id": "nimas_veludo-azul-1986",
@@ -2325,11 +2472,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
       "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-17",
           "time": "16:00",
@@ -2694,6 +2836,39 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "wong-kar-wai"
     },
     {
+      "id": "nimas_um-crime-no-expresso-do-oriente-1974",
+      "title": "Um Crime no Expresso do Oriente",
+      "director": "Sidney Lumet",
+      "year": 1974,
+      "duration": 128,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/2/49482-murder-on-the-orient-express-0-500-0-750-crop.jpg?v=46fd490390",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "link": "https://medeiafilmes.com/filmes/um-crime-no-expresso-do-oriente-1974",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "16:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.58,
+      "plot": "In 1935, when his train is stopped by deep snow, detective Hercule Poirot is called on to solve a murder that occurred in his car the night before.",
+      "plot_pt": "O sumptuoso Expresso do Oriente atravessa a Europa com um grupo de passageiros composto por aristocratas, burgueses e diplomatas. Entre os viajantes encontra-se o astuto detective belga Hercule Poirot, chamado a resolver o assassinato de um empresário americano a bordo do comboio.",
+      "title_en": "Murder on the Orient Express",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/4q/ht/mr/29/murder-on-orient-express-1920-1920-1080-1080-crop-000000.jpg?v=57009ca625"
+      ],
+      "stills_focus": [
+        50.9
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "sidney-lumet"
+    },
+    {
       "id": "nimas_2001-odisseia-no-espaco-1968",
       "title": "2001 – Odisseia no Espaço",
       "director": "Stanley Kubrick",
@@ -2729,39 +2904,6 @@ window.CINEMA_DATA = {
       ],
       "country": "UK",
       "director_lbxd_slug": "stanley-kubrick"
-    },
-    {
-      "id": "nimas_um-crime-no-expresso-do-oriente-1974",
-      "title": "Um Crime no Expresso do Oriente",
-      "director": "Sidney Lumet",
-      "year": 1974,
-      "duration": 128,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/2/49482-murder-on-the-orient-express-0-500-0-750-crop.jpg?v=46fd490390",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Mystery"
-      ],
-      "link": "https://medeiafilmes.com/filmes/um-crime-no-expresso-do-oriente-1974",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "16:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.58,
-      "plot": "In 1935, when his train is stopped by deep snow, detective Hercule Poirot is called on to solve a murder that occurred in his car the night before.",
-      "plot_pt": "O sumptuoso Expresso do Oriente atravessa a Europa com um grupo de passageiros composto por aristocratas, burgueses e diplomatas. Entre os viajantes encontra-se o astuto detective belga Hercule Poirot, chamado a resolver o assassinato de um empresário americano a bordo do comboio.",
-      "title_en": "Murder on the Orient Express",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/4q/ht/mr/29/murder-on-orient-express-1920-1920-1080-1080-crop-000000.jpg?v=57009ca625"
-      ],
-      "stills_focus": [
-        50.9
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "sidney-lumet"
     },
     {
       "id": "nimas_chungking-express-1994",
@@ -2825,6 +2967,37 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "wong-kar-wai"
     },
     {
+      "id": "nimas_barry-lyndon-1975",
+      "title": "Barry Lyndon",
+      "director": "Stanley Kubrick",
+      "year": 1975,
+      "duration": 184,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/0f/r6/bn/w7/x2JQCgLjieWOwvImeGtLmuNgsrq-0-500-0-750-crop.jpg?v=9c250ee969",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "link": "https://medeiafilmes.com/filmes/barry-lyndon-1975",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "time": "14:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.42,
+      "plot": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+      "plot_pt": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/su/h6/e2/cr/barry-lyndon-1920-1920-1080-1080-crop-000000.jpg?v=b70b5426e8"
+      ],
+      "stills_focus": [
+        32.6
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "stanley-kubrick"
+    },
+    {
       "id": "nimas_solaris-1972",
       "title": "Solaris",
       "director": "Andrei Tarkovsky",
@@ -2881,32 +3054,37 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
-      "id": "nimas_barry-lyndon-1975",
-      "title": "Barry Lyndon",
+      "id": "nimas_shining-1980",
+      "title": "Shining",
       "director": "Stanley Kubrick",
-      "year": 1975,
-      "duration": 184,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/0f/r6/bn/w7/x2JQCgLjieWOwvImeGtLmuNgsrq-0-500-0-750-crop.jpg?v=9c250ee969",
+      "year": 1980,
+      "duration": 146,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/7s/m2/bw/d0/caoYMcjUamGoBVy65i1AHJBvdzw-0-500-0-750-crop.jpg?v=88d9d6cce4",
       "genres": [
-        "Drama",
-        "History"
+        "Horror",
+        "Thriller"
       ],
-      "link": "https://medeiafilmes.com/filmes/barry-lyndon-1975",
+      "link": "https://medeiafilmes.com/filmes/shining-1980",
       "sessions": [
         {
-          "date": "2026-12-27",
-          "time": "14:00",
+          "date": "2026-12-28",
+          "time": "15:00",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.42,
-      "plot": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
-      "plot_pt": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
+      "rating": 4.21,
+      "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "plot_pt": "Jack Torrence, escritor e antigo professor, aceita trabalhar como guarda do Overlook Hotel, um lugar remoto cujo historial de violência explica o clima de tensão que aí se vive. À medida que o próprio Jack fica cada vez mais perturbado e agressivo, o seu filho, Danny, procura usar os seus poderes telepáticos – o “shining” – para estabelecer uma ligação com o exterior. Ainda que classificá-lo como terror psicológico possa ser redutivo, e as ambiguidades do filme tenham dado lugar às mais diversas interpretações, a vontade de Kubrick em explorar o género é inegável: “Há algo de inerentemente errado com a personalidade humana […] As histórias de terror revelam-nos os arquétipos do inconsciente; conseguimos ver o lado negro sem ter de o confrontar directamente”. Baseado no romance homónimo de Stephen King, que Kubrick extrapola largamente, Shining revela a marca do cineasta ao resistir à ideia de um sentido que não seja o do próprio enigma. Segue, pois, o percurso traçado em 2001: Odisseia no Espaço, de que é “precisamente o remake rarefeito e alucinado” (Enrico Ghezzi, Stanley Kubrick, ed. Il Castoro).",
+      "title_en": "The Shining",
       "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/su/h6/e2/cr/barry-lyndon-1920-1920-1080-1080-crop-000000.jpg?v=b70b5426e8"
+        "https://medeiafilmes.com/uploads/library/stanley-kubricks-the-shining-at-universals-halloween-horror-nights-2017.jpg",
+        "https://medeiafilmes.com/uploads/library/image.jpeg",
+        "https://medeiafilmes.com/uploads/library/hit-the-road-jack-torrance-drives-his-wife-wendy-and-son-danny-to-the-overlook-hotel.jpg"
       ],
       "stills_focus": [
-        32.6
+        38.7,
+        36.6,
+        40.5
       ],
       "country": "UK",
       "director_lbxd_slug": "stanley-kubrick"
@@ -3016,42 +3194,6 @@ window.CINEMA_DATA = {
       ],
       "country": "Canada",
       "director_lbxd_slug": "david-cronenberg"
-    },
-    {
-      "id": "nimas_shining-1980",
-      "title": "Shining",
-      "director": "Stanley Kubrick",
-      "year": 1980,
-      "duration": 146,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/7s/m2/bw/d0/caoYMcjUamGoBVy65i1AHJBvdzw-0-500-0-750-crop.jpg?v=88d9d6cce4",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "link": "https://medeiafilmes.com/filmes/shining-1980",
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "time": "15:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.21,
-      "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-      "plot_pt": "Jack Torrence, escritor e antigo professor, aceita trabalhar como guarda do Overlook Hotel, um lugar remoto cujo historial de violência explica o clima de tensão que aí se vive. À medida que o próprio Jack fica cada vez mais perturbado e agressivo, o seu filho, Danny, procura usar os seus poderes telepáticos – o “shining” – para estabelecer uma ligação com o exterior. Ainda que classificá-lo como terror psicológico possa ser redutivo, e as ambiguidades do filme tenham dado lugar às mais diversas interpretações, a vontade de Kubrick em explorar o género é inegável: “Há algo de inerentemente errado com a personalidade humana […] As histórias de terror revelam-nos os arquétipos do inconsciente; conseguimos ver o lado negro sem ter de o confrontar directamente”. Baseado no romance homónimo de Stephen King, que Kubrick extrapola largamente, Shining revela a marca do cineasta ao resistir à ideia de um sentido que não seja o do próprio enigma. Segue, pois, o percurso traçado em 2001: Odisseia no Espaço, de que é “precisamente o remake rarefeito e alucinado” (Enrico Ghezzi, Stanley Kubrick, ed. Il Castoro).",
-      "title_en": "The Shining",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/stanley-kubricks-the-shining-at-universals-halloween-horror-nights-2017.jpg",
-        "https://medeiafilmes.com/uploads/library/image.jpeg",
-        "https://medeiafilmes.com/uploads/library/hit-the-road-jack-torrance-drives-his-wife-wendy-and-son-danny-to-the-overlook-hotel.jpg"
-      ],
-      "stills_focus": [
-        38.7,
-        36.6,
-        40.5
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "stanley-kubrick"
     },
     {
       "id": "nimas_fallen-angels-anjos-caidos-1995",
@@ -3198,68 +3340,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "arnaud-desplechin"
     },
     {
-      "id": "nimas_o-espelho-1974",
-      "title": "O Espelho",
-      "director": "Andrei Tarkovsky",
-      "year": 1975,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/4/51064-mirror-0-500-0-750-crop.jpg?v=88898b6c6e",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/o-espelho-1974",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.31,
-      "plot": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
-      "plot_pt": "Um filme sobre memória, reflexão e mistério, que agita o espectador até às profundezas da sua alma. Um homem moribundo aos quarenta anos recorda o passado. A sua infância, a mãe, a Guerra, momentos pessoais, o misticismo do quotidiano e aspectos relacionados com a história da Rússia moderna, que se perdem nas preocupações mundanas do dia-a-dia.",
-      "title_en": "Mirror",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/eSZZiDs6Y6dIt5BFNi1Sg3vvSVS.jpg",
-        "https://image.tmdb.org/t/p/w1280/fciks3kQnA4ESOlsMgxXF8iEnY8.jpg",
-        "https://image.tmdb.org/t/p/w1280/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg"
-      ],
-      "stills_focus": [
-        28.0,
-        38.2,
-        44.0
-      ],
-      "country": "USSR",
-      "director_lbxd_slug": "andrei-tarkovsky"
-    },
-    {
-      "id": "nimas_a-vida-e-um-jogo-1961",
-      "title": "A Vida é um Jogo",
-      "director": "Robert Rossen",
-      "year": 1961,
-      "duration": 134,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/9/51179-the-hustler-0-500-0-750-crop.jpg?v=d989cf6c7a",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-vida-e-um-jogo-1961",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "16:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.1,
-      "plot": "Fast Eddie Felson is a small-time pool hustler with a lot of talent but a self-destructive attitude. His bravado causes him to challenge the legendary Minnesota Fats to a high-stakes match.",
-      "plot_pt": "Um dos mais celebrados papéis de Paul Newman, como Eddie Felson, talentoso jogador de snooker, e uma das obras-primas de Robert Rossen, The Hustler, filmado num fabuloso CinemaScope, é uma meditação sombria sobre o êxito e o fracasso, com um olhar humanista sobre pessoas “anormais” que têm algo de extraordinário.",
-      "title_en": "The Hustler",
-      "country": "USA",
-      "director_lbxd_slug": "robert-rossen"
-    },
-    {
       "id": "nimas_eraserhead-no-ceu-tudo-e-perfeito-1977",
       "title": "Eraserhead — No Céu tudo é Perfeito",
       "director": "David Lynch",
@@ -3329,6 +3409,106 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "ildiko-enyedi"
+    },
+    {
+      "id": "nimas_o-espelho-1974",
+      "title": "O Espelho",
+      "director": "Andrei Tarkovsky",
+      "year": 1975,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/4/51064-mirror-0-500-0-750-crop.jpg?v=88898b6c6e",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/o-espelho-1974",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "22:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.31,
+      "plot": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+      "plot_pt": "Um filme sobre memória, reflexão e mistério, que agita o espectador até às profundezas da sua alma. Um homem moribundo aos quarenta anos recorda o passado. A sua infância, a mãe, a Guerra, momentos pessoais, o misticismo do quotidiano e aspectos relacionados com a história da Rússia moderna, que se perdem nas preocupações mundanas do dia-a-dia.",
+      "title_en": "Mirror",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/eSZZiDs6Y6dIt5BFNi1Sg3vvSVS.jpg",
+        "https://image.tmdb.org/t/p/w1280/fciks3kQnA4ESOlsMgxXF8iEnY8.jpg",
+        "https://image.tmdb.org/t/p/w1280/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg"
+      ],
+      "stills_focus": [
+        28.0,
+        38.2,
+        44.0
+      ],
+      "country": "USSR",
+      "director_lbxd_slug": "andrei-tarkovsky"
+    },
+    {
+      "id": "nimas_a-vida-e-um-jogo-1961",
+      "title": "A Vida é um Jogo",
+      "director": "Robert Rossen",
+      "year": 1961,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/9/51179-the-hustler-0-500-0-750-crop.jpg?v=d989cf6c7a",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-vida-e-um-jogo-1961",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "16:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.1,
+      "plot": "Fast Eddie Felson is a small-time pool hustler with a lot of talent but a self-destructive attitude. His bravado causes him to challenge the legendary Minnesota Fats to a high-stakes match.",
+      "plot_pt": "Um dos mais celebrados papéis de Paul Newman, como Eddie Felson, talentoso jogador de snooker, e uma das obras-primas de Robert Rossen, The Hustler, filmado num fabuloso CinemaScope, é uma meditação sombria sobre o êxito e o fracasso, com um olhar humanista sobre pessoas “anormais” que têm algo de extraordinário.",
+      "title_en": "The Hustler",
+      "country": "USA",
+      "director_lbxd_slug": "robert-rossen"
+    },
+    {
+      "id": "nimas_sacanas-sem-lei-2009",
+      "title": "Sacanas Sem Lei",
+      "director": "Quentin Tarantino",
+      "year": 2009,
+      "duration": 153,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/5/2/41352-inglourious-basterds-0-500-0-750-crop.jpg?v=0c74c673e0",
+      "genres": [
+        "War",
+        "Drama",
+        "Thriller"
+      ],
+      "link": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "11:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "21:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.37,
+      "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
+      "plot_pt": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de Shosanna (Mélanie Laurent), uma rapariga judia sobrevivente ao massacre da sua família que acaba em Paris, a gerir um cinema durante a ocupação dos alemães. Nessa sala de cinema, durante a grande estreia de \"O Orgulho da Nação\", um filme de propaganda nazi, em que o próprio Hitler e os principais líderes tinham previsto marcar presença, o grupo dos Sacanas e Shosanna cruzam-se com um objectivo comum: a destruição do III Reich.",
+      "title_en": "Inglourious Basterds",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/3k/ei/4w/1h/inglourious-basterds-1920-1920-1080-1080-crop-000000.jpg?v=8d8456f504"
+      ],
+      "stills_focus": [
+        28.9
+      ],
+      "country": "Germany",
+      "director_lbxd_slug": "quentin-tarantino"
     },
     {
       "id": "nimas_lilith-e-o-seu-destino-1964",
@@ -3407,44 +3587,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "luchino-visconti"
     },
     {
-      "id": "nimas_sacanas-sem-lei-2009",
-      "title": "Sacanas Sem Lei",
-      "director": "Quentin Tarantino",
-      "year": 2009,
-      "duration": 153,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/5/2/41352-inglourious-basterds-0-500-0-750-crop.jpg?v=0c74c673e0",
-      "genres": [
-        "War",
-        "Drama",
-        "Thriller"
-      ],
-      "link": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009",
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "time": "11:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-10",
-          "time": "21:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.37,
-      "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
-      "plot_pt": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de Shosanna (Mélanie Laurent), uma rapariga judia sobrevivente ao massacre da sua família que acaba em Paris, a gerir um cinema durante a ocupação dos alemães. Nessa sala de cinema, durante a grande estreia de \"O Orgulho da Nação\", um filme de propaganda nazi, em que o próprio Hitler e os principais líderes tinham previsto marcar presença, o grupo dos Sacanas e Shosanna cruzam-se com um objectivo comum: a destruição do III Reich.",
-      "title_en": "Inglourious Basterds",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/3k/ei/4w/1h/inglourious-basterds-1920-1920-1080-1080-crop-000000.jpg?v=8d8456f504"
-      ],
-      "stills_focus": [
-        28.9
-      ],
-      "country": "Germany",
-      "director_lbxd_slug": "quentin-tarantino"
-    },
-    {
       "id": "nimas_a-mosca-1986",
       "title": "A Mosca",
       "director": "David Cronenberg",
@@ -3474,6 +3616,79 @@ window.CINEMA_DATA = {
       "title_en": "The Fly",
       "country": "USA",
       "director_lbxd_slug": "david-cronenberg"
+    },
+    {
+      "id": "nimas_ludwig-luis-da-baviera-1973",
+      "title": "Ludwig – Luís da Baviera",
+      "director": "Luchino Visconti",
+      "year": 1973,
+      "duration": 239,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/7/2/4/49724-ludwig-0-500-0-750-crop.jpg?v=630f86d35f",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "link": "https://medeiafilmes.com/filmes/ludwig-luis-da-baviera-1973",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "10:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.93,
+      "plot": "Historical evocation of Ludwig, king of Bavaria, from his crowning in 1864 until his death in 1886, as a romantic hero. Fan of Richard Wagner, betrayed by him, in love with his cousin Elisabeth of Austria, abandoned by her, tormented by his homosexuality, he will little by little slip towards madness.",
+      "plot_pt": "É uma obra maior entre as obras maiores de Visconti e vamos ter a oportunidade de a ver pela primeira vez na versão integral, num sublime restauro digital. O filme segue a história de Ludwig II (Helmut Berger, com uma semelhança perturbadora com o rei) desde que, aos 18 anos, acedeu ao trono, até à sua morte. O enamoramento pela sua prima Sissi da Áustria (Romy Schneider, maravilhosa), a paixão pela arte e pela beleza, a poesia, a música, os seus sonhos e as suas fraquezas. Quatro horas de puro prazer e volúpia, que Olivier Assayas descreveu assim: “O Ludwig de Visconti entra de imediato na categoria de filmes maiores que o cinema, mais audaciosos que a sua época e cuja existência é um desafio ao prosaísmo do quotidiano, e ao materialismo do século.”",
+      "title_en": "Ludwig",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/wkBvfmvGiGGqgn1FTIOhJ9Mdpmb.jpg",
+        "https://image.tmdb.org/t/p/w1280/ckjdJWo77l9j3nSagUJLcYNCSw3.jpg",
+        "https://image.tmdb.org/t/p/w1280/2liRXUfoFDCBA9lUAQy6juakzAZ.jpg"
+      ],
+      "stills_focus": [
+        31.3,
+        35.9,
+        25.5
+      ],
+      "country": "Germany",
+      "director_lbxd_slug": "luchino-visconti"
+    },
+    {
+      "id": "nimas_007-spectre-2015",
+      "title": "007: Spectre",
+      "director": "Sam Mendes",
+      "year": 2015,
+      "duration": 148,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/z4/ic/gk/3h/1o9prR1gAZdF9KpxH4qneJ3Rglf-0-500-0-750-crop.jpg?v=bee769afd4",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
+      "link": "https://medeiafilmes.com/filmes/007-spectre-2015",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "21:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "15:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.28,
+      "plot": "A cryptic message from Bond’s past sends him on a trail to uncover a sinister organization. While M battles political forces to keep the secret service alive, Bond peels back the layers of deceit to reveal the terrible truth behind SPECTRE.",
+      "plot_pt": "Uma mensagem encriptada desencadeia uma investigação sobre uma misteriosa organização criminosa chamada Spectre. Enquanto M se compromete em manter o MI6 em pleno funcionamento, James Bond tenta encontrar forma de destruir a ameaça da Spectre.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/4z/9s/1i/7o/spectre-2015-1920-1920-1080-1080-crop-000000.jpg?v=22e8eb1f14"
+      ],
+      "stills_focus": [
+        27.9
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "sam-mendes"
     },
     {
       "id": "nimas_irmaos-inseparaveis-1988",
@@ -3581,79 +3796,6 @@ window.CINEMA_DATA = {
       ],
       "country": "USA",
       "director_lbxd_slug": "john-ford-2"
-    },
-    {
-      "id": "nimas_ludwig-luis-da-baviera-1973",
-      "title": "Ludwig – Luís da Baviera",
-      "director": "Luchino Visconti",
-      "year": 1973,
-      "duration": 239,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/7/2/4/49724-ludwig-0-500-0-750-crop.jpg?v=630f86d35f",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "link": "https://medeiafilmes.com/filmes/ludwig-luis-da-baviera-1973",
-      "sessions": [
-        {
-          "date": "2027-01-03",
-          "time": "10:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.93,
-      "plot": "Historical evocation of Ludwig, king of Bavaria, from his crowning in 1864 until his death in 1886, as a romantic hero. Fan of Richard Wagner, betrayed by him, in love with his cousin Elisabeth of Austria, abandoned by her, tormented by his homosexuality, he will little by little slip towards madness.",
-      "plot_pt": "É uma obra maior entre as obras maiores de Visconti e vamos ter a oportunidade de a ver pela primeira vez na versão integral, num sublime restauro digital. O filme segue a história de Ludwig II (Helmut Berger, com uma semelhança perturbadora com o rei) desde que, aos 18 anos, acedeu ao trono, até à sua morte. O enamoramento pela sua prima Sissi da Áustria (Romy Schneider, maravilhosa), a paixão pela arte e pela beleza, a poesia, a música, os seus sonhos e as suas fraquezas. Quatro horas de puro prazer e volúpia, que Olivier Assayas descreveu assim: “O Ludwig de Visconti entra de imediato na categoria de filmes maiores que o cinema, mais audaciosos que a sua época e cuja existência é um desafio ao prosaísmo do quotidiano, e ao materialismo do século.”",
-      "title_en": "Ludwig",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/wkBvfmvGiGGqgn1FTIOhJ9Mdpmb.jpg",
-        "https://image.tmdb.org/t/p/w1280/ckjdJWo77l9j3nSagUJLcYNCSw3.jpg",
-        "https://image.tmdb.org/t/p/w1280/2liRXUfoFDCBA9lUAQy6juakzAZ.jpg"
-      ],
-      "stills_focus": [
-        31.3,
-        35.9,
-        25.5
-      ],
-      "country": "Germany",
-      "director_lbxd_slug": "luchino-visconti"
-    },
-    {
-      "id": "nimas_007-spectre-2015",
-      "title": "007: Spectre",
-      "director": "Sam Mendes",
-      "year": 2015,
-      "duration": 148,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/z4/ic/gk/3h/1o9prR1gAZdF9KpxH4qneJ3Rglf-0-500-0-750-crop.jpg?v=bee769afd4",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Adventure"
-      ],
-      "link": "https://medeiafilmes.com/filmes/007-spectre-2015",
-      "sessions": [
-        {
-          "date": "2027-01-03",
-          "time": "21:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-09",
-          "time": "15:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.28,
-      "plot": "A cryptic message from Bond’s past sends him on a trail to uncover a sinister organization. While M battles political forces to keep the secret service alive, Bond peels back the layers of deceit to reveal the terrible truth behind SPECTRE.",
-      "plot_pt": "Uma mensagem encriptada desencadeia uma investigação sobre uma misteriosa organização criminosa chamada Spectre. Enquanto M se compromete em manter o MI6 em pleno funcionamento, James Bond tenta encontrar forma de destruir a ameaça da Spectre.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/4z/9s/1i/7o/spectre-2015-1920-1920-1080-1080-crop-000000.jpg?v=22e8eb1f14"
-      ],
-      "stills_focus": [
-        27.9
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "sam-mendes"
     },
     {
       "id": "nimas_uma-historia-de-violencia-2005",
@@ -3798,6 +3940,43 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-lynch"
     },
     {
+      "id": "nimas_days-of-being-wild-dias-selvagens-1990",
+      "title": "Days of Being Wild – Dias Selvagens",
+      "director": "Wong Kar Wai",
+      "year": 1990,
+      "duration": 94,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/3/4/40434-days-of-being-wild-0-500-0-750-crop.jpg?v=6d9f15154f",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Crime"
+      ],
+      "link": "https://medeiafilmes.com/filmes/days-of-being-wild-dias-selvagens-1990",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "time": "13:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.82,
+      "plot": "Yuddy, a Hong Kong playboy known for breaking girls' hearts, tries to find solace and truth after discovering the woman who raised him isn't his mother.",
+      "plot_pt": "1960. Yuddy (Leslie Cheung) é um jovem que descobriu recentemente que a mulher que o criou, uma prostituta, não é sua mãe biológica. Ela recusa-se a dizer-lhe quem é a sua verdadeira mãe, até que a revelação desencadeia uma série de perturbações mentais em Yuddy. Paralelamente duas mulheres apaixonam-se por ele, mas o jovem mostra-se incapaz de decidir com quem deseja ficar.",
+      "title_en": "Days of Being Wild",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/oBK7lTywbhvpY8AIdyS43yCVPbt.jpg",
+        "https://image.tmdb.org/t/p/w1280/bVEsJ2rX5m8BTKc97JoAYMsQnb5.jpg",
+        "https://image.tmdb.org/t/p/w1280/iatmWjHVdhSSMhX3OOISCluk7Zu.jpg"
+      ],
+      "stills_focus": [
+        29.5,
+        17.0,
+        40.5
+      ],
+      "country": "Hong Kong",
+      "director_lbxd_slug": "wong-kar-wai"
+    },
+    {
       "id": "nimas_as-badaladas-da-meia-noite-1966",
       "title": "As Badaladas da Meia-noite",
       "director": "Orson Welles",
@@ -3868,80 +4047,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
-      "id": "nimas_days-of-being-wild-dias-selvagens-1990",
-      "title": "Days of Being Wild – Dias Selvagens",
-      "director": "Wong Kar Wai",
-      "year": 1990,
-      "duration": 94,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/3/4/40434-days-of-being-wild-0-500-0-750-crop.jpg?v=6d9f15154f",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Crime"
-      ],
-      "link": "https://medeiafilmes.com/filmes/days-of-being-wild-dias-selvagens-1990",
-      "sessions": [
-        {
-          "date": "2027-01-05",
-          "time": "13:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.82,
-      "plot": "Yuddy, a Hong Kong playboy known for breaking girls' hearts, tries to find solace and truth after discovering the woman who raised him isn't his mother.",
-      "plot_pt": "1960. Yuddy (Leslie Cheung) é um jovem que descobriu recentemente que a mulher que o criou, uma prostituta, não é sua mãe biológica. Ela recusa-se a dizer-lhe quem é a sua verdadeira mãe, até que a revelação desencadeia uma série de perturbações mentais em Yuddy. Paralelamente duas mulheres apaixonam-se por ele, mas o jovem mostra-se incapaz de decidir com quem deseja ficar.",
-      "title_en": "Days of Being Wild",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/oBK7lTywbhvpY8AIdyS43yCVPbt.jpg",
-        "https://image.tmdb.org/t/p/w1280/bVEsJ2rX5m8BTKc97JoAYMsQnb5.jpg",
-        "https://image.tmdb.org/t/p/w1280/iatmWjHVdhSSMhX3OOISCluk7Zu.jpg"
-      ],
-      "stills_focus": [
-        29.5,
-        17.0,
-        40.5
-      ],
-      "country": "Hong Kong",
-      "director_lbxd_slug": "wong-kar-wai"
-    },
-    {
-      "id": "nimas_as-tears-go-by-ao-sabor-da-ambicao-1988",
-      "title": "As Tears Go By - Ao Sabor da Ambição",
-      "director": "Wong Kar Wai",
-      "year": 1988,
-      "duration": 102,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/9/7/5/36975-as-tears-go-by-0-500-0-750-crop.jpg?v=69fb90b74c",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/as-tears-go-by-ao-sabor-da-ambicao-1988",
-      "sessions": [
-        {
-          "date": "2027-01-06",
-          "time": "13:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.61,
-      "plot": "Mid-level gangster Wah falls in love with his beautiful cousin, but must also continue to protect his volatile partner-in-crime and friend, Fly.",
-      "plot_pt": "Estreia na realização de Wong Kar Wai, Ao Sabor da Ambição é um filme de gangsters à la Scorsese que tem lugar nas ruas de Mongkok, em Hong Kong. Andy Lau interpreta um baixo funcionário da máfia, dividido entre um romance florescente com a sua prima (Maggie Cheung, na primeira de muitas colaborações com o cineasta) e a sua lealdade para com o seu impulsivo parceiro de crime (Jacky Cheung), cujas tentativas imprudentes de ganhar reconhecimento resultam num ciclo de violência que parece não ter fim. Introdução do autor àquele que se tornaria o seu inconfundível estilo visual, o filme fez furor em Cannes pela singularidade dos seus cenários impressionistas e romantismo profano. Como escreveu Nathan Leen no New York Times, Ao Sabor da Ambição é “um filme de Wong Kar Wai do primeiro ao último frame, […] uma obra que encontra o seu propósito num tom (o fatalismo onírico), numa textura (o grunge impressionista), e numa pose (tão, tão cool)”.",
-      "title_en": "As Tears Go By",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/tEqeyPPBJfyDJl0lO08YiqefYqd.jpg",
-        "https://image.tmdb.org/t/p/w1280/n83htssllqNBIENwXPE1qyzU8l9.jpg",
-        "https://image.tmdb.org/t/p/w1280/f379mzgpUBxVgZs56SJlW93pQ9L.jpg"
-      ],
-      "stills_focus": [
-        20.4,
-        45.7,
-        25.9
-      ],
-      "country": "Hong Kong",
-      "director_lbxd_slug": "wong-kar-wai"
-    },
-    {
       "id": "nimas_o-medico-e-o-monstro-1941",
       "title": "O Médico e o Monstro",
       "director": "Victor Fleming",
@@ -4002,6 +4107,43 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-cronenberg"
     },
     {
+      "id": "nimas_as-tears-go-by-ao-sabor-da-ambicao-1988",
+      "title": "As Tears Go By - Ao Sabor da Ambição",
+      "director": "Wong Kar Wai",
+      "year": 1988,
+      "duration": 102,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/9/7/5/36975-as-tears-go-by-0-500-0-750-crop.jpg?v=69fb90b74c",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Romance"
+      ],
+      "link": "https://medeiafilmes.com/filmes/as-tears-go-by-ao-sabor-da-ambicao-1988",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "time": "13:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.61,
+      "plot": "Mid-level gangster Wah falls in love with his beautiful cousin, but must also continue to protect his volatile partner-in-crime and friend, Fly.",
+      "plot_pt": "Estreia na realização de Wong Kar Wai, Ao Sabor da Ambição é um filme de gangsters à la Scorsese que tem lugar nas ruas de Mongkok, em Hong Kong. Andy Lau interpreta um baixo funcionário da máfia, dividido entre um romance florescente com a sua prima (Maggie Cheung, na primeira de muitas colaborações com o cineasta) e a sua lealdade para com o seu impulsivo parceiro de crime (Jacky Cheung), cujas tentativas imprudentes de ganhar reconhecimento resultam num ciclo de violência que parece não ter fim. Introdução do autor àquele que se tornaria o seu inconfundível estilo visual, o filme fez furor em Cannes pela singularidade dos seus cenários impressionistas e romantismo profano. Como escreveu Nathan Leen no New York Times, Ao Sabor da Ambição é “um filme de Wong Kar Wai do primeiro ao último frame, […] uma obra que encontra o seu propósito num tom (o fatalismo onírico), numa textura (o grunge impressionista), e numa pose (tão, tão cool)”.",
+      "title_en": "As Tears Go By",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/tEqeyPPBJfyDJl0lO08YiqefYqd.jpg",
+        "https://image.tmdb.org/t/p/w1280/n83htssllqNBIENwXPE1qyzU8l9.jpg",
+        "https://image.tmdb.org/t/p/w1280/f379mzgpUBxVgZs56SJlW93pQ9L.jpg"
+      ],
+      "stills_focus": [
+        20.4,
+        45.7,
+        25.9
+      ],
+      "country": "Hong Kong",
+      "director_lbxd_slug": "wong-kar-wai"
+    },
+    {
       "id": "nimas_a-historia-da-minha-mulher-2021",
       "title": "A História da Minha Mulher",
       "director": "Ildikó Enyedi",
@@ -4036,68 +4178,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "ildiko-enyedi"
-    },
-    {
-      "id": "nimas_aqui-2026",
-      "title": "Aquí",
-      "director": "Tiago Guedes",
-      "year": 2026,
-      "duration": 204,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/3/7/6/5/1423765-aqui-3-0-500-0-750-crop.jpg?v=784de7665f",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/aqui-2026",
-      "sessions": [
-        {
-          "date": "2027-01-07",
-          "time": "19:30",
-          "cinema": "nimas",
-          "labels": [
-            "Com conversa"
-          ]
-        },
-        {
-          "date": "2027-01-08",
-          "time": "20:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-09",
-          "time": "18:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-10",
-          "time": "10:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-10",
-          "time": "17:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-11",
-          "time": "18:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-12",
-          "time": "19:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-13",
-          "time": "18:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.25,
-      "plot": "In a new land where everyone receives a new name and begins again without a past, Simón takes responsibility for David, a child he met on the crossing to a new life. Driven by an inexplicable conviction, he sets out to find the boy’s mother despite the fact David remembers nothing about her. When he recognizes Inés as the right woman, she accepts the role and an unlikely bond forms between them. While society imposes rules and treats difference as a threat, David resists being shaped and stands for imagination and freedom.",
-      "plot_pt": "Estreado este ano em Cannes, Aquí adapta a Trilogia de Jesus, do Prémio Nobel J. M. Coetzee. Num mundo distópico, Simón acolhe David, uma criança que conhece durante uma travessia marítima rumo a uma terra sem nome. À chegada, juntam-se a Inés e, entre os três, forma-se um núcleo afetivo invulgar, onde a ideia de família se reinventa a cada gesto. Mas, enquanto a sociedade impõe regras e desconfia da diferença, David não se deixa moldar e afirma-se como o seu oposto: imaginação e liberdade, tornando a parentalidade uma travessia incerta, uma busca sem respostas, onde amar é também aceitar não compreender.",
-      "country": "France",
-      "director_lbxd_slug": "tiago-guedes"
     },
     {
       "id": "nimas_luz-de-inverno-1963",
@@ -4164,32 +4244,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "alfred-hitchcock"
     },
     {
-      "id": "nimas_o-beco-do-paraiso-1978",
-      "title": "O Beco do Paraíso",
-      "director": "Sylvester Stallone",
-      "year": 1978,
-      "duration": 107,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/1/6/1/37161-paradise-alley-0-500-0-750-crop.jpg?v=7af756359f",
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "link": "https://medeiafilmes.com/filmes/o-beco-do-paraiso-1978",
-      "sessions": [
-        {
-          "date": "2027-01-09",
-          "time": "12:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 2.96,
-      "plot": "Three Italian-American brothers, living in the slums of 1940's New York City, try to help each other with one's wrestling career using one brother's promotional skills and another brother's con-artist tactics to thwart a sleazy manager.",
-      "plot_pt": "Três irmãos italo-americanos, a viver nos bairros degradados de Nova Iorque nos anos 40, tentam  impulsionar a carreira de um deles na luta livre, recorrendo aos dotes promocionais de um dos irmãos e aos esquemas fraudulentos de outro para contrariar um empresário sem escrúpulos.",
-      "title_en": "Paradise Alley",
-      "country": "USA",
-      "director_lbxd_slug": "sylvester-stallone"
-    },
-    {
       "id": "nimas_werwulf-2026",
       "title": "Werwulf",
       "director": "Robert Eggers",
@@ -4222,6 +4276,32 @@ window.CINEMA_DATA = {
       ],
       "country": "UK",
       "director_lbxd_slug": "robert-eggers"
+    },
+    {
+      "id": "nimas_o-beco-do-paraiso-1978",
+      "title": "O Beco do Paraíso",
+      "director": "Sylvester Stallone",
+      "year": 1978,
+      "duration": 107,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/1/6/1/37161-paradise-alley-0-500-0-750-crop.jpg?v=7af756359f",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "link": "https://medeiafilmes.com/filmes/o-beco-do-paraiso-1978",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "12:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 2.96,
+      "plot": "Three Italian-American brothers, living in the slums of 1940's New York City, try to help each other with one's wrestling career using one brother's promotional skills and another brother's con-artist tactics to thwart a sleazy manager.",
+      "plot_pt": "Três irmãos italo-americanos, a viver nos bairros degradados de Nova Iorque nos anos 40, tentam  impulsionar a carreira de um deles na luta livre, recorrendo aos dotes promocionais de um dos irmãos e aos esquemas fraudulentos de outro para contrariar um empresário sem escrúpulos.",
+      "title_en": "Paradise Alley",
+      "country": "USA",
+      "director_lbxd_slug": "sylvester-stallone"
     },
     {
       "id": "nimas_um-coracao-selvagem-1990",
@@ -4332,34 +4412,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "wes-anderson"
     },
     {
-      "id": "nimas_meia-luz-1944",
-      "title": "Meia-Luz",
-      "director": "George Cukor",
-      "year": 1944,
-      "duration": 114,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/8/1/2/43812-gaslight-0-500-0-750-crop.jpg?v=79da42925e",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery",
-        "Thriller"
-      ],
-      "link": "https://medeiafilmes.com/filmes/meia-luz-1944",
-      "sessions": [
-        {
-          "date": "2027-01-12",
-          "time": "17:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.05,
-      "plot": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
-      "plot_pt": "As luzes acendem e apagam-se sozinhas. Ouvem-se passos do velho sotão fechado. Acontecimentos misteriosos que apenas a jovem e vulnerável Paula vê e ouve; e acontecimentos que a levam a duvidar da sua própria sanidade - exactamente o que o seu traiçoeiro esposo Gregory pretende. Realizado por George Cukor, Meia-Luz é um exercício brilhante na arte do suspense. Ingrid Bergman conquistou o seu primeiro Óscar pelo papel de Paula, duvidando da sua própria sanidade enquanto luta para o preservar.",
-      "title_en": "Gaslight",
-      "country": "USA",
-      "director_lbxd_slug": "george-cukor"
-    },
-    {
       "id": "nimas_a-sede-do-mal-1958",
       "title": "A Sede do Mal",
       "director": "Orson Welles",
@@ -4393,6 +4445,34 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "orson-welles-1"
     },
     {
+      "id": "nimas_meia-luz-1944",
+      "title": "Meia-Luz",
+      "director": "George Cukor",
+      "year": 1944,
+      "duration": 114,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/8/1/2/43812-gaslight-0-500-0-750-crop.jpg?v=79da42925e",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "link": "https://medeiafilmes.com/filmes/meia-luz-1944",
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "time": "17:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.05,
+      "plot": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
+      "plot_pt": "As luzes acendem e apagam-se sozinhas. Ouvem-se passos do velho sotão fechado. Acontecimentos misteriosos que apenas a jovem e vulnerável Paula vê e ouve; e acontecimentos que a levam a duvidar da sua própria sanidade - exactamente o que o seu traiçoeiro esposo Gregory pretende. Realizado por George Cukor, Meia-Luz é um exercício brilhante na arte do suspense. Ingrid Bergman conquistou o seu primeiro Óscar pelo papel de Paula, duvidando da sua própria sanidade enquanto luta para o preservar.",
+      "title_en": "Gaslight",
+      "country": "USA",
+      "director_lbxd_slug": "george-cukor"
+    },
+    {
       "id": "fernando_minotauro",
       "title": "Minotauro",
       "director": "Andrey Zvyagintsev",
@@ -4407,21 +4487,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "14:00",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "18:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-16",
           "time": "18:45",
@@ -5176,6 +5241,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5206,20 +5272,35 @@ window.CINEMA_DATA = {
     },
     {
       "id": "batalha_seftyBZCqDYKjQlb",
-      "title": "Seftybzcqdykjqlb",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/seftyBZCqDYKjQlb",
+      "title": "Minnie and Moskowitz",
+      "director": "John Cassavetes",
+      "year": 1971,
+      "duration": 115,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/8/3/6/36836-minnie-and-moskowitz-0-500-0-750-crop.jpg?v=a4b961c8a7",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/minnie-and-moskowitz",
       "sessions": [
         {
           "date": "2027-01-07",
           "time": "20:15",
           "cinema": "batalha"
         }
-      ]
+      ],
+      "plot_pt": "Seymour Moskowitz (Seymour Cassel), um beatnik desajeitado, troca Nova Iorque por Los Angeles, onde conhece Minnie Moore (Gena Rowlands), uma funcionária de museu, desencantada pelo amor e presa à memória de um homem casado. Apesar das diferenças e de uma desastrada aproximação, Seymour apaixona-se perdidamente e Minnie aceita, a custo, dar uma oportunidade à relação. No meio da profunda solidão de ambos, nasce um romance inesperado, tão cómico quanto comovente. Uma história de afetos marginais e personagens à deriva, que consolida um método de trabalho com os atores e com a realidade que os circunda, que muito influenciou João Canijo.",
+      "plot": "Depressed and jaded after being dumped by her married boyfriend, aging beauty Minnie Moore wonders if she'll ever find love. After shaggy-haired parking lot attendant Seymour Moskowitz comes to her defense from an angry and rebuffed blind date, he falls hopelessly in love with her despite their myriad differences. Minnie reluctantly agrees to a date with Moskowitz, and, slowly but surely, an unlikely romance blossoms between the two.",
+      "country": "USA",
+      "rating": 3.86,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/2v/hc/0t/ac/minnie-1920-1920-1080-1080-crop-000000.jpg?v=8d0d5a0aa5"
+      ],
+      "stills_focus": [
+        22.2
+      ],
+      "director_lbxd_slug": "john-cassavetes"
     },
     {
       "id": "batalha_svEuh9dqNW03qcjg",
@@ -5253,6 +5334,40 @@ window.CINEMA_DATA = {
         44.0
       ],
       "director_lbxd_slug": "lina-wertmuller"
+    },
+    {
+      "id": "batalha_sqdiJBt7oYAuYaxu",
+      "title": "The Devil's Backbone",
+      "director": "Guillermo del Toro",
+      "year": 2001,
+      "duration": 106,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/3/4/51034-the-devils-backbone-0-500-0-750-crop.jpg?v=f537c23425",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Drama",
+        "Fantasy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/el-espinazo-del-diablo",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "El espinazo del diablo",
+      "plot_pt": "Espanha, finais da década de 1930. Após perder o pai, Carlos é deixado no colégio de Santa Lucía, uma instituição que acolhe crianças órfãs num país marcado pelo conflito. Sob a autoridade da diretora Carmen e do afável professor Casares, o local esconde um passado sombrio. Imerso neste universo fechado, cujas regras desconhece, Carlos desvenda, pouco a pouco, os segredos escondidos entre aquelas paredes, incluindo o fantasma de um jovem que vagueia pelos corredores. Produzido e agora restaurado pela El Deseo, dos irmãos Almodóvar, e com Marisa Paredes e Eduardo Noriega no elenco, o filme recorre ao terror gótico para expor os traumas da Guerra Civil Espanhola e tecer uma crítica ao fascismo.",
+      "plot": "Spain, 1939. In the last days of the Spanish Civil War, the young Carlos arrives at the Santa Lucía orphanage, where he will make friends and enemies as he follows the quiet footsteps of a mysterious presence eager for revenge.",
+      "country": "Spain",
+      "rating": 3.82,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/mm/ij/04/3v/the-devils-backbone-1920-1920-1080-1080-crop-000000.jpg?v=5f08e0ff2a"
+      ],
+      "stills_focus": [
+        39.8
+      ],
+      "director_lbxd_slug": "guillermo-del-toro"
     },
     {
       "id": "batalha_sxsGtk4WTJcbgYPR",
@@ -5412,38 +5527,434 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "leos-carax"
     },
     {
-      "id": "batalha_s79sePTfzI5uFBf3",
-      "title": "S79Septfzi5Ufbf3",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
+      "id": "batalha_siWHya7yw1RTkdqh",
+      "title": "Memory of Memory",
+      "director": "Paula Gaitán",
+      "year": 2013,
+      "duration": 26,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGI5ZDFjYjktOGMwMS00ZGFlLThkOTEtOTkyMWJhYWE0OTI0XkEyXkFqcGdeQXVyMTMxNjE3MzUy._V1_SX300.jpg",
+      "genres": [
+        "Documentary",
+        "Short"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-memoria-da-memoria",
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "time": "22:15",
+          "cinema": "batalha"
+        },
+        {
+          "date": "2027-02-17",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Memória da Memória",
+      "plot_pt": "Paula Gaitán reuniu, desde a adolescência, um conjunto de imagens e materiais, do Super 8 ao digital, que viriam a ser não só pontos de partida para os seus filmes, mas também elementos de uma cosmogonia idiossincrática, matérias prontas a oferecer formas de ordenar, sentir e pensar o mundo. Muito longe da biografia, este filme é uma colagem eloquente de memórias não só da vida, como das suas imagens. Conversas com os filhos, fragmentos de histórias ou, como diz a cineasta, “uma espécie de ‘filme-anotações’, pequenas composições musicais, ensaios do quotidiano”.",
+      "plot": "Since her teenage years, Paula Gaitán has been gathering footage and images, on everything from Super 8 to digital, which have served not only as the starting point for her films, but also as elements of an idiosyncratic cosmogony, materials ready to suggest ways of classifying, feeling and thinking about the world. While hardly a biography, this film is an eloquent collage of memories, of both a life and that life’s images. Conversations with her children, fragments of stories and, as the filmmaker has described it, “something like ‘film-notation’, short musical compositions, auditions of daily life”.",
+      "country": "Brasil",
+      "title_en": "&gt;Memory of Memory"
+    },
+    {
+      "id": "batalha_saoE5GD1q1GSUvJY",
+      "title": "Uaka",
+      "director": "Paula Gaitán",
+      "year": 1988,
+      "duration": 77,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/1/1/1/5/421115-uaka-0-500-0-750-crop.jpg?v=70fc342a94",
+      "genres": [
+        "Documentary"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-uaka",
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "time": "22:15",
+          "cinema": "batalha"
+        },
+        {
+          "date": "2027-02-17",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Na sua primeira longa-metragem, Paula Gaitán acompanha, no coração do Xingu, a comunidade Kamaiurá e o Kuarup, ritual fúnebre que celebra os mortos numa grande festa em que os homens roubam o fogo divino e o espalham pela terra. Nove nações reúnem-se ao som de flautas de uruá. Numa montagem ágil e surpreendente, revela-se uma cosmovisão e as suas formas de vida. Paralelamente, a paisagem de Brasília irrompe gradualmente, como um oponente. O filme compõe um testemunho sensorial das memórias e da resistência deste povo, da sua força cultural e ambição de diversidade.",
+      "plot": "In Xingu, the Quarup - a great festive event in which men steal the divine fire, spreading it over the earth - is celebrated every year in the Kamaiurá village. Nine tribes take part in the ritual to the sound of uruá flutes, where the pajés (shamans) Tucuma, Sapaim and Prepori, among others, are present.",
+      "country": "Brazil",
+      "director_lbxd_slug": "paula-gaitan"
+    },
+    {
+      "id": "batalha_sBIvMLFxshrppPzJ",
+      "title": "Film this!",
+      "director": "Ricardo Teixeira",
+      "year": 2025,
+      "duration": 99,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/8/2/2/3/2/1582232-film-this-0-500-0-750-crop.jpg?v=432c4ac3d5",
+      "genres": [
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/filma-isto",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Filma Isto!",
+      "plot_pt": "Sessão apresentada por Ricardo Teixeira. Entrada gratuita, mediante levantamento de bilhete no próprio dia. Limitado a dois bilhetes por pessoa.",
+      "plot": "Two filmmakers must set aside their history to film a crucial scene. Egos clash and tensions rise as everything unravels before day's end. A film that could only have been made once, shot sequentially, without takes, always in character.",
+      "country": "Portugal",
+      "director_lbxd_slug": "ricardo-teixeira-4"
+    },
+    {
+      "id": "batalha_sBae9wRz0mvhWs3e",
+      "title": "About Space and Depth",
+      "director": "Paula Gaitán",
+      "year": 2026,
+      "duration": 138,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/5/2/3/9/7/1652397-about-space-and-depth-0-500-0-750-crop.jpg?v=9325aa528e",
       "genres": [],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/s79sePTfzI5uFBf3",
+      "link": "https://www.batalhacentrodecinema.pt/filmes/about-space-and-depth",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Ao longo da última década, Paula Gaitán visitou e filmou Ken e Flo Jacobs em Nova Iorque. Entre a casa do casal, arca de tesouros onde as imagens proliferam e as memórias de mais de 60 anos de fabricação de filmes se materializam em todos os objetos, e a esquina do Anthology Film Archive, este filme é um encontro entre três artistas numa cidade atravessada pela história do cinema experimental. Conversas, estranhamentos, distâncias e aproximações, resgatam o filme da biografia e transformam-no num ensaio poético sobre três vidas dedicadas à experiência radical do cinema. About Space and Depth, o mais recente filme de Gaitán, teve estreia mundial no Doclisboa.",
+      "plot": "An intimate and ongoing dialogue between filmmaker Paula Gaitán and Ken Jacobs. Filmed over the last decade in New York, the documentary reveals Jacobs' thinking and presents previously unseen footage of Ken and his partner in life and art, Flo Jacobs.",
+      "country": "Brasil",
+      "director_lbxd_slug": "paula-gaitan"
+    },
+    {
+      "id": "batalha_soNRgNdLOwx2bMfC",
+      "title": "The Devils",
+      "director": "Ken Russell",
+      "year": 1971,
+      "duration": 114,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-500-0-750-crop.jpg?v=368cfcdfad",
+      "genres": [
+        "Drama",
+        "History",
+        "Horror"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/the-devils",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Considerado um dos filmes mais controversos e censurados da história do cinema, a obra de Russell baseia-se em The Devils of Loudun, de Aldous Huxley, para retratar a ascensão e queda de Urbain Grandier (Oliver Reed), um padre francês do século XVII. As suas visões pouco ortodoxas sobre sexo e religião despertam a devoção de um grupo fervoroso de freiras, com destaque para a irmã Jeanne (Vanessa Redgrave). Quando um ambicioso Cardeal vê em Grandier uma ameaça ao seu poder, acusa-o de satanismo na sequência das alegadas possessões de Loudun. A cópia que apresentamos, fiel à visão do realizador, foi recentemente restaurada pela Warner Bros e exibida na secção Cannes Classics.",
+      "plot": "A charismatic 17th-century French priest becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​",
+      "country": "UK",
+      "rating": 4.28,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/7s/38/js/nr/devils-1920-1920-1080-1080-crop-000000.jpg?v=647a960c7d"
+      ],
+      "stills_focus": [
+        44.0
+      ],
+      "director_lbxd_slug": "ken-russell"
+    },
+    {
+      "id": "batalha_ssCbBJR0nGHZn3i4",
+      "title": "Mouchette",
+      "director": "Robert Bresson",
+      "year": 1967,
+      "duration": 81,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/7/3/50973-mouchette-0-500-0-750-crop.jpg?v=60e4c66e18",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/mouchette",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "time": "12:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Num meio rural pobre e isolado, Mouchette cresce entre um pai negligente e uma mãe doente. Uma noite, assiste ao confronto entre um guarda e um caçador — e o encontro com este último revela-se devastador. Partindo de um romance de Georges Bernanos — autor de Journal d’un curé de campagne, que Bresson já adaptara para cinema em 1951 —, Mouchette acompanha o destino de uma jovem a quem o mundo parece negar qualquer amparo. Segundo o cineasta, a obra é um “testemunho da miséria e da crueldade, que estão por todo o lado”.",
+      "plot": "A young girl living in the French countryside suffers constant indignities at the hand of alcoholism and her fellow man.",
+      "country": "France",
+      "rating": 4.01,
+      "director_lbxd_slug": "robert-bresson"
+    },
+    {
+      "id": "batalha_skussZX5scFQmX6z",
+      "title": "Valmont",
+      "director": "Miloš Forman",
+      "year": 1989,
+      "duration": 137,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/8/8/9/26889-valmont-0-500-0-750-crop.jpg?v=a461eb3417",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/valmont",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Protagonizado por Colin Firth, Annette Bening e Meg Tilly, este elegante romance de época transporta-nos para a aristocracia francesa do século XVIII. A manipuladora Marquesa de Merteuil convence o sedutor Visconde de Valmont a arruinar o casamento do antigo amante, seduzindo a jovem Cécile antes do matrimónio. Como parte do jogo, Valmont deve ainda conquistar a virtuosa e casada Madame de Tourvel, mas acaba inesperadamente apaixonado por ela. Baseado no célebre romance Les liaisons dangereuses, de Choderlos de Laclos, o filme apresenta personagens inconformadas que desafiam e transgridem as regras sociais e morais da sua época, num universo de intriga, desejo, vingança e decadência moral.",
+      "plot": "Set in Baroque France, a scheming widow and her lover make a bet regarding the corruption of a recently married woman. The lover, Valmont, bets that he can seduce her, even though she is an honorable woman. If he wins, he can have his lover to do as he will. However, in the process of seducing the married woman, Valmont falls in love.",
+      "country": "France",
+      "rating": 3.41,
+      "director_lbxd_slug": "milos-forman"
+    },
+    {
+      "id": "batalha_sEifXXSnerPscHfl",
+      "title": "Goya’s Ghosts",
+      "director": "Miloš Forman",
+      "year": 2006,
+      "duration": 110,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/2/3/3/45233-goya-s-ghosts-0-500-0-750-crop.jpg?v=4b16eb395a",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/goyas-ghosts",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Em Goya’s Ghosts, um dos últimos filmes de Miloš Forman, o realizador recupera uma ideia concebida na juventude, na Checoslováquia comunista: retratar Francisco de Goya e a Inquisição Espanhola. No final do século XVIII, em Espanha, Goya é acusado pela Igreja de sensualidade e violência nas suas obras. Embora absolvido, vê a sua jovem modelo Inés (Natalie Portman) ser presa e torturada por heresia. Paralelamente, Javier Bardem interpreta Lorenzo, um inquisidor ambicioso cuja trajetória cruza a das personagens. A obra constrói uma história de amores cruzados, juventude e violência, denunciando intolerância, repressão e abuso de poder.",
+      "plot": "Painter Francisco Goya becomes involved with the Spanish Inquisition after his muse, Inés, is arrested by the church for heresy. Her family turns to him, hoping that his connection with fanatical Inquisitor Lorenzo, whom he is painting, can secure her release.",
+      "country": "Spain",
+      "rating": 3.23,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1920-1920-1080-1080-crop-000000.jpg?v=80cdb980d0"
+      ],
+      "stills_focus": [
+        25.5
+      ],
+      "director_lbxd_slug": "milos-forman"
+    },
+    {
+      "id": "batalha_sJIg8fDpDJrhf1oI",
+      "title": "The Volcano Exiles",
+      "director": "Paula Gaitán",
+      "year": 2013,
+      "duration": 125,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/0/4/2/161042-the-volcano-exiles-0-500-0-750-crop.jpg?v=3fe45730e1",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/exilados-do-vulcao",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Exilados do Vulcão",
+      "plot_pt": "Depois de um incêndio, uma mulher salva algumas fotografias e um diário: os únicos vestígios do homem que um dia conheceu e amou. Entre montanhas e estradas, esta procura refazer os passos do seu amante. Os lugares por onde passa guardam pessoas, gestos, lembranças e histórias que, pouco a pouco, passam a fazer parte da sua vida. Entre a escala das paisagens e da memória geológica e a escala dos gestos íntimos e do corpo, a perda e o desejo fazem nascer uma gramática de imagens que dá forma à busca, à solidão e à carne entregue ao mundo.",
+      "plot": "She menage to save from a fire a bunch of pictures and a diary written by hand. Those words and faces becomes the last traces left from the man she one day knew and loved. Crossing mountains and roads, she tries to remake his steps. The places she vists bring people, gestures, memories and histories that slowly become part of her life.",
+      "country": "Brazil",
+      "director_lbxd_slug": "paula-gaitan"
+    },
+    {
+      "id": "batalha_sft2fj2sMNSdkAde",
+      "title": "Kate and the Crocodile",
+      "director": "Věra Plívová-Šimková",
+      "year": 1965,
+      "duration": 66,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQwMDY1OTUwNV5BMl5BanBnXkFtZTgwMTgzMzM1MTE@._V1_SX300.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/f-katia-e-o-crocodilo",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Káta a Krokodýl",
+      "plot_pt": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época.",
+      "plot": "A schoolfriend asks Kátia to look after the class’s pet animals over the summer holidays: two rabbits, a monkey, mice, a tortoise, a talking starling and even a baby crocodile. However, when an accident allows the animals to escape, the city descends into chaos in delirious pursuit. Through the eyes of a child, we witness the political, social and cultural context just before the Prague Spring — a setting that also provided the backdrop to Miloš Forman’s contemporaneous The Fireman’s Ball.",
+      "country": "Checoslováquia",
+      "title_en": "Káta a krokodýl"
+    },
+    {
+      "id": "batalha_sdEcUOjiADhlKfUY",
+      "title": "2 Lizards",
+      "director": "Meriem Bennani e Orian Barki",
+      "year": 2020,
+      "duration": 23,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/6/5/5/7/616557-2-lizards-0-500-0-750-crop.jpg?v=e6bd0027a7",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-2-lizards",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "22:15",
+          "cinema": "batalha"
+        },
+        {
+          "date": "2027-02-03",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "2 Lizards é uma série surrealista criada em Nova Iorque durante o confinamento, no início da pandemia de covid-19, e lançada originalmente no Instagram. Através de dois lagartos antropomórficos CGI, acompanhamos uma cidade atravessada pela incerteza, pela solidão e pelos protestos que exigiam reformas na justiça social. Captando a atmosfera tensa daquele período, mas revelando também momentos inesperados de humor e cumplicidade, esta abordagem hipercontemporânea do cinema em formato de diário cruza o comentário cultural com a capacidade paradoxal da arte de, simultaneamente, se distanciar do quotidiano e estabelecer com ele uma ligação próxima.",
+      "plot": "Two lizards are grappling with the reality of the first wave of the COVID-19 pandemic in New York.",
+      "country": "USA",
+      "rating": 3.67,
+      "director_lbxd_slug": "orian-barki"
+    },
+    {
+      "id": "batalha_sgILMxP92Wocqt8k",
+      "title": "Who Framed Roger Rabbit",
+      "director": "Robert Zemeckis",
+      "year": 1988,
+      "duration": 104,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/9/6/51296-who-framed-roger-rabbit-0-500-0-750-crop.jpg?v=3f0b3cec6d",
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Crime",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-who-framed-roger-rabbit",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "22:15",
+          "cinema": "batalha"
+        },
+        {
+          "date": "2027-02-03",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "O detetive privado Eddie Valiant (Bob Hoskins), outrora bem-sucedido, é contratado para investigar um alegado adultério entre a sedutora Jessica Rabbit e o marido, Roger. Quando Marvin Acme, proprietário de Toontown, é assassinado, Roger torna-se o principal suspeito e passa a ser perseguido pelo sinistro juiz Doom. Apesar da sua aversão aos desenhos animados, Eddie une-se a Roger para provar a sua inocência e desvendar uma conspiração. Combinando personagens reais e animadas numa sátira à Hollywood dos anos 40, o filme venceu o Óscar e o BAFTA de Melhores Efeitos Visuais.",
+      "plot": "'Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
+      "country": "USA",
+      "rating": 3.98,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/y6/xl/q3/pm/who-framed-roger-rabbit-1920-1920-1080-1080-crop-000000.jpg?v=4e540d3300"
+      ],
+      "stills_focus": [
+        21.3
+      ],
+      "director_lbxd_slug": "robert-zemeckis"
+    },
+    {
+      "id": "batalha_s79sePTfzI5uFBf3",
+      "title": "Lusitanian Illusion",
+      "director": "João Canijo",
+      "year": 2010,
+      "duration": 66,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/9/4/9/5/129495-lusitanian-illusion-0-500-0-750-crop.jpg?v=0c0b019b10",
+      "genres": [
+        "History",
+        "Documentary"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-fantasia-lusitana",
       "sessions": [
         {
           "date": "2027-01-24",
           "time": "18:15",
           "cinema": "batalha"
         }
-      ]
+      ],
+      "original_title": "Fantasia Lusitana",
+      "plot_pt": "Utilizando imagens do Jornal Português (1938–1951), e outras fontes não oficiais, Fantasia Lusitana observa a sociedade portuguesa durante o Estado Novo, e em especial no período da Segunda Guerra Mundial. Através desse material de arquivo, evidencia-se a propaganda salazarista, contrapondo com testemunhos de refugiados famosos (Alfred Döblin, Erika Mann, Antoine de Saint-Exupéry), que passavam por Portugal em fuga para os Estados Unidos. Desconstruindo as imagens idílicas propostas pelo regime, João Canijo demonstra como a realidade estava longe dessa ilusória sensação de progresso e neutralidade que ainda hoje ocupa o nosso imaginário.",
+      "plot": "Images and sounds expose the duality of Portugal during the days of WW2: a peaceful, god-loving, rural country, providing an escape route for over one hundred thousand European refugees to the Americas; and a political and cultural elite that disguised their Nazi inclinations just enough to play its neutral role in international politics.",
+      "country": "Portugal",
+      "director_lbxd_slug": "joao-canijo"
     },
     {
       "id": "batalha_sOKUtMHFdjaPuxpP",
-      "title": "Sokutmhfdjapuxpp",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/sOKUtMHFdjaPuxpP",
+      "title": "Mãe Há Só Uma",
+      "director": "João Canijo",
+      "year": 2006,
+      "duration": 21,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/0/9/9/4/500994-mae-ha-so-uma-0-500-0-750-crop.jpg?v=9da3ef53e9",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-mae-ha-so-uma",
       "sessions": [
         {
           "date": "2027-01-24",
           "time": "18:15",
           "cinema": "batalha"
         }
-      ]
+      ],
+      "plot_pt": "Uma mãe tenta reconstruir a relação com a filha adolescente, que atravessa uma crise de identidade. Enquanto a mãe insiste em compreender aquilo que talvez apenas devesse aceitar, a filha debate-se com a impossibilidade de explicar quem é e o que sente. Entre o amor, a perda e a incomunicabilidade, ambas procuram um caminho para se reencontrarem num momento de transformação que desafia tudo o que julgavam saber uma sobre a outra. Comissariado pelo Festival Temps d’Images, esta curta-metragem ensaia o dispositivo cinematográfico que seria comum na obra tardia do realizador.",
+      "plot": "A moment in the life of a grievieng mother with the identity crisis of her teenage daughter. The mother insists on wanting to understand what she only should accept, the daughter can not explain what should be accepted.",
+      "country": "Portugal",
+      "director_lbxd_slug": "joao-canijo"
+    },
+    {
+      "id": "batalha_s2DRuWALFMbrzroj",
+      "title": "The Firemen’s Ball",
+      "director": "Miloš Forman",
+      "year": 1967,
+      "duration": 70,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/1/2/8/26128-the-firemen-s-ball-0-500-0-750-crop.jpg?v=ad35f3bc17",
+      "genres": [
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/the-firemens-ball",
+      "sessions": [
+        {
+          "date": "2027-01-24",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Hoří, má panenko",
+      "plot_pt": "Durante o baile anual de uma corporação de bombeiros voluntários de uma pequena cidade, organizado em homenagem ao antigo chefe do quartel, uma sucessão de incidentes transforma a noite num caos. Entre música, dança, rifas e até um concurso de beleza, a comédia acompanha peripécias marcadas por boas intenções frustradas, expondo a corrupção e  satirizando o sistema comunista. Realizado com atores não profissionais — muitos deles bombeiros locais —, foi o primeiro filme a cores de Forman e o último rodado no seu país natal antes da invasão soviética. Pouco depois da rodagem, a obra foi banida e o realizador fugiu para os EUA.",
+      "plot": "The firemen of a provincial Czechoslovakian town throw a ball in honor of the old chief's retirement. There will be music and dancing, a beauty pageant and a raffle. The whole town will be in attendance. However, the proceedings are dogged by difficulty at every step. Workplace injuries, stolen prizes, a shortage of pretty girls... and fire.",
+      "country": "Czechoslovakia",
+      "rating": 3.71,
+      "director_lbxd_slug": "milos-forman"
+    },
+    {
+      "id": "batalha_sVPlVLXylqi2HdMx",
+      "title": "Killer of Sheep",
+      "director": "Charles Burnett",
+      "year": 1978,
+      "duration": 80,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/5/2/9/34529-killer-of-sheep-0-500-0-750-crop.jpg?v=f589a84c3d",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/killer-of-sheep",
+      "sessions": [
+        {
+          "date": "2027-02-03",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
+      "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
+      "country": "USA",
+      "rating": 3.97,
+      "director_lbxd_slug": "charles-burnett"
     },
     {
       "id": "batalha_s5t2iqCrdXPKzcx6",
@@ -5482,21 +5993,415 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "joao-canijo"
     },
     {
-      "id": "batalha_sDmH9tY5dbRyptM8",
-      "title": "Sdmh9Ty5Dbryptm8",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
+      "id": "batalha_sqn5VPVgE9qV4dup",
+      "title": "A Trip to the Moon",
+      "director": "Georges Méliès",
+      "year": 1902,
+      "duration": 13,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/7/7/51377-a-trip-to-the-moon-0-500-0-750-crop.jpg?v=e82c2a36f3",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-le-voyage-dans-la-lune",
+      "sessions": [
+        {
+          "date": "2027-02-05",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Le voyage dans la lune",
+      "plot_pt": "Um grupo de cientistas viaja até à Lua a bordo de um projétil disparado por um gigantesco canhão. À chegada, depara-se com paisagens fantásticas e criaturas insólitas, acabando por ser capturado pelos habitantes lunares. Através de cenários pintados, maquetas, sobreposições, cortes de montagem e truques de substituição, Georges Méliès constrói um universo visual extraordinário, dando forma ao primeiro filme de ficção científica da história do cinema. Entre a aventura e a fantasia, Le voyage dans la lune é uma obra fundadora da sétima arte, que revelou o potencial dos efeitos especiais para criar mundos imaginários no ecrã.",
+      "plot": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet.",
+      "country": "France",
+      "rating": 3.92,
+      "director_lbxd_slug": "georges-melies-1"
+    },
+    {
+      "id": "batalha_s5lDkkuvtKSOgRv7",
+      "title": "Kwaidan",
+      "director": "Masaki Kobayashi",
+      "year": 1964,
+      "duration": 183,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/hx/mh/nt/mz/kwaidan-0-500-0-750-crop.jpg?v=02c4c5b569",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-kwaidan",
+      "sessions": [
+        {
+          "date": "2027-02-05",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
+      "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
+      "country": "Japan",
+      "rating": 4.22,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db"
+      ],
+      "stills_focus": [
+        41.9
+      ],
+      "director_lbxd_slug": "masaki-kobayashi"
+    },
+    {
+      "id": "batalha_sHdvzfpAYN7YvYxh",
+      "title": "Japanese Butterflies",
+      "director": "Segundo de Chomón",
+      "year": 1908,
+      "duration": 4,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/1/7/6/152176-japanese-butterflies-0-500-0-750-crop.jpg?v=b476171f18",
+      "genres": [
+        "Fantasy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-as-borboletas-japonesas",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Les papillons japonais",
+      "country": "France",
+      "rating": 3.29,
+      "plot": "This early silent era film was released in France circa 1908 by Segundo de Chomón. It is partially hand coloured and shows several Japanese characters and eventually a worm change into a butterfly which while flapping it's wings changes colours as it flies.",
+      "director_lbxd_slug": "segundo-de-chomon"
+    },
+    {
+      "id": "batalha_sJbb9CJv4BTALolr",
+      "title": "The Birth of the Robot",
+      "director": "Len Lye",
+      "year": 1936,
+      "duration": 7,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/5/4/3/3/145433-the-birth-of-the-robot-0-500-0-750-crop.jpg?v=a1c15cb083",
+      "genres": [
+        "Animation"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-o-nascimento-do-robo",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "country": "UK",
+      "rating": 3.44,
+      "plot": "This experiment was a “prestige advertisement” for Shell Motor Oil. As conventional animation became dominated by Walt Disney, many European filmmakers turned to puppets as an alternative, and Lye enlisted the help of avant-garde friends such as Humphrey Jennings and John Banting to make the amusing puppets. Exploring the still-complex color process, which involved the combination of three separate images, Lye creates such a vivid storm scene that reviewers hailed it as “proof that the color film has entered a new stage.” The music is Holst’s The Planets. - Harvard Film Archive",
+      "director_lbxd_slug": "len-lye"
+    },
+    {
+      "id": "batalha_snB49fkEGdAVGDLk",
+      "title": "Calypso",
+      "director": "Margaret Tait",
+      "year": 1955,
+      "duration": 4,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/6/0/9/8/236098-calypso-0-500-0-750-crop.jpg?v=6218738891",
+      "genres": [
+        "Animation",
+        "Music"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/03-calypso",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "country": "UK",
+      "plot": "Hand painted directly onto film stock by Margaret Tait, this film features animated dancing figures, accompanied by authentic calypso music.",
+      "director_lbxd_slug": "margaret-tait"
+    },
+    {
+      "id": "batalha_sUxZPu8Zcd7ux9O7",
+      "title": "Abstronic",
+      "director": "Mary Ellen Bute e Ted Nemeth",
+      "year": 1952,
+      "duration": 6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMWEyODc4ZWYtYjk1YS00YmZmLWI3NWUtNTZhMjFjOGRmYjQ0XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_SX300.jpg",
+      "genres": [
+        "Short"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/04-abstronic",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "country": "EUA",
+      "plot": "I wanted to manipulate light to produce visual compositions in time continuity much as a musician manipulates sound to produce music. It was particularly while I listened to music that I felt an overwhelming urge to translate my r..."
+    },
+    {
+      "id": "batalha_sp5DmXHxvfRyuHPx",
+      "title": "Loose Corner",
+      "director": "Anita Thacher",
+      "year": 1986,
+      "duration": 10,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/2/8/9/1/702891-loose-corner-0-500-0-750-crop.jpg?v=3d4bbc4f02",
+      "genres": [
+        "Short"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/05-canto-elastico",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "country": "USA",
+      "rating": 3.54,
+      "plot": "Mysterious cinematographic events unfold in a very neat little space, like a theatre. A ball gets bigger and bigger and then suddenly disappears: there’s a dog a good head or two taller than a child; a young woman miniscule one second is huge the next… We don’t get it, but just enjoy taking part in a phantasmagorical experience like an audience in the early days of cinema, with filmmakers that have made an illusion out of this art.",
+      "director_lbxd_slug": "anita-thacher"
+    },
+    {
+      "id": "batalha_sBKNSPXEo6hr3XTD",
+      "title": "Aug(De)mented Reality 7",
+      "director": "Hombre McSteez",
+      "year": 2005,
+      "duration": 3,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/7/0/8/4/1527084-de-0-500-0-750-crop.jpg?v=acbab273ff",
       "genres": [],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/sDmH9tY5dbRyptM8",
+      "link": "https://www.batalhacentrodecinema.pt/filmes/06-realidade-aumentada-7",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "country": "Japan",
+      "plot": "2005 release"
+    },
+    {
+      "id": "batalha_sieGJaP73ueQN324",
+      "title": "Striking Land",
+      "director": "Raul Domingues",
+      "year": 2022,
+      "duration": 66,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/3/4/4/5/833445-striking-land-0-500-0-750-crop.jpg?v=ac2854bc8a",
+      "genres": [
+        "Documentary"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-terra-que-marca",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Terra que Marca",
+      "plot_pt": "Em Terra Que Marca, Raul Domingues observa o quotidiano de uma comunidade agrícola do interior do país, acompanhando os gestos, os ritmos e as relações de quem trabalha a terra. Entre mãos que semeiam, colhem e cuidam do solo, o filme constrói um retrato sensorial e contemplativo da ligação entre o ser humano e a natureza. Praticamente sem diálogos, esta obra observacional afasta-se do olhar antropocêntrico para revelar a terra como um ecossistema vivo, onde todos os elementos coexistem e se transformam. Terra que Marca, teve estreia mundial na Berlinale.",
+      "plot": "In this film people appear, but only as one factor amongst others. Callused hands sow, weed, build and rake; stooped backs bring in the harvest.",
+      "country": "Portugal",
+      "director_lbxd_slug": "raul-domingues"
+    },
+    {
+      "id": "batalha_ss4efeP3p4MQpCbF",
+      "title": "Hipogeus",
+      "director": "Raul Domingues",
+      "year": 2026,
+      "duration": 40,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/5/7/2/7/7/1657277-hypogea-0-500-0-750-crop.jpg?v=3226379cef",
+      "genres": [],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-hipogeus",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Em grutas artificiais pré-históricas, uma ressonância intemporal ecoa pelos afloramentos de calcário, despertando memórias ancestrais. Inspirado na arqueoacústica, campo interdisciplinar que investiga a relação entre o ser humano e o som, Hipogeus propõe uma experiência sensorial que atravessa os mistérios da vida e da morte, explora a origem das imagens e revela as propriedades curativas do som.",
+      "plot": "In manmade pre-historic caves, a timeless resonance echoes through the limestone outcrops, awakening ancestral memories. Inspired by archaeoacoustics, an interdisciplinary field that investigates the relationship between humans and sound, Hypogea offers a sensory experience exploring the mysteries of life and death, the origin of images and the healing properties of sound. The film had its world premiere at Doclisboa, where it won the Jury Award in the Portuguese Competition.",
+      "country": "Portugal",
+      "title_en": "Hypogea",
+      "director_lbxd_slug": "raul-domingues"
+    },
+    {
+      "id": "batalha_sDmH9tY5dbRyptM8",
+      "title": "Millennium Mambo",
+      "director": "Hou Hsiao-Hsien",
+      "year": 2001,
+      "duration": 105,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-500-0-750-crop.jpg?v=0ef842bc87",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/millennium-mambo",
       "sessions": [
         {
           "date": "2027-02-06",
           "time": "22:15",
           "cinema": "batalha"
         }
-      ]
+      ],
+      "original_title": "Qian xi man bo",
+      "plot_pt": "No futuro de 2011, Vicky (Shu Qi) percorre a noite de Taipei em busca de liberdade, amor e identidade. Recorda a sua juventude dez anos antes marcada por uma relação turbulenta com Hao-Hao, um DJ possessivo e ciumento de quem não consegue libertar-se, e pela aproximação a Jack, um homem mais velho que lhe oferece uma alternativa ao seu quotidiano instável. Entre clubes iluminados por luzes néon, batidas techno e amores fugazes, Millennium Mambo traça o retrato melancólico de uma geração à deriva. Figura essencial para o pensamento de João Canijo, Hou Hsiao-Hsien demonstra como o cinema é uma construção performativa do real, através dos seus planos longos, do jogo da mise-en-scène e da utilização da profundidade de campo. Uma estética que provoca, em ambos os realizadores, um diálogo contemporâneo entre o cinema e o mundo.",
+      "plot": "In 2011, Vicky looks back on her life a decade earlier, recalling her turbulent relationship with her controlling boyfriend Hao Hao and her growing connection to a compassionate gangster amid the neon haze of Taipei's nightlife.",
+      "country": "Taiwan",
+      "rating": 3.81,
+      "director_lbxd_slug": "hou-hsiao-hsien"
+    },
+    {
+      "id": "batalha_sTVk8s0BoMYlg0YT",
+      "title": "A Gorgeous Bird Like Me",
+      "director": "François Truffaut",
+      "year": 1972,
+      "duration": 98,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/1/8/8/49188-a-gorgeous-girl-like-me-0-500-0-750-crop.jpg?v=20792c65a4",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/une-belle-fille-comme-moi",
+      "sessions": [
+        {
+          "date": "2027-02-07",
+          "time": "12:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Une belle fille comme moi",
+      "plot_pt": "Stanislas Previne, um jovem sociólogo, prepara uma tese sobre a criminalidade feminina e encontra em Camille Bliss o caso de estudo perfeito. Presa por matar um dos seus muitos amantes, a jovem é também suspeita de outros crimes. Durante as entrevistas, Camille vai relatando a história da sua vida e, com o seu charme irresistível, planta dúvidas sobre a sua culpabilidade na mente de Stanislas. Nesta incursão pela comédia e pelo conto imoral, recebida negativamente pelo público e pela crítica aquando da estreia, Truffaut adapta um romance de Henry Farrell para explorar os meandros da manipulação.",
+      "plot": "Young sociologist Stanislas Previne is writing a thesis on criminal women, so he visits Camille Bliss in prison for an interview. Accused of murdering her husband and her lover, Camille recounts her life and love affairs.",
+      "country": "France",
+      "rating": 3.33,
+      "title_en": "A Gorgeous Kid Like Me",
+      "director_lbxd_slug": "francois-truffaut"
+    },
+    {
+      "id": "batalha_s0dud9uGn3dfszz8",
+      "title": "Light in the Tropics",
+      "director": "Paula Gaitán",
+      "year": 2020,
+      "duration": 260,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/9/0/2/6/3/590263-light-in-the-tropics-0-500-0-750-crop.jpg?v=5cf0bb509a",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/luz-nos-tropicos",
+      "sessions": [
+        {
+          "date": "2027-02-07",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Luz nos Trópicos",
+      "plot_pt": "Memória e retrato das Américas na sua diversidade, do Pantanal e da Amazónia às florestas da Nova Inglaterra e às ruas de Nova Iorque, entre a mitologia das viagens, a abundância cultural dos povos nativos e a coexistência de múltiplas presenças da história. Luz nos trópicos desenha uma densa estrutura de histórias e linhas temporais, entrelaçando cosmogonias indígenas, cadernos de viagem e literatura antropológica. Para lá de géneros e cânones, o filme articula uma riqueza impressionante, que renova o imaginário dos lugares e das gentes. De navegação livre como um rio sinuoso, mais poético do que épico, é um dos filmes mais singulares desta década.",
+      "plot": "A film like a monument: Luz nos Trópicos is a tribute to the rich greens of the Amazon and the forests of New England in winter, celebrating the indigenous peoples of continental America and flowing as a film as freely as a winding river.",
+      "country": "Brazil",
+      "rating": 3.65,
+      "director_lbxd_slug": "paula-gaitan"
+    },
+    {
+      "id": "batalha_sj1RxFtLEQnJGoe6",
+      "title": "Gertie the Dinosaur",
+      "director": "Winsor McCay",
+      "year": 1914,
+      "duration": 12,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/1/8/9/9/81899-gertie-the-dinosaur-0-500-0-750-crop.jpg?v=2c55a1b6e4",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-gertie-the-dinosaur",
+      "sessions": [
+        {
+          "date": "2027-02-10",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Gertie the Dinosaur é considerada uma das primeiras obras de animação da história do cinema. Depois de McCay apostar que consegue trazer os dinossauros de volta à vida através da magia dos seus desenhos, somos apresentados a Gertie, um dinossauro fêmea amigável que executa truques seguindo as instruções do seu mestre. Com um naturalismo inédito para a época, e uma personagem dotada de personalidade e expressividade, o filme foi inicialmente exibido como parte do número de vaudeville de McCay, antes da sua adaptação para o cinema. Pioneiro na utilização de animação por keyframes, influenciou gerações de animadores, incluindo Walt Disney.",
+      "plot": "Although not the first feature-length animated film, as is sometimes thought, it was the first cartoon to feature a character with an appealing personality. The appearance of a true character distinguished it from earlier animated \"trick films\", such as those of Blackton and Cohl, and makes it the predecessor to later popular cartoons such as those by Walt Disney. The film was also the first to be created using keyframe animation.",
+      "country": "USA",
+      "rating": 3.65,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/rv/si/bq/z8/gertie-1920-1920-1080-1080-crop-000000.jpg?v=834dbabf09"
+      ],
+      "stills_focus": [
+        43.3
+      ],
+      "director_lbxd_slug": "winsor-mccay"
+    },
+    {
+      "id": "batalha_s427FOCidywGCpaG",
+      "title": "When Pigs Fly",
+      "director": "Sara Driver",
+      "year": 1993,
+      "duration": 94,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/9/8/5/112985-when-pigs-fly-0-500-0-750-crop.jpg?v=d8285f6546",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-when-pigs-fly",
+      "sessions": [
+        {
+          "date": "2027-02-10",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "A segunda longa-metragem de Sara Driver acompanha Marty (Alfred Molina), um músico de jazz desencantado que vive com o seu enorme cão. Quando a namorada, Sheila (Maggie O’Neill), lhe oferece um cadeirão assombrado por dois fantasmas — Lilly (Marianne Faithfull), uma mulher, e Ruthie (Rachael Bella), uma criança —, estas presenças vêm transformar a sua perceção do mundo. Entre o humor e o sobrenatural, o filme reflete sobre a perda, a redenção e as formas misteriosas como o passado persiste no quotidiano. Uma visão singular, marcada pela experiência pessoal da realizadora e pela sensibilidade de uma das figuras de referência do cinema independente nova-iorquino dos anos 90.",
+      "plot": "The ghosts of a middle-aged woman and a precocious little girl help an unwed jazz musician and a bar dancer reverse their bad fortune.",
+      "country": "Netherlands",
+      "rating": 3.35,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/tv/ea/ho/xq/Screenshot%202024-04-18%20at%2011.40.34%E2%80%AFAM-1920-1920-1080-1080-crop-000000.jpg?v=a592d526b5"
+      ],
+      "stills_focus": [
+        14.8
+      ],
+      "director_lbxd_slug": "sara-driver"
+    },
+    {
+      "id": "batalha_s2Njg7i6PzYSE6jk",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "director": "Miloš Forman",
+      "year": 1975,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/lf/ry/hy/2e/RHteRHXqym9f0gI4cmChbFOxD-0-500-0-750-crop.jpg?v=1e6a37509a",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/one-flew-over-the-cuckooand39s-nest",
+      "sessions": [
+        {
+          "date": "2027-02-12",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Em 1963, um pequeno criminoso finge sofrer de insanidade para cumprir pena numa instituição psiquiátrica no estado de Oregon, nos EUA, em vez de ir para a prisão. Aí, desafia a autoridade opressiva da enfermeira-chefe e incentiva os restantes pacientes a recuperarem a autonomia e a dignidade. Protagonizado por Jack Nicholson, One Flew Over the Cuckoo's Nest funde comédia e drama psicológico para retratar o despertar de pessoas silenciadas por um sistema desumanizador. O filme tornou-se um enorme sucesso entre a crítica e o público, venceu cinco Óscares e resiste até hoje enquanto uma poderosa reflexão sobre liberdade, poder e resistência.",
+      "plot": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward.",
+      "country": "USA",
+      "rating": 4.37,
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/uA8eSNAUUUyfHNIrG4h0zHxzt9W.jpg",
+        "https://image.tmdb.org/t/p/w1280/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+        "https://image.tmdb.org/t/p/w1280/2j9oIcG4Pz38ESaUMTnmYhL6UM2.jpg"
+      ],
+      "stills_focus": [
+        35.4,
+        27.3,
+        46.0
+      ],
+      "director_lbxd_slug": "milos-forman"
     },
     {
       "id": "batalha_sdcyARFA4ZxrtZCx",
@@ -5547,6 +6452,418 @@ window.CINEMA_DATA = {
       "country": "France",
       "rating": 3.49,
       "director_lbxd_slug": "joao-canijo"
+    },
+    {
+      "id": "batalha_sDvhVu1KGlTm4Hc9",
+      "title": "The Execution of Mary Stuart, Queen of Scots",
+      "director": "Alfred Clark",
+      "year": 1895,
+      "duration": 1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjMwZjJmMDMtMjc2ZC00Mzg0LTg1OTktNDMzMDkwYWUxNmEyXkEyXkFqcGc@._V1_SX300.jpg",
+      "genres": [
+        "Short",
+        "History"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-the-execution-of-mary-stuart-queen-of-scots",
+      "sessions": [
+        {
+          "date": "2027-02-13",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "The Execution of Mary Stuart recria a execução de Maria da Escócia e ocupa um lugar pioneiro na história dos efeitos especiais. Numa época em que o cinema ainda dava os primeiros passos, esta curta-metragem recorre à montagem para criar a ilusão da decapitação, interrompendo a ação para substituir a atriz por um manequim no momento do golpe. Este simples, mas engenhoso, truque permitiu representar no ecrã aquilo que seria impossível filmar, revelando desde cedo o potencial da manipulação cinematográfica.",
+      "plot": "The Execution of Mary Stuart, which recreates the titular execution of Mary, Queen of Scots, was a pioneering work in the history of special effects. At a time when cinema was still in its infancy, this short film used editing to create the illusion of a real decapitation, interrupting the action in order to replace the actress with a dummy as the axe fell. This simple but ingenious trick meant that something impossible to film could nonetheless be shown on screen, revealing the early potential of cinematic manipulation.",
+      "country": "EUA",
+      "title_en": "The Execution of Mary, Queen of Scots"
+    },
+    {
+      "id": "batalha_sbgMKmJuN4CYKgu6",
+      "title": "Fly",
+      "director": "S.S. Rajamouli",
+      "year": 2012,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/9/7/1/111971-eega-0-500-0-750-crop.jpg?v=b9e3caa5b3",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Romance",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-eega",
+      "sessions": [
+        {
+          "date": "2027-02-13",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Eega",
+      "plot_pt": "Sucesso de bilheteira na Índia, Eega combina ação, humor, ficção científica, romance e fantasia numa invulgar história de amor e vingança, que tem origem num conto de embalar. Nani, um jovem florista apaixonado por Bindu, é assassinado por Sudeep, um empresário que também a deseja. Reencarnado como uma mosca, Nani regressa para atormentar o seu assassino e fazer justiça. Com uma profusão de efeitos visuais em CGI inventivos, que exploram a perspetiva da mosca através de uma estética digital estilizada, Eega distingue-se pela imaginação ousada, pelos mais de 2.000 planos de animação sobre imagem real e pela interpretação marcante de Sudeep no papel de vilão.",
+      "plot": "Nani is a flower decorator, madly in love with his neighbor Bindhu. He gets killed by the baddie, Sudeep, a powerful businessman. Nani comes back as a housefly to get his revenge.",
+      "country": "India",
+      "rating": 3.89,
+      "title_en": "Eega",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/cj/hu/sk/7d/eega-1920-1920-1080-1080-crop-000000.jpg?v=b34b661033"
+      ],
+      "stills_focus": [
+        37.9
+      ],
+      "director_lbxd_slug": "s-s-rajamouli-1"
+    },
+    {
+      "id": "batalha_sdJgiiuzbiukGiS8",
+      "title": "Riverock",
+      "director": "Paula Gaitán",
+      "year": 2020,
+      "duration": 157,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/9/1/9/4/6/591946-e-rocha-e-rio-negro-leo-0-500-0-750-crop.jpg?v=1e7460a0f5",
+      "genres": [
+        "Documentary"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/e-rocha-e-rio-negro-leo",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "É Rocha e Rio, Negro Leo",
+      "plot_pt": "Uma conversa com o músico, poeta, sociólogo e pensador Negro Leo, que partilha as suas ideias sobre o desenvolvimento da música, a política brasileira e internacional, a ascensão das religiões neopentecostais e a obsessão pelas redes sociais, cruzando estas reflexões com a sua própria vida. O filme abre com a chegada de Paula à casa de Leo, onde vivem também a filha da cineasta, Ava, e a sua neta, Uma. Entramos num tempo experimental, vertiginoso, em que a câmara, de certa forma musical, responde à fluidez do pensamento de Leo através de continuidades e desvios, consonâncias e dissonâncias.",
+      "plot": "A meeting with music, composer, poet and sociologist Negro Léo. He gives his thoughts on the development of music, Brazilian and international politics, the rise of neo-pentecostal evangelical churches and obsession over social media, in parallel with his own life story.",
+      "country": "Brazil",
+      "rating": 3.6,
+      "director_lbxd_slug": "paula-gaitan"
+    },
+    {
+      "id": "batalha_sgwRksKVdeSNKw90",
+      "title": "Meat Love",
+      "director": "Jan Švankmajer",
+      "year": 1989,
+      "duration": 1,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/0/2/6/40026-meat-love-0-500-0-750-crop.jpg?v=95b363bc33",
+      "genres": [
+        "Romance",
+        "Animation",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-meat-love",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Zamilované maso",
+      "plot_pt": "Antes de Jamón Jamón, neste Dia de São Valentim, propomos um conto surreal sobre outros prazeres carnais: uma história de amor entre dois bifes, tão intensa quanto fugaz. Uma saborosa entrada cinematográfica, assinada pelo mestre da animação em stop motion Jan Švankmajer, cujo universo singular influenciou cineastas como Tim Burton, Terry Gilliam e os irmãos Quay.",
+      "plot": "Two pieces of meat fall in love.",
+      "country": "Czechoslovakia",
+      "rating": 3.56,
+      "director_lbxd_slug": "jan-svankmajer"
+    },
+    {
+      "id": "batalha_sflxPMtbbs3seSl5",
+      "title": "Jamon Jamon",
+      "director": "Bigas Luna",
+      "year": 1992,
+      "duration": 94,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/8/9/49289-jamon-jamon-0-500-0-750-crop.jpg?v=0c526e84c5",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-jamon-jamon",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Jámon Jámon",
+      "plot_pt": "Entre o erotismo e a sátira social, Jamón Jamón mergulha nas tensões entre desejo, classe e tradição. Sílvia (Penélope Cruz), operária de uma fábrica de lingerie, engravida do seu patrão, José Luís, mas a mãe dele desaprova o namoro e contrata Raúl (Javier Bardem), modelo e aspirante a toureiro, para a seduzir. O resultado é um retrato provocador e delirante da paixão e do poder, que mistura humor, kitsch e drama. O filme venceu o Leão de Prata em Veneza e marcou a estreia de Penélope Cruz no cinema — e o encontro com Bardem, que viria a tornar-se o seu parceiro dentro e fora do grande ecrã.",
+      "plot": "José Luis has a cushy corporate job at the lingerie factory his mom owns. After he falls in love and proposes to Silvia, a beautiful laborer on the underwear assembly line, his mom enlists Raul, a potential underwear model and would-be bullfighter, to seduce Silvia.",
+      "country": "Spain",
+      "rating": 3.16,
+      "director_lbxd_slug": "bigas-luna"
+    },
+    {
+      "id": "batalha_sHdCYGrIb2BfgB8o",
+      "title": "Ragtime",
+      "director": "Miloš Forman",
+      "year": 1981,
+      "duration": 155,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/9/6/4/35964-ragtime-0-500-0-750-crop.jpg?v=bc2e862940",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/ragtime",
+      "sessions": [
+        {
+          "date": "2027-02-17",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Adaptado do bestseller de E. L. Doctorow, Ragtime acompanha várias personagens nos Estados Unidos no início do século XX, período intenso, marcado pelo progresso e pela imigração. Entre elas está um jovem pianista negro de jazz que procura justiça depois de ver o seu automóvel novo ser intencionalmente destruído por um grupo de bombeiros. A sua luta contra o racismo e as instituições que o perpetuam faz dele mais uma figura do “eu contra o mundo”, tema recorrente na obra de Forman. A sua vida cruza-se com a de uma família branca da alta sociedade, num retrato das tensões raciais, desigualdades e contradições da sociedade americana.",
+      "plot": "A young black pianist becomes embroiled in the lives of an upper-class white family set among the racial tensions, infidelity, violence, and other nostalgic events in early 1900s New York City.",
+      "country": "USA",
+      "rating": 3.69,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/ol/kt/co/4l/cx6wDUcKHmVnB5NZqoiwvtPb0Xt-1920-1920-1080-1080-crop-000000.jpg?v=ac426cf543"
+      ],
+      "stills_focus": [
+        46.9
+      ],
+      "director_lbxd_slug": "milos-forman"
+    },
+    {
+      "id": "batalha_shdOSAHJx0YsDTuf",
+      "title": "The Sealed Soil",
+      "director": "Marva Nabili",
+      "year": 1977,
+      "duration": 90,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/1/1/8/9/21189-the-sealed-soil-0-500-0-750-crop.jpg?v=bc81802216",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/the-sealed-soil",
+      "sessions": [
+        {
+          "date": "2027-02-19",
+          "time": "20:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Khake Sar Beh Mohr",
+      "plot_pt": "No Irão pré-revolucionário, uma jovem de uma aldeia do sul recusa as propostas de casamento que a família lhe impõe. A sua resistência é interpretada como sinal de possessão por espíritos malignos, revelando o conflito entre tradição, patriarcado e desejo de liberdade. Filmado em apenas seis dias e protagonizado por uma atriz não profissional, The Sealed Soil acompanha silenciosamente o quotidiano opressivo da jovem. Entre longos planos e momentos de beleza poética, Marva Nabili constrói um retrato austero e profundamente humano da condição feminina numa sociedade marcada pelo confinamento. Este filme, que agora apresentamos numa versão em 4K, é o mais antigo realizado integralmente por uma mulher no Irão.",
+      "plot": "A young woman in pre-revolution Iran is caught between the traditional values of her small village and her own yearnings for independence and individuality. Her persistent refusal of marriage proposals coupled with her unseemly removal of her hood causes her family to seek the help of an exorcist, convinced she must be possessed by evil spirits. Made surreptitiously in 1977 just as the Ayatollah Khomeini regime was coming to power, a rough cut of ‘The Sealed Soil” was smuggled out of Iran by the director in a false-bottomed suitcase, and taken to the U.S., where she completed her final cut. The film has never been seen in Iran.",
+      "country": "Iran",
+      "rating": 3.68,
+      "stills": [
+        "https://a.ltrbxd.com/resized/alternative-backdrop/2/1/1/8/9/tmdb/tQk2umtfUarLIZ9kJ7TiJ9QSBiH-1920-1920-1080-1080-crop-000000.jpg?v=f4c011a898"
+      ],
+      "stills_focus": [
+        41.6
+      ],
+      "director_lbxd_slug": "marva-nabili"
+    },
+    {
+      "id": "batalha_sL8tXUWRiBqgot6X",
+      "title": "Starship",
+      "director": "Bernard Gigounon",
+      "year": 2002,
+      "duration": 6,
+      "poster": null,
+      "genres": [],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-starship",
+      "sessions": [
+        {
+          "date": "2027-02-19",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Em Starship, Bernard Gigounon desafia a nossa perceção através de um simples jogo de reflexão horizontal, transformando barcos no Mar do Norte em naves espaciais extraterrestres, numa ilusão acentuada por uma banda sonora clássica de tom militarista. Inspirado pelo imaginário de filmes como Star Trek e Star Wars, o artista revela objetos alienígenas que se escondem à vista de todos. Uma viagem visual que explora as possibilidades da perceção e mostra como uma simples mudança de perspetiva pode transformar radicalmente o mundo que nos rodeia.",
+      "plot": "In Starship, Bernard Gigounon challenges our sense of perception through a simple game of horizontal mirroring. The film transforms North Sea ferries into spaceships in outer space, accompanied by a military-style classical soundtrack. Inspired by tropes from films like Star Trek and Star Wars, the artist reveals the alien vessels that hide in plain sight. A visual adventure that explores the boundaries of perception and shows how a simple change of perspective can radically transform the world around us.",
+      "country": "Bélgica"
+    },
+    {
+      "id": "batalha_sZy5G4s42GdewLfS",
+      "title": "Jaws",
+      "director": "Steven Spielberg",
+      "year": 1975,
+      "duration": 124,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/4/2/51542-jaws-0-500-0-750-crop.jpg?v=03299455f6",
+      "genres": [
+        "Adventure",
+        "Thriller",
+        "Horror"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-jaws",
+      "sessions": [
+        {
+          "date": "2027-02-19",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Os habitantes de uma comunidade do litoral da Nova Inglaterra vivem aterrorizados pelos ataques de um tubarão-branco, que já causou a morte a vários banhistas. O chefe da polícia local junta-se a um cientista e a um caçador de tubarões numa tentativa de eliminar o animal. Um dos maiores sucessos de sempre do cinema americano, este blockbuster de Steven Spielberg mudou a indústria e destacou-se também pelos desafios técnicos da sua produção. Rodado em grande parte no oceano Atlântico, o filme contou com soluções engenhosas para criar uma ameaça que raramente se vê por completo.",
+      "plot": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+      "country": "USA",
+      "rating": 3.91,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/r0/oj/7p/ys/jaws-1920-1920-1080-1080-crop-000000.jpg?v=85434e92cf"
+      ],
+      "stills_focus": [
+        30.6
+      ],
+      "director_lbxd_slug": "steven-spielberg"
+    },
+    {
+      "id": "batalha_sibH25kKu0x31nAW",
+      "title": "Nanook of the North",
+      "director": "Robert Flaherty",
+      "year": 1922,
+      "duration": 79,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/5/51455-nanook-of-the-north-0-500-0-750-crop.jpg?v=32029a3216",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/nanook-do-norte",
+      "sessions": [
+        {
+          "date": "2027-02-20",
+          "time": "16:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições.\nSessão apresentada por Maribel Mendes Sobreira (filósofa e professora)",
+      "plot": "This pioneering documentary film depicts the lives of the indigenous Inuit people of Canada's northern Quebec region. Although the production contains some fictional elements, it vividly shows how its resourceful subjects survive in such a harsh climate, revealing how they construct their igloo homes and find food by hunting and fishing. The film also captures the beautiful, if unforgiving, frozen landscape of the Great White North, far removed from conventional civilization.",
+      "country": "USA",
+      "rating": 3.52,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/df/u3/ud/ib/nanook-1920-1920-1080-1080-crop-000000.jpg?v=da367f9baf"
+      ],
+      "stills_focus": [
+        60.6
+      ],
+      "director_lbxd_slug": "robert-flaherty-1"
+    },
+    {
+      "id": "batalha_snvA2zR1wlONmSLm",
+      "title": "The People Vs. Larry Flynt",
+      "director": "Miloš Forman",
+      "year": 1996,
+      "duration": 129,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/1/1/50911-the-people-vs-larry-flynt-0-500-0-750-crop.jpg?v=bf3911585f",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/the-people-vs-larry-flynt",
+      "sessions": [
+        {
+          "date": "2027-02-20",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Em The People vs. Larry Flynt, Miloš Forman regressa ao drama biográfico para retratar a vida polémica de Larry Flynt, fundador da revista Hustler. O filme acompanha a sua ascensão no universo da pornografia e as batalhas judiciais travadas em defesa da liberdade de expressão nos Estados Unidos. Entre escândalos, atentados e confrontos com setores conservadores, Flynt tornou-se uma figura central no debate sobre censura e direitos civis. Com Woody Harrelson, Courtney Love e Edward Norton, o filme combina humor mordaz, crítica social e drama político, encerrando esta retrospetiva com mais uma história de confronto entre o indivíduo e as instituições.",
+      "plot": "Larry Flynt is the hedonistically obnoxious, but indomitable, publisher of Hustler magazine. The film recounts his struggle to make an honest living publishing his girlie magazine and how it changes into a battle to protect the freedom of speech for all people.",
+      "country": "USA",
+      "rating": 3.61,
+      "director_lbxd_slug": "milos-forman"
+    },
+    {
+      "id": "batalha_sreS7laT5sMebOxI",
+      "title": "The All-Round Reduced Personality — Redupers",
+      "director": "Helke Sander",
+      "year": 1978,
+      "duration": 98,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM5MDg5NTg4Ml5BMl5BanBnXkFtZTcwODM3NzIyMQ@@._V1_SX300.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/the-all-round-reduced-personality-redupers",
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "time": "12:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Die allseitig reduzierte Persönlichkeit — Redupers",
+      "plot_pt": "Em 1977, na Berlim Ocidental, Edda tenta conciliar o trabalho enquanto fotógrafa freelancer com os seus projetos artísticos e as suas responsabilidades de mãe solteira. Quando é contratada, em conjunto com outras fotógrafas, para fazer um retrato da cidade, decide aproveitar a oportunidade para mostrar uma Berlim diferente daquela que os seus clientes esperam. Entre trabalhos precários, exigências familiares e pressões profissionais, a artista luta para defender o seu olhar e a sua autonomia. Pioneira do cinema feminista alemão, a cineasta Helke Sander realiza e protagoniza uma obra singular que navega entre a ficção e o documental.",
+      "plot": "In West Berlin, in 1977, Edda tries to reconcile her work as a freelance photographer with her artistic projects and her responsibilities as a single mother. When she is hired alongside other photographers to make a portrait of the city, she takes the opportunity to show a different side of Berlin to what her clients expect. Amid unreliable jobs, family demands and professional pressures, the artist has to fight for her own point of view and autonomy. A pioneer of German feminist cinema, Helke Sander directs and stars in this singular film that blends both fictional and documentary techniques.",
+      "country": "Alemanha",
+      "title_en": "Die Allseitig reduzierte Persönlichkeit - Redupers"
+    },
+    {
+      "id": "batalha_silQuA93vuVSN4pP",
+      "title": "Removed",
+      "director": "Naomi Uman",
+      "year": 1999,
+      "duration": 6,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/8/3/1/114831-removed-0-500-0-750-crop.jpg?v=735e59f6c9",
+      "genres": [
+        "Animation"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/01-removed",
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "plot_pt": "Partindo de um filme pornográfico recuperado dos anos 70, Naomi Uman remove manualmente cada figura feminina da película, aplicando acetona sobre a superfície dos fotogramas. O processo cria uma ausência marcante onde antes existia a presença do corpo feminino, transformando a peça original numa nova obra. Nesta experiência, Uman subverte o olhar obsessivo da pornografia sobre o corpo feminino e questiona a sua representação através da manipulação direta da película.",
+      "plot": "Starting with a piece of vintage porn, filmmaker Naomi Uman painstakingly removed each female figure from the footage using nail polish remover, leaving a striking absence where there's usually a fleshy presence. Uman's celebrated film is a smart retort to pornography's obsessive gaze at the female body.",
+      "country": "Mexico",
+      "rating": 3.66,
+      "director_lbxd_slug": "naomi-uman"
+    },
+    {
+      "id": "batalha_s0vcP0vuHMguVlm2",
+      "title": "Border",
+      "director": "Ali Abbasi",
+      "year": 2018,
+      "duration": 110,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/1/4/447514-border-0-500-0-750-crop.jpg?v=e90e75631d",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Fantasy"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/02-border",
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "time": "18:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "Gräns",
+      "plot_pt": "Tina, uma agente alfandegária, é conhecida pelo seu extraordinário olfato — capaz de detetar tanto as emoções como o contrabando. Mas, quando Vore, um homem suspeito que parece partilhar a sua fisionomia singular, passa pelo seu controlo, as capacidades e as próprias emoções de Tina são postas à prova. À medida que Tina desvenda uma série de crimes horríveis, os dois, que se encontram à margem da sociedade, desenvolvem um laço intenso de contornos românticos. Mas, com esta crescente aproximação, Tina depara-se com uma verdade inesperada sobre o seu lugar no mundo.",
+      "plot": "When a border guard with a sixth sense for identifying smugglers encounters the first person she cannot prove is guilty, she is forced to confront terrifying revelations about herself and humankind.",
+      "country": "Denmark",
+      "rating": 3.56,
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/d1/4t/jw/af/border-1920-1920-1080-1080-crop-000000.jpg?v=c970541d0f"
+      ],
+      "stills_focus": [
+        32.2
+      ],
+      "director_lbxd_slug": "ali-abbasi"
+    },
+    {
+      "id": "batalha_sbeIRTTYVLdyrT6v",
+      "title": "The Song of the Poppies",
+      "director": "Paula Gaitán",
+      "year": 2023,
+      "duration": 104,
+      "poster": null,
+      "genres": [
+        "Documentary"
+      ],
+      "link": "https://www.batalhacentrodecinema.pt/filmes/o-canto-das-amapolas",
+      "sessions": [
+        {
+          "date": "2027-02-24",
+          "time": "22:15",
+          "cinema": "batalha"
+        }
+      ],
+      "original_title": "O Canto das Amapolas",
+      "plot_pt": "Numa casa em Berlim, Paula Gaitán reencontra-se com a sua história, revisita fragmentos da sua vida e das suas imagens, ensaiando possíveis jogos entre o espaço, a memória e os gestos do seu cinema. Num movimento próximo de um autorretrato enquanto artista, Gaitán convoca, como é característico da sua obra, a multiplicidade da vida e dos afetos. As longas conversas com a mãe abrem caminho a novas curiosidades e abismos, enquanto os reflexos, a luz e a presença do seu corpo no espaço da casa sugerem novos pontos de fuga. Depois, um passeio pela cidade, outros encontros e novas afinidades eletivas. Através da visualidade sonora da voz materna, O Canto das Amapolas evoca paisagens históricas e afetivas.\nSessão seguida de conversa com Paula Gaitán e Cíntia Gil (curadora)",
+      "plot": "In a house in Berlin, Paula Gaitán rediscovers her own life story, revisiting fragments of her life and its images, testing out possible combinations between space, memory and the expressive gestures of her films. With this artistic act that approaches a self-portrait, Gaitán, as is common in her work, summons the multiplicities of life and emotion. The long conversations with her mother spark new curiosity as well as opening chasms, as reflections, light and her bodily presence in the house begin to suggest new escape routes. Later, on a walk through the city, fresh encounters and new affinities. Through the visual nature of a mother’s voice, The Song of the Poppies evokes historical and affectionate landscapes.\nScreening followed by talk with Paula Gaitán and Cíntia Gil (curator)",
+      "country": "Brasil / Alemanha",
+      "title_en": "O Canto das Amapolas"
     },
     {
       "id": "trindade_9979",
@@ -6327,38 +7644,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "rodrigo-sorogoyen"
     },
     {
-      "id": "ideal_os_christophers",
-      "title": "OS CHRISTOPHERS",
-      "director": "Steven Soderbergh",
-      "year": 2025,
-      "duration": 100,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/8/4/1283684-the-christophers-0-500-0-750-crop.jpg?v=4269379fb4",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "festival": null,
-      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=75642",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "16:30",
-          "cinema": "ideal"
-        }
-      ],
-      "rating": 3.52,
-      "plot": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
-      "title_en": "The Christophers",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/si/lj/ip/ns/wn1aZgUN6JP29iPKb7KTykBu6dP-1920-1920-1080-1080-crop-000000.jpg?v=45b780ed77"
-      ],
-      "stills_focus": [
-        18.5
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "steven-soderbergh"
-    },
-    {
       "id": "ideal_mem_ria_de_rapariga",
       "title": "MEMÓRIA DE RAPARIGA",
       "director": "Judith Godrèche",
@@ -6407,6 +7692,47 @@ window.CINEMA_DATA = {
           "cinema": "ideal"
         }
       ]
+    },
+    {
+      "id": "culturgest_talk-back-back-theatre-screening-film-agincourt",
+      "title": "[with screening of the film AGINCOURT]",
+      "director": "Talk with Back to Back Theatre",
+      "year": null,
+      "duration": null,
+      "poster": "https://www.culturgest.pt/media/filer_public_thumbnails/filer_public/47/e0/47e0376d-97d8-4af2-93d1-97fa21bebb93/back_to_back_theatre_cardboard_2024_bts_02_image_by_tao_weis.jpg__768x768_q85_crop_subject_location-2640%2C1173_subsampling-2_upscale.jpg",
+      "genres": [],
+      "link": "https://www.culturgest.pt/en/whats-on/talk-back-back-theatre-screening-film-agincourt",
+      "sessions": [
+        {
+          "date": "2027-06-01",
+          "time": "19:00",
+          "cinema": "culturgest"
+        }
+      ]
+    },
+    {
+      "id": "culturgest_back-back-theatre-agincourt",
+      "title": "AGINCOURT",
+      "director": "Back to Back Theatre",
+      "year": 2017,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/5/8/7/9/525879-agincourt-0-500-0-750-crop.jpg?v=b94301f8bf",
+      "genres": [
+        "Action",
+        "Drama",
+        "War",
+        "History"
+      ],
+      "link": "https://www.culturgest.pt/en/whats-on/back-back-theatre-agincourt",
+      "sessions": [
+        {
+          "date": "2027-06-03",
+          "time": "19:30",
+          "cinema": "culturgest"
+        }
+      ],
+      "plot": "This ten-minute short follows two Jewish-American soldiers stationed in Northern France in 1944. The film takes its name from the small French farming town of Agincourt, which in turn takes its name from the Battle of Agincourt, which was fought there in 1415 and features prominently in Shakespeare's \"King Henry the Fifth.\" The film plays out in a series of vignettes, much of the narration drawn directly from Shakespeare's play.",
+      "country": "USA"
     }
   ],
   "directors": {
@@ -6530,6 +7856,16 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/John_G._Avildsen_%281986%29.png/500px-John_G._Avildsen_%281986%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "John Guilbert Avildsen (December 21, 1935 – June 16, 2017) was an American film director. He is best known for directing Rocky (1976), which earned him the Academy Award for Best Director. He is also known for directing the first three films in The Karate Kid franchise (1984–1989)."
     },
+    "Tiago Guedes": {
+      "lbxd_slug": "tiago-guedes",
+      "photo": null,
+      "bio": "Tiago Guedes (born 20 June 1971) is a Portuguese filmmaker. Most known for his films The Domain (2019) and Aquí (2026), and the television series Glória (2021)."
+    },
+    "Javier Calvo, Javier Ambrossi": {
+      "lbxd_slug": "javier-ambrossi",
+      "photo": null,
+      "bio": null
+    },
     "Tizza Covi e Rainer Frimmel": {
       "lbxd_slug": null,
       "photo": null,
@@ -6544,11 +7880,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "david-lynch",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/David_Lynch_%281990%29.jpg/500px-David_Lynch_%281990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "David Keith Lynch (January 20, 1946 – January 16, 2025) was an American filmmaker and artist. He is widely regarded as one of the greatest and most influential filmmakers in the history of cinema, with his films often characterized by a distinctive surrealist sensibility that gave rise to the adjective \"Lynchian\". He is often credited with bringing surrealism and experimentalism to mainstream media in the late 20th century."
-    },
-    "Javier Calvo, Javier Ambrossi": {
-      "lbxd_slug": "javier-ambrossi",
-      "photo": null,
-      "bio": null
     },
     "Marine Atlan": {
       "lbxd_slug": "marine-atlan",
@@ -6580,6 +7911,11 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Roberto_Rossellini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "bio": "Roberto Gastone Zeffiro Rossellini (8 May 1906 – 3 June 1977) was an Italian film director, screenwriter and producer. He was one of the most prominent directors of the Italian neorealist cinema, contributing to the movement with films such as Rome, Open City (1945), Paisan (1946), and Germany, Year Zero (1948). He is also known for his films starring his then wife Ingrid Bergman, Stromboli (1950), Europe '51 (1952), Journey to Italy (1954), Fear (1954) and Joan of Arc at the Stake (1954)."
     },
+    "Wes Anderson": {
+      "lbxd_slug": "wes-anderson",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Wesley Wales Anderson (born May 1, 1969) is an American filmmaker. His films are known for themes of grief, loss of innocence, and dysfunctional families. Due to his films' eccentricity, distinctive visual and narrative styles, and frequent use of ensemble casts, critics have described Anderson as an auteur."
+    },
     "David Lean": {
       "lbxd_slug": "david-lean",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg/500px-Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6594,11 +7930,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "andrei-tarkovsky",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrei_tarkovsky_stamp_russia_2007.jpg",
       "bio": "Andrei Arsenyevich Tarkovsky (Russian: Андрей Арсеньевич Тарковский, pronounced [ɐnˈdrʲej ɐrˈsʲenʲjɪvʲɪtɕ tɐrˈkofskʲɪj] ; 4 April 1932 – 29 December 1986) was a Soviet film director and screenwriter of Russian origin. He is widely considered one of the greatest directors in cinema history. His films explore spiritual and metaphysical themes and are known for their slow pacing and long takes, dreamlike visual imagery and preoccupation with nature and memory."
-    },
-    "Wes Anderson": {
-      "lbxd_slug": "wes-anderson",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Wesley Wales Anderson (born May 1, 1969) is an American filmmaker. His films are known for themes of grief, loss of innocence, and dysfunctional families. Due to his films' eccentricity, distinctive visual and narrative styles, and frequent use of ensemble casts, critics have described Anderson as an auteur."
     },
     "King Vidor": {
       "lbxd_slug": "king-vidor",
@@ -6645,15 +7976,15 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Wong Kar-wai  (born 17 July 1958) is a Hong Kong filmmaker. His films are characterised by nonlinear narratives, atmospheric music, and vivid cinematography with bold, saturated colours. An auteur of Hong Kong cinema, Wong frequently appears at international film festivals."
     },
-    "Stanley Kubrick": {
-      "lbxd_slug": "stanley-kubrick",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg/500px-Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor."
-    },
     "Sidney Lumet": {
       "lbxd_slug": "sidney-lumet",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sidney_Lumet_1970.jpg/500px-Sidney_Lumet_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Sidney Arthur Lumet ( loo-MET; June 25, 1924 – April 9, 2011) was an American film director. Lumet started his career in theatre before moving to directing television in 1950, and then directing films from 1957, where he gained a reputation for making realistic and gritty New York dramas that focused on the working class, tackled social injustices, and often questioned authority. He received various accolades including an Academy Honorary Award and a Golden Globe Award as well as nominations for nine British Academy Film Awards and a Primetime Emmy Award."
+    },
+    "Stanley Kubrick": {
+      "lbxd_slug": "stanley-kubrick",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg/500px-Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor."
     },
     "Ingmar Bergman": {
       "lbxd_slug": "ingmar-bergman",
@@ -6665,50 +7996,45 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Arnaud_Desplechin_at_TIFF_2025_02.jpg/500px-Arnaud_Desplechin_at_TIFF_2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Arnaud Desplechin (French: [aʁno depləʃɛ̃]; born 31 October 1960) is a French filmmaker. His films usually explore contemporary French society, featuring melodramatic settings or heavily inspired by François Truffaut. He is most known for Esther Kahn (2000), Kings and Queen (2004), A Christmas Tale (2008) and My Golden Days (2015), for the latter he won the César Award for Best Director."
     },
-    "Robert Rossen": {
-      "lbxd_slug": "robert-rossen",
-      "photo": null,
-      "bio": "Robert Rossen (March 16, 1908 – February 18, 1966) was an American screenwriter, film director, and producer whose film career spanned almost three decades. His 1949 film All the King's Men won Oscars for Best Picture, Best Actor and Best Supporting Actress, while Rossen was nominated for the Academy Award for Best Director. He won the Golden Globe for Best Director and the film won the Golden Globe Award for Best Picture."
-    },
     "Ildikó Enyedi": {
       "lbxd_slug": "ildiko-enyedi",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Ildik%C3%B3_Enyedi_at_82nd_Venice_International_Film_Festival-2_%28cropped%29.jpg/500px-Ildik%C3%B3_Enyedi_at_82nd_Venice_International_Film_Festival-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Ildikó Enyedi (born 15 November 1955) is a Hungarian film director and screenwriter. She is best known for directing On Body and Soul, which won the Golden Bear at the 67th Berlin International Film Festival, among other awards, including a nomination for the Academy Award for Best Foreign Language Film, representing Hungary."
+    },
+    "Robert Rossen": {
+      "lbxd_slug": "robert-rossen",
+      "photo": null,
+      "bio": "Robert Rossen (March 16, 1908 – February 18, 1966) was an American screenwriter, film director, and producer whose film career spanned almost three decades. His 1949 film All the King's Men won Oscars for Best Picture, Best Actor and Best Supporting Actress, while Rossen was nominated for the Academy Award for Best Director. He won the Golden Globe for Best Director and the film won the Golden Globe Award for Best Picture."
     },
     "Quentin Tarantino": {
       "lbxd_slug": "quentin-tarantino",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Quentin_Tarantino_by_Gage_Skidmore.jpg/500px-Quentin_Tarantino_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Quentin Jerome Tarantino ( TARR-ən-TEE-noh; born March 27, 1963) is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular culture. His work has earned a cult following alongside critical and commercial success, and he has been named by some as the most influential director of his generation."
     },
-    "John Ford": {
-      "lbxd_slug": "john-ford-2",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/John_Ford_1946.jpg/500px-John_Ford_1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "John Martin Feeney (February 1, 1894 – August 31, 1973), better known as John Ford, was an American film director and producer. He is regarded as one of the most important and influential filmmakers during the Golden Age of Hollywood, and was one of the first American directors to be recognized as an auteur. In a career of more than 50 years, he directed over 130 films between 1917 and 1970 (although most of his silent films are now lost), and received a record four Academy Awards for Best Director for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941), and The Quiet Man (1952)."
-    },
     "Sam Mendes": {
       "lbxd_slug": "sam-mendes",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sam_Mendes_in_2022-2.jpg/500px-Sam_Mendes_in_2022-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Sir Samuel Alexander Mendes  (born 1 August 1965) is a British filmmaker and stage director. Mendes was appointed a CBE for his services to drama in 2000, and he was knighted in 2020 by Queen Elizabeth II. Known for his directorial work on stage and screen, he has received various accolades including an Academy Award, five BAFTA Awards, two Golden Globe Awards, three Olivier Awards and two Tony Awards."
+    },
+    "John Ford": {
+      "lbxd_slug": "john-ford-2",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/John_Ford_1946.jpg/500px-John_Ford_1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "John Martin Feeney (February 1, 1894 – August 31, 1973), better known as John Ford, was an American film director and producer. He is regarded as one of the most important and influential filmmakers during the Golden Age of Hollywood, and was one of the first American directors to be recognized as an auteur. In a career of more than 50 years, he directed over 130 films between 1917 and 1970 (although most of his silent films are now lost), and received a record four Academy Awards for Best Director for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941), and The Quiet Man (1952)."
     },
     "Victor Fleming": {
       "lbxd_slug": "victor-fleming",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Victor_Fleming_%281927_headshot%29.jpg/500px-Victor_Fleming_%281927_headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Victor Lonzo Fleming (February 23, 1889 – January 6, 1949) was an American film director, cinematographer, and producer. His most popular films were the historical drama Gone with the Wind, for which he won an Academy Award for Best Director, and the fantasy film The Wizard of Oz (both 1939). Those films are also in the top 10 of the American Film Institute's 2007 AFI's 100 Years...100 Movies list."
     },
-    "Tiago Guedes": {
-      "lbxd_slug": "tiago-guedes",
-      "photo": null,
-      "bio": "Tiago Guedes (born 20 June 1971) is a Portuguese filmmaker. Most known for his films The Domain (2019) and Aquí (2026), and the television series Glória (2021)."
+    "Robert Eggers": {
+      "lbxd_slug": "robert-eggers",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Robert Houston Eggers (born July 7, 1983) is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), and Nosferatu (2024). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology."
     },
     "Sylvester Stallone": {
       "lbxd_slug": "sylvester-stallone",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "bio": "Sylvester Gardenzio Stallone (born July 6, 1946) is an American actor and film director. He is known for his memorable leading roles as Rocky Balboa in the Rocky franchise and as John Rambo in the Rambo franchise. Stallone has received several accolades, including a Golden Globe Award, a Critics' Choice Movie Award, and the Kennedy Center Honor, and has been nominated for three Academy Awards."
-    },
-    "Robert Eggers": {
-      "lbxd_slug": "robert-eggers",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Robert Houston Eggers (born July 7, 1983) is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), and Nosferatu (2024). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology."
     },
     "Andrey Zvyagintsev": {
       "lbxd_slug": "andrey-zvyagintsev-1",
@@ -6790,6 +8116,11 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lina_Wertmuller_2000.jpg/500px-Lina_Wertmuller_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Arcangela Felice Assunta \"Lina\" Wertmüller  (Italian: [ˈliːna vertˈmyller] ; 14 August 1928 – 9 December 2021) was an Italian film director and screenwriter. She is best known for her 1970s art house films Seven Beauties, The Seduction of Mimi, Love and Anarchy, and Swept Away. Wertmüller was the first female director to be nominated for the Academy Award for Best Director."
     },
+    "Guillermo del Toro": {
+      "lbxd_slug": "guillermo-del-toro",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_%28cropped%29.jpg/500px-Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Guillermo del Toro Gómez (Spanish: [ɡiˈʝeɾmo ðel ˈtoɾo ˈɡomes]; born 9 October 1964) is a Mexican filmmaker and actor. His work has been characterized by a strong connection to fairy tales, gothicism, and horror, often blending the genres, with an effort to infuse visual or poetic beauty in the grotesque. He has had a lifelong fascination with monsters, which he considers symbols of great power."
+    },
     "Wolfgang Petersen": {
       "lbxd_slug": "wolfgang-petersen",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Stanley_O%27Toole%2C_Dennis_Quaid%2C_Wolfgang_Petersen_%28cropped2%29.jpg/500px-Stanley_O%27Toole%2C_Dennis_Quaid%2C_Wolfgang_Petersen_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6814,6 +8145,171 @@ window.CINEMA_DATA = {
       "lbxd_slug": "leos-carax",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Leos_Carax_Cannes_2012.jpg/500px-Leos_Carax_Cannes_2012.jpg",
       "bio": "Alex Christophe Dupont (born 22 November 1960), best known as Leos Carax (French: [leɔs kaʁaks]), is a French film director, critic, and writer. Carax is noted for his poetic style and his tortured depictions of love. His first major work was Boy Meets Girl (1984), and his notable works include Les Amants du Pont-Neuf (1991), Pola X (1999), Holy Motors (2012) and Annette (2021)."
+    },
+    "Paula Gaitán": {
+      "lbxd_slug": null,
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/1/18/2024-07-02_Pr%C3%AAmio_APCA_2024%2C_123_%28Paula_Gait%C3%A1n%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bio": "Brazilian film director"
+    },
+    "Ricardo Teixeira": {
+      "lbxd_slug": "ricardo-teixeira-4",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ricardo_Teixeira_%28cropped%29.jpg/500px-Ricardo_Teixeira_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Ricardo Terra Teixeira (pronounced [ʁiˈkaʁdu ˈtɛʁɐ tejˈʃejɾɐ]; born June 20, 1947) is the former president of the Brazilian Football Confederation (CBF). He was in the office from January 16, 1989 to March 12, 2012. In July 2012 a Swiss prosecutor's report revealed that, during his tenure on FIFA's Executive Committee, he and his former father-in-law Joao Havelange took more than $41 million in bribes in connection with the award of World Cup marketing rights."
+    },
+    "Ken Russell": {
+      "lbxd_slug": "ken-russell",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ken_Russell_in_1971.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "bio": "Henry Kenneth Alfred Russell (3 July 1927 – 27 November 2011) was a British film director known for his pioneering work in television and film, and for his flamboyant and controversial style. His films were mainly liberal adaptations of existing texts, or biographies, notably of composers of the Romantic era. Russell began directing for the BBC, where he made creative adaptations of composers' lives which were unusual for the time."
+    },
+    "Robert Bresson": {
+      "lbxd_slug": "robert-bresson",
+      "photo": null,
+      "bio": "Robert Bresson (French: [ʁɔbɛʁ bʁɛsɔ̃]; 25 September 1901 – 18 December 1999) was a French filmmaker. Known for his ascetic approach, Bresson made a notable contribution to the art of cinema; his non-professional actors, ellipses, and sparse use of scoring have led his works to be regarded as preeminent examples of minimalist film. Much of his work is known for being tragic in story and nature."
+    },
+    "Miloš Forman": {
+      "lbxd_slug": "milos-forman",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Milo%C5%A1_Forman_1999.jpg/500px-Milo%C5%A1_Forman_1999.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Jan Tomáš \"Miloš\" Forman (; Czech: [ˈmɪloʃ ˈforman]; 18 February 1932 – 13 April 2018) was a Czech and American film director, screenwriter, actor, and professor. He rose to fame in his native Czechoslovakia before emigrating to the United States in 1968. Over a career spanning six decades, Forman won two Academy Awards, a BAFTA Award, three Golden Globe Awards, a Golden Bear, a César Award, and the Czech Lion."
+    },
+    "Věra Plívová-Šimková": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": "Czech film director and screenwriter (1934–2024)"
+    },
+    "Meriem Bennani e Orian Barki": {
+      "lbxd_slug": "orian-barki",
+      "photo": null,
+      "bio": null
+    },
+    "Robert Zemeckis": {
+      "lbxd_slug": "robert-zemeckis",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Robert_Zemeckis_%22The_Walk%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2821835891403%29_%28cropped%29.jpg/500px-Robert_Zemeckis_%22The_Walk%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2821835891403%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Robert Lee Zemeckis (born May 14, 1951), sometimes called Bob Zemeckis, is an American filmmaker. Known for directing and producing a range of successful and influential films that often blend cutting-edge visual effects with storytelling in the late 20th century, he has received accolades such as an Academy Award and a Golden Globe Award, as well as nominations for five British Academy Film Awards and a Daytime Emmy Award. Zemeckis gained some recognition for his short film A Field of Honor (1973), which earned him a Student Academy Award for Special Jury Prize at USC."
+    },
+    "Charles Burnett": {
+      "lbxd_slug": "charles-burnett",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Air_Chf_Mshl_Sir_Charles_Burnett.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bio": "Charles Burnett may refer to:\n\nCharles Burnett (director) (born 1944), American film director\nCharles Burnett (officer of arms) (1940–2024), Scottish Officer of Arms\nCharles Burnett (RAF officer) (1882–1945), Royal Air Force officer and Australian Chief of the Air Staff\nCharles Hiram Burnett Sr."
+    },
+    "Georges Méliès": {
+      "lbxd_slug": "georges-melies-1",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/M%C3%A9li%C3%A8s_portrait_%28cropped%29.png/500px-M%C3%A9li%C3%A8s_portrait_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Marie-Georges-Jean Méliès ( mayl-YES, French: [maʁi ʒɔʁʒ ʒɑ̃ meljɛs]; 8 December 1861 – 21 January 1938) was a French filmmaker, actor, magician, and toymaker. He led many technical and narrative developments in the early days of cinema, primarily in the fantasy and science fiction genres. Méliès rose to prominence creating \"trick films\" and became well known for his innovative use of special effects, popularizing such techniques as substitution splices, multiple exposures, time-lapse photography, dissolves, and hand-painted colour."
+    },
+    "Masaki Kobayashi": {
+      "lbxd_slug": "masaki-kobayashi",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Masaki_Kobayashi_%28cropped%29.jpg/500px-Masaki_Kobayashi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Masaki Kobayashi (小林 正樹, Kobayashi Masaki; February 14, 1916 – October 4, 1996) was a Japanese filmmaker. He is best remembered for directing the epic war trilogy The Human Condition (1959–1961), the samurai films Harakiri (1962) and Samurai Rebellion (1967), and the horror anthology epic Kwaidan (1964). Senses of Cinema described him as \"one of the finest depicters of Japanese society in the 1950s and 1960s.\" Although overshadowed by other Japanese filmmakers like Akira Kurosawa and Yasujirō Ozu in his lifetime, his work has gained wider traction in the 21st century with several of his films being ranked as some of the greatest films ever made."
+    },
+    "Segundo de Chomón": {
+      "lbxd_slug": "segundo-de-chomon",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Segundo_de_Chom%C3%B3n.jpg/500px-Segundo_de_Chom%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Segundo Víctor Aurelio Chomón y Ruiz  (also Chomont or Chaumont, French: [ʃomɔ̃]; 17 October 1871 – 2 May 1929) was a pioneering Spanish-French film director, cinematographer and screenwriter. He produced many short films in France while working for Pathé Frères and has been compared to Georges Méliès, due to his frequent camera tricks and optical illusions. He is regarded as the most significant Spanish silent film director in an international context."
+    },
+    "Len Lye": {
+      "lbxd_slug": "len-lye",
+      "photo": null,
+      "bio": "Leonard Charles Huia Lye (; 5 July 1901 – 15 May 1980) was a New Zealand artist known primarily for his experimental films and kinetic sculpture. His films are held in archives including the New Zealand Film Archive, British Film Institute, Museum of Modern Art in New York City, and the Pacific Film Archive at University of California, Berkeley. Lye's sculptures are found in the collections of the Whitney Museum of American Art, the Art Institute of Chicago, the Albright-Knox Art Gallery and the Berkeley Art Museum."
+    },
+    "Margaret Tait": {
+      "lbxd_slug": "margaret-tait",
+      "photo": null,
+      "bio": "Margaret Caroline Tait (11 November 1918 – 16 April 1999) was a Scottish medical doctor, filmmaker and poet."
+    },
+    "Mary Ellen Bute e Ted Nemeth": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
+    },
+    "Anita Thacher": {
+      "lbxd_slug": "anita-thacher",
+      "photo": null,
+      "bio": "Anita Thacher (died September 8, 2017) was an American visual artist and experimental filmmaker based in New York. Her work has been displayed around the world and included in the collections of many museums such as the MoMA in New York, the Metropolitan Museum of Art, the J. Paul Getty Museum, and the Art Institute of Chicago."
+    },
+    "Hombre McSteez": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
+    },
+    "Raul Domingues": {
+      "lbxd_slug": "raul-domingues",
+      "photo": null,
+      "bio": "Argentinian painter (1918-1999)"
+    },
+    "Hou Hsiao-Hsien": {
+      "lbxd_slug": "hou-hsiao-hsien",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Assassin_Paris_premiere_2_%28cropped%29.JPG/500px-The_Assassin_Paris_premiere_2_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Hou Hsiao-hsien (Chinese: 侯孝賢; pinyin: Hóu Xiàoxián; born 8 April 1947) is a retired Taiwanese film director, screenwriter, producer and actor. He is a leading figure in world cinema and in Taiwan's New Wave cinema movement. He won the Golden Lion at the Venice Film Festival in 1989 for his film A City of Sadness (1989), and the Best Director award at the Cannes Film Festival in 2015 for The Assassin (2015)."
+    },
+    "François Truffaut": {
+      "lbxd_slug": "francois-truffaut",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Fran%C3%A7ois_Truffaut_%281965%29.jpg/500px-Fran%C3%A7ois_Truffaut_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "François Roland Truffaut (UK:  TROO-foh, TRUU-, US:  troo-FOH; French: [fʁɑ̃swa ʁɔlɑ̃ tʁyfo]; 6 February 1932 – 21 October 1984) was a French filmmaker, actor, and critic. He is widely regarded as one of the founders of the French New Wave. Truffaut came under the tutelage of film critic Andre Bazin as a young man and was hired to write for Bazin's Cahiers du Cinéma, where he became a proponent of the auteur theory, which posits that a film's director is its true author."
+    },
+    "Winsor McCay": {
+      "lbxd_slug": "winsor-mccay",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Winsor_McCay_1906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "bio": "Zenas Winsor McCay (c. September 26, 1869 – July 26, 1934) was an American cartoonist and animator. He is best known for the comic strip Little Nemo (1905–1914; 1924–1927) and the animated film Gertie the Dinosaur (1914)."
+    },
+    "Sara Driver": {
+      "lbxd_slug": "sara-driver",
+      "photo": null,
+      "bio": "Sara Miller Driver (born December 15, 1955) is an American independent filmmaker and actress from Westfield, New Jersey. A participant in the independent film scene that flourished in Lower Manhattan from the late 1970s through the 1990s, she gained initial recognition as producer of two early films by Jim Jarmusch, Permanent Vacation (1980) and Stranger Than Paradise (1984). Driver has directed two feature films, Sleepwalk (1986) and When Pigs Fly (1993), as well as a notable short film, You Are Not I (1981), and a documentary, Boom for Real: The Late Teenage Years of Jean-Michel Basquiat (2017), on the young artist's pre-fame life in the burgeoning downtown New York arts scene before the city's massive changes through the 1980s."
+    },
+    "Alfred Clark": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": "Alfred Clark can refer to:"
+    },
+    "S.S. Rajamouli": {
+      "lbxd_slug": "s-s-rajamouli-1",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/SS_Rajamouli%2C_2021.jpg/500px-SS_Rajamouli%2C_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Koduri Srisaila Sri Rajamouli ( RAH-juh-mow-li, Telugu: [koːɖuːɾi sriːsɐi̯lɐ sriː ɾaːdʒɐmɐu̯ɭi]; born 10 October 1973), is an Indian film director and screenwriter who works in Telugu cinema. Known for his epic, action drama, and fantasy genre films, he is one of the most prolific and the highest-paid directors in Indian cinema. Rajamouli is a recipient of various national and international honours including a New York Film Critics Circle award, a Critics' Choice Movie Award, two Saturn Awards, four National Film Awards, five Nandi Awards, and five Filmfare Awards."
+    },
+    "Jan Švankmajer": {
+      "lbxd_slug": "jan-svankmajer",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jan_%C5%A0vankmajer_%282024%29.jpg/500px-Jan_%C5%A0vankmajer_%282024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Jan Švankmajer (born 4 September 1934) is a retired Czech filmmaker, animator, writer, playwright and artist. He draws and makes free graphics, collage, ceramics, tactile objects and assemblages. In the early 1960s, he explored informel, which later became an important part of the visual form of his animated films."
+    },
+    "Bigas Luna": {
+      "lbxd_slug": "bigas-luna",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bigas_Luna_%281992%29.jpg/500px-Bigas_Luna_%281992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "José Juan Bigas Luna (19 March 1946 – 5 April 2013) was a Spanish film director, designer and artist. His films are typically characterised by a strong emphasis on the erotic, often related to food, something for which he admitted a strong passion. His work often explores and parodies clichés of Spanish identity, but he had an international career and made films in Spanish, Catalan, Italian, French and English."
+    },
+    "Marva Nabili": {
+      "lbxd_slug": "marva-nabili",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Marva_Nabili_cropped.jpg/500px-Marva_Nabili_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Marva Nabili (Persian: مروا نبیلی; 1941 – 23 November 2026) was an Iranian actress and director, known in particular for her first film made in Iran, The Sealed Soil. She studied film production in the United States before returning to Iran in 1975. Her movies in Iran, Afsanehha-ye Kohan and The Sealed Soil, were shot in secret; she smuggled her negatives back to the US and edited them there."
+    },
+    "Bernard Gigounon": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
+    },
+    "Steven Spielberg": {
+      "lbxd_slug": "steven-spielberg",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg/500px-MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Steven Allan Spielberg (; born December 18, 1946) is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most influential filmmakers in the history of cinema and is the highest-grossing film director of all time, with his films having earned almost $11 billion worldwide. Among other accolades, he has received three Academy Awards, four Golden Globe Awards, four BAFTA Awards, twelve Emmy Awards, a Tony Award, and a Grammy Award, as well as the AFI Life Achievement Award in 1995, an honorary knighthood in 2001, the Kennedy Center Honor in 2006, the Cecil B."
+    },
+    "Robert Flaherty": {
+      "lbxd_slug": "robert-flaherty-1",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Portrait_of_Robert_J._Flaherty.jpg/500px-Portrait_of_Robert_J._Flaherty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Robert Joseph Flaherty (; February 16, 1884 – July 23, 1951) was an American filmmaker who directed and produced the first commercially successful feature-length documentary film, Nanook of the North (1922). The film made his reputation and nothing in his later life fully equaled its success, although he continued the development of this new genre of narrative documentary with Moana (1926), set in the South Seas, and Man of Aran (1934), filmed in Ireland's Aran Islands. Flaherty is considered the father of both the documentary and the ethnographic film."
+    },
+    "Helke Sander": {
+      "lbxd_slug": null,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Helke_Sander-2262.jpg/500px-Helke_Sander-2262.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Helke Sander (born January 31, 1937, in Berlin) is a German feminist film director, author, actor, activist, and educator. She is known primarily for her documentary work and contributions to the women's movement in the seventies and eighties. Sander's work is characterized by her emphasis of the experimental over the narrative arc."
+    },
+    "Naomi Uman": {
+      "lbxd_slug": "naomi-uman",
+      "photo": null,
+      "bio": "Naomi Uman is an American and Mexican experimental filmmaker and a visual artist. Uman received an MFA in Filmmaking from CalArts in 1998. Uman's work is often \"marked by her signature handmade aesthetic, often shooting, hand-processing and editing her films with the most rudimentary of practices.\" She was once private chef to Gloria Vanderbilt, Malcolm Forbes, and Calvin Klein."
+    },
+    "Ali Abbasi": {
+      "lbxd_slug": "ali-abbasi",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg/500px-Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bio": "Ali Abbasi may refer to:"
     },
     "Denis Villeneuve": {
       "lbxd_slug": "denis-villeneuve",
@@ -6905,11 +8401,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg/500px-Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Beth de Araújo (born July 27, 1985) is an American filmmaker. She made her directorial debut with the psychological thriller film Soft & Quiet (2022), for which she was nominated for the Grand Jury Award at South by Southwest. She garnered widespread acclaim for writing and directing the psychological drama crime thriller film Josephine (2026), for which she won the Grand Jury Prize and the Audience Award at the 2026 Sundance Film Festival and was nominated for the Golden Bear at the 76th Berlin International Film Festival, and was among Variety's 10 Directors to Watch at the 37th Palm Springs International Film Festival."
     },
-    "François Truffaut": {
-      "lbxd_slug": "francois-truffaut",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Fran%C3%A7ois_Truffaut_%281965%29.jpg/500px-Fran%C3%A7ois_Truffaut_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "François Roland Truffaut (UK:  TROO-foh, TRUU-, US:  troo-FOH; French: [fʁɑ̃swa ʁɔlɑ̃ tʁyfo]; 6 February 1932 – 21 October 1984) was a French filmmaker, actor, and critic. He is widely regarded as one of the founders of the French New Wave. Truffaut came under the tutelage of film critic Andre Bazin as a young man and was hired to write for Bazin's Cahiers du Cinéma, where he became a proponent of the auteur theory, which posits that a film's director is its true author."
-    },
     "Na Hong-jin": {
       "lbxd_slug": "na-hong-jin",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Na_Hong-jin_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/500px-Na_Hong-jin_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6920,11 +8411,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Goyas_2023_-_Sin_identificar_116.jpg/500px-Goyas_2023_-_Sin_identificar_116.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Rodrigo Sorogoyen del Amo (born 16 September 1981) is a Spanish film director and screenwriter. After co-helming the sketch comedy film 8 Dates with Peris Romano in 2008, Sorogoyen has directed the features Stockholm (2013), May God Save Us (2016), The Realm (2018), Mother (2019), and The Beasts (2022). He has also co-created the miniseries Riot Police (2020) and The New Years (2024)."
     },
-    "Steven Soderbergh": {
-      "lbxd_slug": "steven-soderbergh",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/58th_Karlovy_Vary_International_Film_Festival%2C_Steven_Soderbergh_07_%28cropped%29.jpg/500px-58th_Karlovy_Vary_International_Film_Festival%2C_Steven_Soderbergh_07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Steven Andrew Soderbergh ( SOH-dər-burg; born January 14, 1963) is an American filmmaker, cinematographer, and editor. A pioneer of modern independent cinema, Soderbergh later drew acclaim for formally inventive films made within the studio system. Soderbergh's directorial breakthrough, the indie drama Sex, Lies, and Videotape (1989), won the Palme d'Or  at the Cannes Film Festival, as well numerous other accolades and was a worldwide commercial success."
-    },
     "Judith Godrèche": {
       "lbxd_slug": "judith-godreche",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Judith_Godr%C3%A8che_2007.jpg/500px-Judith_Godr%C3%A8che_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6934,6 +8420,16 @@ window.CINEMA_DATA = {
       "lbxd_slug": null,
       "photo": null,
       "bio": null
+    },
+    "Talk with Back to Back Theatre": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
+    },
+    "Back to Back Theatre": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": "Back to Back Theatre is an Australian theater company that engages with disabilities on stage. The company is based in Geelong, Victoria. It creates its work nationally and tours around the world."
     }
   },
   "errors": []
