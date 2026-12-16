@@ -114361,7 +114361,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "110736",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Minnie and Moskowitz|1971": {
     "lbxd": {
@@ -114422,7 +114422,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Minnie and Moskowitz",
+      "imdb_id": "tt0067433",
+      "extract_pt": "Minnie and Moskowitz (Brasil: Assim Falou o Amor ) é um filme estadunidense de 1971 do gênero comédia, escrito e dirigido por John Cassavetes.\nO filme é uma pequena produção da Universal Studios que tenta copiar o modelo de baixo orçamento (menos de 1 milhão de dolares) que fez sucesso com Easy Rider. Meses depois de terminadas as filmagens, a Universal resolveu lançar o filme cortando uma cena do começo."
+    },
     "cinema": {
       "plot_pt": "Seymour Moskowitz (Seymour Cassel), um beatnik desajeitado, troca Nova Iorque por Los Angeles, onde conhece Minnie Moore (Gena Rowlands), uma funcionária de museu, desencantada pelo amor e presa à memória de um homem casado. Apesar das diferenças e de uma desastrada aproximação, Seymour apaixona-se perdidamente e Minnie aceita, a custo, dar uma oportunidade à relação. No meio da profunda solidão de ambos, nasce um romance inesperado, tão cómico quanto comovente. Uma história de afetos marginais e personagens à deriva, que consolida um método de trabalho com os atores e com a realidade que os circunda, que muito influenciou João Canijo."
     },
@@ -114433,7 +114437,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/2v/hc/0t/ac/minnie-1920-1920-1080-1080-crop-000000.jpg?v=8d0d5a0aa5"
     ],
-    "tmdb_id": "24349"
+    "tmdb_id": "24349",
+    "wiki_tries": 1
   },
   "The Devil's Backbone|2001": {
     "lbxd": {
@@ -114495,7 +114500,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Devil's Backbone",
+      "imdb_id": "tt0256009",
+      "extract_pt": "El Espinazo del Diablo (Brasil: A Espinha do Diabo / Portugal: Nas Costas do Diabo) é um filme espanhol, do gênero terror, dirigido por Guillermo del Toro."
+    },
     "cinema": {
       "plot_pt": "Espanha, finais da década de 1930. Após perder o pai, Carlos é deixado no colégio de Santa Lucía, uma instituição que acolhe crianças órfãs num país marcado pelo conflito. Sob a autoridade da diretora Carmen e do afável professor Casares, o local esconde um passado sombrio. Imerso neste universo fechado, cujas regras desconhece, Carlos desvenda, pouco a pouco, os segredos escondidos entre aquelas paredes, incluindo o fantasma de um jovem que vagueia pelos corredores. Produzido e agora restaurado pela El Deseo, dos irmãos Almodóvar, e com Marisa Paredes e Eduardo Noriega no elenco, o filme recorre ao terror gótico para expor os traumas da Guerra Civil Espanhola e tecer uma crítica ao fascismo."
     },
@@ -114506,7 +114515,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/mm/ij/04/3v/the-devils-backbone-1920-1920-1080-1080-crop-000000.jpg?v=5f08e0ff2a"
     ],
-    "tmdb_id": "1433"
+    "tmdb_id": "1433",
+    "wiki_tries": 1
   },
   "Memory of Memory|2013": {
     "lbxd": null,
@@ -114712,7 +114722,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Boy Friend (1971 film)",
+      "imdb_id": "tt0066858",
+      "extract_pt": "The Boy Friend (br: O Namoradinho) é uma comédia-musical anglo-britânica de 1971 dirigida por Ken Russell, estrelando Twiggy, Christopher Gable, Tommy Tune e Max Adrian, com uma participação não-creditada de Glenda Jackson. O filme é uma adaptação do musical The Boy Friend de Sandy Wilson, de 1954, de grande sucesso na Inglaterra.\nFilmado na Inglaterra nos MGM-EMI Elstree Studios, ambientado na Riviera Francesa dos anos 1920 e considerado uma produção extravagante de uma fantasia exuberante, foi o primeiro filme de Russell depois de seu controvertido, censurado e premiado The Devils, que por ele recebeu o prêmio de Melhor Diretor da  National Board of Review. Nos Estados Unidos, entretanto, a versão original britânica sofreu um corte de 27 minutos, por ordem do executivo-chefe da MGM, Thomas Aubrey."
+    },
     "cinema": {
       "plot_pt": "Considerado um dos filmes mais controversos e censurados da história do cinema, a obra de Russell baseia-se em The Devils of Loudun, de Aldous Huxley, para retratar a ascensão e queda de Urbain Grandier (Oliver Reed), um padre francês do século XVII. As suas visões pouco ortodoxas sobre sexo e religião despertam a devoção de um grupo fervoroso de freiras, com destaque para a irmã Jeanne (Vanessa Redgrave). Quando um ambicioso Cardeal vê em Grandier uma ameaça ao seu poder, acusa-o de satanismo na sequência das alegadas possessões de Loudun. A cópia que apresentamos, fiel à visão do realizador, foi recentemente restaurada pela Warner Bros e exibida na secção Cannes Classics."
     },
@@ -114723,7 +114737,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/7s/38/js/nr/devils-1920-1920-1080-1080-crop-000000.jpg?v=647a960c7d"
     ],
-    "tmdb_id": "31767"
+    "tmdb_id": "31767",
+    "wiki_tries": 1
   },
   "Mouchette|1967": {
     "lbxd": {
@@ -114778,13 +114793,18 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Mouchette",
+      "imdb_id": "tt0061996",
+      "extract_pt": "Mouchette (br Mouchette, a Virgem Possuída, ou Mouchette - A Virgem Possuída; pt Mouchette) é um filme francês dirigido por Robert Bresson lançado no ano de 1967, com roteiro adaptado do romance Nouvelle Histoire de Mouchette, de Georges Bernanos.\nConsiderado por muitos uma das obras-primas de Robert Bresson, ganhou o prêmio Georges Meliès de 1967 e o prêmio do sindicato da crítica francesa em 1968. No Festival de Cannes de 1967, recebeu o Prêmio OCIC. Rendeu ainda o Prêmio Pasenetti para o diretor Robert Bresson em 1967, em Veneza."
+    },
     "cinema": {
       "plot_pt": "Num meio rural pobre e isolado, Mouchette cresce entre um pai negligente e uma mãe doente. Uma noite, assiste ao confronto entre um guarda e um caçador — e o encontro com este último revela-se devastador. Partindo de um romance de Georges Bernanos — autor de Journal d’un curé de campagne, que Bresson já adaptara para cinema em 1951 —, Mouchette acompanha o destino de uma jovem a quem o mundo parece negar qualquer amparo. Segundo o cineasta, a obra é um “testemunho da miséria e da crueldade, que estão por todo o lado”."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1561"
+    "tmdb_id": "1561",
+    "wiki_tries": 1
   },
   "Valmont|1989": {
     "lbxd": {
@@ -114844,13 +114864,18 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Valmont (film)",
+      "imdb_id": "tt0098575",
+      "extract_pt": "Valmont é um filme franco-estadunidense de 1989, do gênero drama, dirigido por Milos Forman\nPouco tempo após o inglês Stephen Frears realizar Dangerous Liaisons, versão para o livro de Choderlos de Laclos que ganhou três Óscares, o diretor Milos Forman realizou a sua versão que, por sinal, não foi muito bem recebida pela crítica."
+    },
     "cinema": {
       "plot_pt": "Protagonizado por Colin Firth, Annette Bening e Meg Tilly, este elegante romance de época transporta-nos para a aristocracia francesa do século XVIII. A manipuladora Marquesa de Merteuil convence o sedutor Visconde de Valmont a arruinar o casamento do antigo amante, seduzindo a jovem Cécile antes do matrimónio. Como parte do jogo, Valmont deve ainda conquistar a virtuosa e casada Madame de Tourvel, mas acaba inesperadamente apaixonado por ela. Baseado no célebre romance Les liaisons dangereuses, de Choderlos de Laclos, o filme apresenta personagens inconformadas que desafiam e transgridem as regras sociais e morais da sua época, num universo de intriga, desejo, vingança e decadência moral."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "37606"
+    "tmdb_id": "37606",
+    "wiki_tries": 1
   },
   "Goya’s Ghosts|2006": {
     "lbxd": {
@@ -114910,7 +114935,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Goya's Ghosts",
+      "imdb_id": "tt0455957",
+      "extract_pt": "Goya's Ghosts (em castelhano:  Los fantasmas de Goya; no Brasil: Sombras de Goya; em Portugal: Os Fantasmas de Goya) é um filme hispano-estadunidense de 2006, do gênero drama histórico, dirigido por Miloš Forman."
+    },
     "cinema": {
       "plot_pt": "Em Goya’s Ghosts, um dos últimos filmes de Miloš Forman, o realizador recupera uma ideia concebida na juventude, na Checoslováquia comunista: retratar Francisco de Goya e a Inquisição Espanhola. No final do século XVIII, em Espanha, Goya é acusado pela Igreja de sensualidade e violência nas suas obras. Embora absolvido, vê a sua jovem modelo Inés (Natalie Portman) ser presa e torturada por heresia. Paralelamente, Javier Bardem interpreta Lorenzo, um inquisidor ambicioso cuja trajetória cruza a das personagens. A obra constrói uma história de amores cruzados, juventude e violência, denunciando intolerância, repressão e abuso de poder."
     },
@@ -114921,7 +114950,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/no/xl/ej/21/jqgyzHRFwQaXlDdO8gVddcnsTAd-1920-1920-1080-1080-crop-000000.jpg?v=80cdb980d0"
     ],
-    "tmdb_id": "11515"
+    "tmdb_id": "11515",
+    "wiki_tries": 1
   },
   "The Volcano Exiles|2013": {
     "lbxd": {
@@ -115048,7 +115078,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "692552"
+    "tmdb_id": "692552",
+    "wiki_tries": 1
   },
   "Who Framed Roger Rabbit|1988": {
     "lbxd": {
@@ -115110,7 +115141,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Who Framed Roger Rabbit",
+      "imdb_id": "tt0096438",
+      "extract_pt": "Who Framed Roger Rabbit (bra: Uma Cilada para Roger Rabbit; prt: Quem Tramou Roger Rabbit?) é um filme americano dos gêneros comédia e fantasia de 1988, dirigido por Robert Zemeckis, com roteiro de Jeffrey Price e Peter S. Seaman, sendo baseado no romance Who Censored Roger Rabbit?, de Gary K. Wolf. Combinando live-action com animação tradicional, o filme é estrelado por Bob Hoskins, Christopher Lloyd, Stubby Kaye e Joanna Cassidy, além das vozes de Charles Fleischer no papel-título, e Kathleen Turner, embora esta última não seja creditada. O longa se passa em uma Hollywood alternativa em 1947, onde os personagens de desenho animado (chamados simplesmente de \"desenhos\") coexistem e interagem naturalmente com os seres humanos; seu enredo segue Eddie Valiant, um detetive particular mal-humorado e com rancor por desenhos animados, que é incumbido a ajudar o atrapalhado Roger Rabbit, um famoso astro dos desenhos animados, acusado falsamente de um homicídio contra o dono dos estúdios Maroon.\nA Walt Disney Pictures comprou os direitos cinematográficos de Who Censored Roger Rabbit?"
+    },
     "cinema": {
       "plot_pt": "O detetive privado Eddie Valiant (Bob Hoskins), outrora bem-sucedido, é contratado para investigar um alegado adultério entre a sedutora Jessica Rabbit e o marido, Roger. Quando Marvin Acme, proprietário de Toontown, é assassinado, Roger torna-se o principal suspeito e passa a ser perseguido pelo sinistro juiz Doom. Apesar da sua aversão aos desenhos animados, Eddie une-se a Roger para provar a sua inocência e desvendar uma conspiração. Combinando personagens reais e animadas numa sátira à Hollywood dos anos 40, o filme venceu o Óscar e o BAFTA de Melhores Efeitos Visuais."
     },
@@ -115121,7 +115156,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/y6/xl/q3/pm/who-framed-roger-rabbit-1920-1920-1080-1080-crop-000000.jpg?v=4e540d3300"
     ],
-    "tmdb_id": "856"
+    "tmdb_id": "856",
+    "wiki_tries": 1
   },
   "Lusitanian Illusion|2010": {
     "lbxd": {
@@ -115295,13 +115331,18 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "The Firemen's Ball",
+      "imdb_id": "tt0061781",
+      "extract_pt": "Hoří, má panenko é um filme de drama tchecoslovaco de 1967 dirigido e escrito por Miloš Forman. Foi indicado ao Oscar de melhor filme estrangeiro na edição de 1968, representando a Tchecoslováquia."
+    },
     "cinema": {
       "plot_pt": "Durante o baile anual de uma corporação de bombeiros voluntários de uma pequena cidade, organizado em homenagem ao antigo chefe do quartel, uma sucessão de incidentes transforma a noite num caos. Entre música, dança, rifas e até um concurso de beleza, a comédia acompanha peripécias marcadas por boas intenções frustradas, expondo a corrupção e  satirizando o sistema comunista. Realizado com atores não profissionais — muitos deles bombeiros locais —, foi o primeiro filme a cores de Forman e o último rodado no seu país natal antes da invasão soviética. Pouco depois da rodagem, a obra foi banida e o realizador fugiu para os EUA."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "38442"
+    "tmdb_id": "38442",
+    "wiki_tries": 1
   },
   "Killer of Sheep|1977": {
     "lbxd": {
@@ -115423,13 +115464,18 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "A Trip to the Moon",
+      "imdb_id": "tt0000417",
+      "extract_pt": "Le Voyage dans la lune (bra/prt: Viagem à Lua) é um filme mudo francês lançado no ano de 1902. Foi baseado em dois romances populares de seu tempo: De la Terre à la Lune, de Julio Verne, e The First Men in the Moon, de H. G. Wells. Tinha em seu elenco Victor André, Bleuette Bernon, Brunnet, Jeanne d'Alcy e Henri Delannoy.\nO filme teve roteiro e direção de Georges Méliès, com assistência de seu irmão Gaston Méliès."
+    },
     "cinema": {
       "plot_pt": "Um grupo de cientistas viaja até à Lua a bordo de um projétil disparado por um gigantesco canhão. À chegada, depara-se com paisagens fantásticas e criaturas insólitas, acabando por ser capturado pelos habitantes lunares. Através de cenários pintados, maquetas, sobreposições, cortes de montagem e truques de substituição, Georges Méliès constrói um universo visual extraordinário, dando forma ao primeiro filme de ficção científica da história do cinema. Entre a aventura e a fantasia, Le voyage dans la lune é uma obra fundadora da sétima arte, que revelou o potencial dos efeitos especiais para criar mundos imaginários no ecrã."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "775"
+    "tmdb_id": "775",
+    "wiki_tries": 1
   },
   "Kwaidan|1965": {
     "lbxd": {
@@ -115552,7 +115598,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "214280"
+    "tmdb_id": "214280",
+    "wiki_tries": 1
   },
   "The Birth of the Robot|1936": {
     "lbxd": {
@@ -115607,7 +115654,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "203089"
+    "tmdb_id": "203089",
+    "wiki_tries": 1
   },
   "Calypso|1955": {
     "lbxd": {
@@ -115750,7 +115798,8 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "784457"
+    "tmdb_id": "784457",
+    "wiki_tries": 1
   },
   "Aug(De)mented Reality 7|2021": {
     "lbxd": {
@@ -115913,7 +115962,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "11553"
+    "tmdb_id": "11553",
+    "wiki_tries": 1
   },
   "A Gorgeous Bird Like Me|1972": {
     "lbxd": {
@@ -115934,13 +115984,18 @@
       "tmdb_id": "4683"
     },
     "omdb": null,
-    "wiki": null,
+    "wiki": {
+      "title_en": "A Gorgeous Girl Like Me",
+      "imdb_id": "tt0069442",
+      "extract_pt": "Une belle fille comme moi (Brasil: Uma Jovem Tão Bela Como Eu / Portugal: Uma Bela Rapariga) é um filme francês de 1972, dirigido por François Truffaut, baseado em livro homônimo escrito por Henry Farrell. O filme é estrelado por Bernadette Lafont."
+    },
     "cinema": {
       "plot_pt": "Stanislas Previne, um jovem sociólogo, prepara uma tese sobre a criminalidade feminina e encontra em Camille Bliss o caso de estudo perfeito. Presa por matar um dos seus muitos amantes, a jovem é também suspeita de outros crimes. Durante as entrevistas, Camille vai relatando a história da sua vida e, com o seu charme irresistível, planta dúvidas sobre a sua culpabilidade na mente de Stanislas. Nesta incursão pela comédia e pelo conto imoral, recebida negativamente pelo público e pela crítica aquando da estreia, Truffaut adapta um romance de Henry Farrell para explorar os meandros da manipulação."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "4683"
+    "tmdb_id": "4683",
+    "wiki_tries": 1
   },
   "Light in the Tropics|2020": {
     "lbxd": {
@@ -115997,7 +116052,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "665406"
+    "tmdb_id": "665406",
+    "wiki_tries": 1
   },
   "Gertie the Dinosaur|1914": {
     "lbxd": {
@@ -116060,7 +116116,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/rv/si/bq/z8/gertie-1920-1920-1080-1080-crop-000000.jpg?v=834dbabf09"
     ],
-    "tmdb_id": "100246"
+    "tmdb_id": "100246",
+    "wiki_tries": 1
   },
   "When Pigs Fly|1993": {
     "lbxd": {
@@ -116123,7 +116180,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/tv/ea/ho/xq/Screenshot%202024-04-18%20at%2011.40.34%E2%80%AFAM-1920-1920-1080-1080-crop-000000.jpg?v=a592d526b5"
     ],
-    "tmdb_id": "149933"
+    "tmdb_id": "149933",
+    "wiki_tries": 1
   },
   "The Execution of Mary Stuart, Queen of Scots|1895": {
     "lbxd": null,
@@ -116164,7 +116222,8 @@
       "plot_pt": "The Execution of Mary Stuart recria a execução de Maria da Escócia e ocupa um lugar pioneiro na história dos efeitos especiais. Numa época em que o cinema ainda dava os primeiros passos, esta curta-metragem recorre à montagem para criar a ilusão da decapitação, interrompendo a ação para substituir a atriz por um manequim no momento do golpe. Este simples, mas engenhoso, truque permitiu representar no ecrã aquilo que seria impossível filmar, revelando desde cedo o potencial da manipulação cinematográfica."
     },
     "dir_checked": true,
-    "stills": null
+    "stills": null,
+    "tmdb_id": "34372"
   },
   "Fly|2012": {
     "lbxd": {
@@ -116222,7 +116281,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Eega",
+      "imdb_id": "tt2258337",
+      "extract_pt": "Eega é um filme de ação e fantasia indiano de 2012 escrito e dirigido por S. S. Rajamouli. O filme foi produzido por Vaaraahi Chalana Chitram de Sai Korrapati com um orçamento estimado de ₹ 30-40 crore (US$ 6-7 milhões). Foi filmado simultaneamente em língua tâmil com o título Naan Ee. O filme é estrelado por Sudeepa, Nani e Samantha."
+    },
     "cinema": {
       "plot_pt": "Sucesso de bilheteira na Índia, Eega combina ação, humor, ficção científica, romance e fantasia numa invulgar história de amor e vingança, que tem origem num conto de embalar. Nani, um jovem florista apaixonado por Bindu, é assassinado por Sudeep, um empresário que também a deseja. Reencarnado como uma mosca, Nani regressa para atormentar o seu assassino e fazer justiça. Com uma profusão de efeitos visuais em CGI inventivos, que exploram a perspetiva da mosca através de uma estética digital estilizada, Eega distingue-se pela imaginação ousada, pelos mais de 2.000 planos de animação sobre imagem real e pela interpretação marcante de Sudeep no papel de vilão."
     },
@@ -116233,7 +116296,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/cj/hu/sk/7d/eega-1920-1920-1080-1080-crop-000000.jpg?v=b34b661033"
     ],
-    "tmdb_id": "148265"
+    "tmdb_id": "148265",
+    "wiki_tries": 1
   },
   "Riverock|2020": {
     "lbxd": {
@@ -116259,7 +116323,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "667248"
+    "tmdb_id": "667248",
+    "wiki_tries": 1
   },
   "Meat Love|1989": {
     "lbxd": {
@@ -116318,7 +116383,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "18888"
+    "tmdb_id": "18888",
+    "wiki_tries": 1
   },
   "Jamon Jamon|1992": {
     "lbxd": {
@@ -116375,13 +116441,18 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Jamón jamón",
+      "imdb_id": "tt0104545",
+      "extract_pt": "Jamón, jamón é um filme espanhol de 1992, dirigido por Bigas Luna."
+    },
     "cinema": {
       "plot_pt": "Entre o erotismo e a sátira social, Jamón Jamón mergulha nas tensões entre desejo, classe e tradição. Sílvia (Penélope Cruz), operária de uma fábrica de lingerie, engravida do seu patrão, José Luís, mas a mãe dele desaprova o namoro e contrata Raúl (Javier Bardem), modelo e aspirante a toureiro, para a seduzir. O resultado é um retrato provocador e delirante da paixão e do poder, que mistura humor, kitsch e drama. O filme venceu o Leão de Prata em Veneza e marcou a estreia de Penélope Cruz no cinema — e o encontro com Bardem, que viria a tornar-se o seu parceiro dentro e fora do grande ecrã."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "4507"
+    "tmdb_id": "4507",
+    "wiki_tries": 1
   },
   "Ragtime|1981": {
     "lbxd": {
@@ -116452,7 +116523,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/ol/kt/co/4l/cx6wDUcKHmVnB5NZqoiwvtPb0Xt-1920-1920-1080-1080-crop-000000.jpg?v=ac426cf543"
     ],
-    "tmdb_id": "25566"
+    "tmdb_id": "25566",
+    "wiki_tries": 1
   },
   "The Sealed Soil|1977": {
     "lbxd": {
@@ -116483,7 +116555,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/alternative-backdrop/2/1/1/8/9/tmdb/tQk2umtfUarLIZ9kJ7TiJ9QSBiH-1920-1920-1080-1080-crop-000000.jpg?v=f4c011a898"
     ],
-    "tmdb_id": "43972"
+    "tmdb_id": "43972",
+    "wiki_tries": 1
   },
   "Starship|2002": {
     "lbxd": null,
@@ -116554,7 +116627,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Jaws (film)",
+      "imdb_id": "tt0073195",
+      "extract_pt": "Tubarão (título original em inglês: Jaws) é um filme de suspense estadunidense de 1975 dirigido por Steven Spielberg, baseado no romance homônimo publicado no ano anterior por Peter Benchley. É estrelado por Roy Scheider como o chefe de polícia Martin Brody, que, com a ajuda de um biólogo marinho (Richard Dreyfuss) e um caçador profissional de tubarões (Robert Shaw), tenta capturar um grande tubarão-branco devorador de pessoas que ataca banhistas em uma cidade turística de verão. Murray Hamilton interpreta o prefeito da cidade, enquanto Lorraine Gary interpreta a esposa de Brody. O roteiro é creditado ao próprio Benchley, que escreveu os primeiros rascunhos, e ao ator e escritor Carl Gottlieb, que reescreveu o roteiro em meio às filmagens do filme."
+    },
     "cinema": {
       "plot_pt": "Os habitantes de uma comunidade do litoral da Nova Inglaterra vivem aterrorizados pelos ataques de um tubarão-branco, que já causou a morte a vários banhistas. O chefe da polícia local junta-se a um cientista e a um caçador de tubarões numa tentativa de eliminar o animal. Um dos maiores sucessos de sempre do cinema americano, este blockbuster de Steven Spielberg mudou a indústria e destacou-se também pelos desafios técnicos da sua produção. Rodado em grande parte no oceano Atlântico, o filme contou com soluções engenhosas para criar uma ameaça que raramente se vê por completo."
     },
@@ -116565,7 +116642,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/r0/oj/7p/ys/jaws-1920-1920-1080-1080-crop-000000.jpg?v=85434e92cf"
     ],
-    "tmdb_id": "578"
+    "tmdb_id": "578",
+    "wiki_tries": 1
   },
   "Nanook of the North|1922": {
     "lbxd": {
@@ -116621,7 +116699,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Nanook of the North",
+      "imdb_id": "tt0013427",
+      "extract_pt": "Nanook of the North (prt/bra: Nanook, o Esquimó) é um documentário franco-estadunidense de 1922, dirigido por Robert Flaherty.\nO filme é o primeiro documentário de longa-metragem conhecido e considerado um marco do gênero.[carece de fontes]?"
+    },
     "cinema": {
       "plot_pt": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições.\nSessão apresentada por Maribel Mendes Sobreira (filósofa e professora)"
     },
@@ -116632,7 +116714,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/df/u3/ud/ib/nanook-1920-1920-1080-1080-crop-000000.jpg?v=da367f9baf"
     ],
-    "tmdb_id": "669"
+    "tmdb_id": "669",
+    "wiki_tries": 1
   },
   "The People Vs. Larry Flynt|1996": {
     "lbxd": {
@@ -116652,13 +116735,18 @@
       "tmdb_id": "1630"
     },
     "omdb": null,
-    "wiki": null,
+    "wiki": {
+      "title_en": "The People vs. Larry Flynt",
+      "imdb_id": "tt0117318",
+      "extract_pt": "The People vs. Larry Flynt (bra O Povo contra Larry Flint; prt Larry Flynt) é um filme canado-estadunidense de 1996, do gênero drama biográfico, dirigido por Milos Forman. Relata a vida de Larry Flynt, polêmico editor da revista pornográfica Hustler, que enfrentou vários processos na justiça estadunidense."
+    },
     "cinema": {
       "plot_pt": "Em The People vs. Larry Flynt, Miloš Forman regressa ao drama biográfico para retratar a vida polémica de Larry Flynt, fundador da revista Hustler. O filme acompanha a sua ascensão no universo da pornografia e as batalhas judiciais travadas em defesa da liberdade de expressão nos Estados Unidos. Entre escândalos, atentados e confrontos com setores conservadores, Flynt tornou-se uma figura central no debate sobre censura e direitos civis. Com Woody Harrelson, Courtney Love e Edward Norton, o filme combina humor mordaz, crítica social e drama político, encerrando esta retrospetiva com mais uma história de confronto entre o indivíduo e as instituições."
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "1630"
+    "tmdb_id": "1630",
+    "wiki_tries": 1
   },
   "The All-Round Reduced Personality — Redupers|1978": {
     "lbxd": null,
@@ -116757,7 +116845,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "152921"
+    "tmdb_id": "152921",
+    "wiki_tries": 1
   },
   "Border|2018": {
     "lbxd": {
@@ -116818,7 +116907,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Border (2018 Swedish film)",
+      "imdb_id": "tt5501104",
+      "extract_pt": "Gräns é um filme de fantasia sueco de 2018 dirigido por Ali Abbasi, baseado no ensaio homônimo escrito por John Ajvide Lindqvist. A obra foi indicada ao Oscar de melhor maquiagem e penteados na edição de 2019, foi nomeado ao Queer Palm e venceu o prêmio da seção un certain regard no Festival de Cannes. Dentre as seções do Festival de Cannes, Un Certain Regard é a segunda mais importante do evento."
+    },
     "cinema": {
       "plot_pt": "Tina, uma agente alfandegária, é conhecida pelo seu extraordinário olfato — capaz de detetar tanto as emoções como o contrabando. Mas, quando Vore, um homem suspeito que parece partilhar a sua fisionomia singular, passa pelo seu controlo, as capacidades e as próprias emoções de Tina são postas à prova. À medida que Tina desvenda uma série de crimes horríveis, os dois, que se encontram à margem da sociedade, desenvolvem um laço intenso de contornos românticos. Mas, com esta crescente aproximação, Tina depara-se com uma verdade inesperada sobre o seu lugar no mundo."
     },
@@ -116829,7 +116922,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/d1/4t/jw/af/border-1920-1920-1080-1080-crop-000000.jpg?v=c970541d0f"
     ],
-    "tmdb_id": "517839"
+    "tmdb_id": "517839",
+    "wiki_tries": 1
   },
   "The Song of the Poppies|2023": {
     "lbxd": null,
@@ -116876,6 +116970,188 @@
     "stills": null
   },
   "AGINCOURT|None": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/5/8/7/9/525879-agincourt-0-500-0-750-crop.jpg?v=b94301f8bf",
+      "description": "This ten-minute short follows two Jewish-American soldiers stationed in Northern France in 1944. The film takes its name from the small French farming town of Agincourt, which in turn takes its name from the Battle of Agincourt, which was fought there in 1415 and features prominently in Shakespeare's \"King Henry the Fifth.\" The film plays out in a series of vignettes, much of the narration drawn directly from Shakespeare's play.",
+      "genres": [
+        "Action",
+        "Drama",
+        "War",
+        "History"
+      ],
+      "country": "USA",
+      "lb_director": null,
+      "lb_director_slug": null,
+      "lb_year": 2017,
+      "lb_title": "Agincourt",
+      "backdrop": null,
+      "imdb_id": "tt8399990",
+      "tmdb_id": "598402"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "598402"
+  },
+  "Killer of Sheep|1978": {
+    "lbxd": {
+      "rating": 3.97,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/5/2/9/34529-killer-of-sheep-0-500-0-750-crop.jpg?v=f589a84c3d",
+      "description": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Charles Burnett",
+      "lb_director_slug": "charles-burnett",
+      "lb_year": 1978,
+      "lb_title": "Killer of Sheep",
+      "backdrop": null,
+      "imdb_id": "tt0076263",
+      "tmdb_id": "27432"
+    },
+    "omdb": {
+      "Title": "Killer of Sheep",
+      "Year": "1978",
+      "Rated": "Not Rated",
+      "Released": "14 Nov 1978",
+      "Runtime": "80 min",
+      "Genre": "Drama",
+      "Director": "Charles Burnett",
+      "Writer": "Charles Burnett",
+      "Actors": "Henry G. Sanders, Kaycee Moore, Charles Bracy",
+      "Plot": "Set in the Watts area of Los Angeles, a slaughterhouse worker must suspend his emotions to continue working at a job he finds repugnant, and then he finds he has little sensitivity for the family he works so hard to support.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "4 wins & 3 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMWNmMjgwMzQtYWRkYS00YzA3LTkwNTgtMmY4MjMyZDAxNDk2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.2/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "98%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "96/100"
+        }
+      ],
+      "Metascore": "96",
+      "imdbRating": "7.2",
+      "imdbVotes": "8,793",
+      "imdbID": "tt0076263",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$513,863",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "27432"
+  },
+  "Kwaidan|1964": {
+    "lbxd": {
+      "rating": 4.22,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/hx/mh/nt/mz/kwaidan-0-500-0-750-crop.jpg?v=02c4c5b569",
+      "description": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Drama"
+      ],
+      "country": "Japan",
+      "lb_director": "Masaki Kobayashi",
+      "lb_director_slug": "masaki-kobayashi",
+      "lb_year": 1964,
+      "lb_title": "Kwaidan",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db",
+      "imdb_id": "tt0058279",
+      "tmdb_id": "30959"
+    },
+    "omdb": {
+      "Title": "Kwaidan",
+      "Year": "1965",
+      "Rated": "Not Rated",
+      "Released": "22 Nov 1965",
+      "Runtime": "183 min",
+      "Genre": "Drama, Fantasy, Horror",
+      "Director": "Masaki Kobayashi",
+      "Writer": "Yoko Mizuki, Lafcadio Hearn",
+      "Actors": "Rentaro Mikuni, Michiyo Aratama, Misako Watanabe",
+      "Plot": "A collection of four Japanese folk tales with supernatural themes.",
+      "Language": "Japanese",
+      "Country": "Japan",
+      "Awards": "Nominated for 1 Oscar. 5 wins & 3 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTYwYmVkNzktMzA0My00NmYyLTg3ZjktYjFlMDVlNzEwN2I0XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "91%"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.9",
+      "imdbVotes": "23,355",
+      "imdbID": "tt0058279",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Kwaidan (film)",
+      "imdb_id": "tt0058279",
+      "extract_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      41.9
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db"
+    ],
+    "tmdb_id": "30959"
+  },
+  "Aug(De)mented Reality 7|2005": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/7/0/8/4/1527084-de-0-500-0-750-crop.jpg?v=acbab273ff",
+      "description": "2005 release",
+      "genres": null,
+      "country": "Japan",
+      "lb_director": null,
+      "lb_director_slug": null,
+      "lb_year": 2005,
+      "lb_title": "安川まどか マドカDEサンバ",
+      "backdrop": null,
+      "imdb_id": null,
+      "tmdb_id": "1663818"
+    },
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1663818"
+  },
+  "AGINCOURT|2017": {
     "lbxd": {
       "rating": null,
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/5/8/7/9/525879-agincourt-0-500-0-750-crop.jpg?v=b94301f8bf",
