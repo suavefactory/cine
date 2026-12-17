@@ -114296,7 +114296,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "110736",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "O DIA MAIS CURTO|None": {
     "lbxd": null,
@@ -115079,7 +115079,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "692552",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Who Framed Roger Rabbit|1988": {
     "lbxd": {
@@ -115407,7 +115407,8 @@
     },
     "dir_checked": true,
     "stills": null,
-    "tmdb_id": "27432"
+    "tmdb_id": "27432",
+    "wiki_tries": 1
   },
   "A Trip to the Moon|1902": {
     "lbxd": {
@@ -115532,7 +115533,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Kwaidan (film)",
+      "imdb_id": "tt0058279",
+      "extract_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964."
+    },
     "cinema": {
       "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada."
     },
@@ -115543,7 +115548,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/7z/5f/p3/5m/kwaidan-1920-1920-1080-1080-crop-000000.jpg?v=73cf6350db"
     ],
-    "tmdb_id": "30959"
+    "tmdb_id": "30959",
+    "wiki_tries": 1
   },
   "Japanese Butterflies|1908": {
     "lbxd": {
@@ -115599,7 +115605,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "214280",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "The Birth of the Robot|1936": {
     "lbxd": {
@@ -115655,7 +115661,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "203089",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Calypso|1955": {
     "lbxd": {
@@ -115799,7 +115805,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "784457",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Aug(De)mented Reality 7|2021": {
     "lbxd": {
@@ -115963,7 +115969,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "11553",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "A Gorgeous Bird Like Me|1972": {
     "lbxd": {
@@ -116053,7 +116059,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "665406",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Gertie the Dinosaur|1914": {
     "lbxd": {
@@ -116117,7 +116123,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/rv/si/bq/z8/gertie-1920-1920-1080-1080-crop-000000.jpg?v=834dbabf09"
     ],
     "tmdb_id": "100246",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "When Pigs Fly|1993": {
     "lbxd": {
@@ -116181,7 +116187,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/tv/ea/ho/xq/Screenshot%202024-04-18%20at%2011.40.34%E2%80%AFAM-1920-1920-1080-1080-crop-000000.jpg?v=a592d526b5"
     ],
     "tmdb_id": "149933",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "The Execution of Mary Stuart, Queen of Scots|1895": {
     "lbxd": null,
@@ -116324,7 +116330,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "667248",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Meat Love|1989": {
     "lbxd": {
@@ -116384,7 +116390,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "18888",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Jamon Jamon|1992": {
     "lbxd": {
@@ -116524,7 +116530,7 @@
       "https://a.ltrbxd.com/resized/sm/upload/ol/kt/co/4l/cx6wDUcKHmVnB5NZqoiwvtPb0Xt-1920-1920-1080-1080-crop-000000.jpg?v=ac426cf543"
     ],
     "tmdb_id": "25566",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "The Sealed Soil|1977": {
     "lbxd": {
@@ -116556,7 +116562,7 @@
       "https://a.ltrbxd.com/resized/alternative-backdrop/2/1/1/8/9/tmdb/tQk2umtfUarLIZ9kJ7TiJ9QSBiH-1920-1920-1080-1080-crop-000000.jpg?v=f4c011a898"
     ],
     "tmdb_id": "43972",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Starship|2002": {
     "lbxd": null,
@@ -116846,7 +116852,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "152921",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "Border|2018": {
     "lbxd": {
@@ -117177,5 +117183,273 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "598402"
+  },
+  "Home Alone|1990": {
+    "lbxd": {
+      "rating": 3.87,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-500-0-750-crop.jpg?v=cb22d36a0e",
+      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "country": "USA",
+      "lb_director": "Chris Columbus",
+      "lb_director_slug": "chris-columbus",
+      "lb_year": 1990,
+      "lb_title": "Home Alone",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/p9/kb/nu/yr/home-alone-1920-1920-1080-1080-crop-000000.jpg?v=8d16e0af19",
+      "imdb_id": "tt0099785",
+      "tmdb_id": "771"
+    },
+    "omdb": {
+      "Title": "Home Alone",
+      "Year": "1990",
+      "Rated": "PG",
+      "Released": "16 Nov 1990",
+      "Runtime": "103 min",
+      "Genre": "Comedy, Family",
+      "Director": "Chris Columbus",
+      "Writer": "John Hughes",
+      "Actors": "Macaulay Culkin, Joe Pesci, Daniel Stern",
+      "Plot": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+      "Language": "English, French",
+      "Country": "United States",
+      "Awards": "Nominated for 2 Oscars. 13 wins & 8 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.8/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "66%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "63/100"
+        }
+      ],
+      "Metascore": "63",
+      "imdbRating": "7.8",
+      "imdbVotes": "756,350",
+      "imdbID": "tt0099785",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$285,761,243",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Home Alone",
+      "imdb_id": "tt0099785",
+      "extract_pt": "Home Alone (bra: Esqueceram de Mim; prt: Sozinho em Casa) é um filme de comédia de Natal estadunidense de 1990, escrito e produzido por John Hughes e dirigido por Chris Columbus. O filme é estrelado por Macaulay Culkin como Kevin McCallister, um menino de 8 anos que é erroneamente deixado para trás quando sua família voa para Paris para suas férias de Natal. Kevin inicialmente aprecia estar sozinho em casa, mas logo tem que lidar com dois ladrões, interpretados por Joe Pesci e Daniel Stern. O filme também apresenta John Heard e Catherine O'Hara como os pais de Kevin."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      23.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/p9/kb/nu/yr/home-alone-1920-1920-1080-1080-crop-000000.jpg?v=8d16e0af19"
+    ],
+    "tmdb_id": "771"
+  },
+  "Until The End of The World|1991": {
+    "lbxd": {
+      "rating": 3.94,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/3/2/0/46320-until-the-end-of-the-world-0-500-0-750-crop.jpg?v=3e3ea9ba01",
+      "description": "In 1999, a woman's life is forever changed after she survives a car crash with two bank robbers, who enlist her help to take the money to a drop in Paris. On the way, she runs into another fugitive from the law — an American doctor on the run from the CIA. They want to confiscate his father's invention – a device which allows anyone to record their dreams and visions.",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "country": "Germany",
+      "lb_director": "Wim Wenders",
+      "lb_director_slug": "wim-wenders",
+      "lb_year": 1991,
+      "lb_title": "Until the End of the World",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/31/tk/48/3x/until-end-of-world-1920-1920-1080-1080-crop-000000.jpg?v=83e27c0c3e",
+      "imdb_id": "tt0101458",
+      "tmdb_id": "10341"
+    },
+    "omdb": {
+      "Title": "Until the End of the World",
+      "Year": "1991",
+      "Rated": "R",
+      "Released": "25 Dec 1991",
+      "Runtime": "158 min",
+      "Genre": "Action, Drama, Sci-Fi",
+      "Director": "Wim Wenders",
+      "Writer": "Peter Carey, Wim Wenders, Solveig Dommartin",
+      "Actors": "William Hurt, Solveig Dommartin, Pietro Falcone",
+      "Plot": "Claire and Eugene's relationship is falling apart, while a nuclear satellite threatens to fall out of orbit and destroy Earth. Claire travels the world when she meets Sam, a man with connections to technology that could change eve...",
+      "Language": "English, French, Italian, Japanese, German",
+      "Country": "Germany, France, Australia",
+      "Awards": "2 wins & 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTMzZjk4Y2YtOWZiOS00OThkLWI5MzgtMDI4Mjg1MjU5NGZjXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "6.8/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "89%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "63/100"
+        }
+      ],
+      "Metascore": "63",
+      "imdbRating": "6.8",
+      "imdbVotes": "12,788",
+      "imdbID": "tt0101458",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$829,625",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Until the End of the World (song)",
+      "imdb_id": null,
+      "extract_pt": "\"Until the End of the World\" é uma canção da banda de rock irlandesa U2, sendo a quarta faixa do álbum Achtung Baby (1991). A canção iniciou como um riff de guitarra, a partir de um demo composto por Bono, em que a banda revisou com sucesso depois de falar com o cineasta alemão Wim Wenders, sobre o fornecimento da canção para o filme Until the End of the World (1991). A letra da canção descreve uma conversa fictícia entre Jesus Cristo e Judas Iscariotes. O primeiro verso, discute a Última Ceia; o segundo verso, fala sobre Judas identificando Jesus, com um beijo no rosto, no Jardim do Getsêmani; o final, é cerca do suicídio de Judas, depois de ser dominado pela culpa e tristeza."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      26.0
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/31/tk/48/3x/until-end-of-world-1920-1920-1080-1080-crop-000000.jpg?v=83e27c0c3e"
+    ],
+    "tmdb_id": "10341"
+  },
+  "Being There|1979": {
+    "lbxd": {
+      "rating": 4.08,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/ut/38/ta/f1/being-there-0-500-0-750-crop.jpg?v=9799a46603",
+      "description": "A simple-minded gardener named Chance has spent all his life in the Washington D.C. house of an old man. When the man dies, Chance is put out on the street with no knowledge of the world except what he has learned from television.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "country": "USA",
+      "lb_director": "Hal Ashby",
+      "lb_director_slug": "hal-ashby",
+      "lb_year": 1979,
+      "lb_title": "Being There",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/xz/26/bl/ry/being-there-1920-1920-1080-1080-crop-000000.jpg?v=c929110ea8",
+      "imdb_id": "tt0078841",
+      "tmdb_id": "10322"
+    },
+    "omdb": {
+      "Title": "Being There",
+      "Year": "1980",
+      "Rated": "PG",
+      "Released": "08 Feb 1980",
+      "Runtime": "130 min",
+      "Genre": "Comedy, Drama",
+      "Director": "Hal Ashby",
+      "Writer": "Jerzy Kosinski, Robert C. Jones",
+      "Actors": "Peter Sellers, Shirley MacLaine, Melvyn Douglas",
+      "Plot": "After the death of his employer forces him out of the only home he's ever known, a simpleminded, sheltered gardener becomes an unlikely trusted advisor to a powerful tycoon and an insider in Washington politics.",
+      "Language": "English, Russian, Italian",
+      "Country": "United States",
+      "Awards": "Won 1 Oscar. 14 wins & 15 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BNzYxZjNhNmQtYzc5NS00Nzg1LWIwYzktZjgzNDIyN2JhZGM0XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "95%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "83/100"
+        }
+      ],
+      "Metascore": "83",
+      "imdbRating": "7.9",
+      "imdbVotes": "82,778",
+      "imdbID": "tt0078841",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$30,177,511",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Being There",
+      "imdb_id": "tt0078841",
+      "extract_pt": "Being There (prt: Bem-Vindo Mister Chance, ou Bem-Vindo Mr. Chance; bra: Muito Além do Jardim) é um filme teuto-estadunidense de 1979, do gênero comédia dramática, dirigido por Hal Ashby, com roteiro de Jerzy Kosinski baseado em seu romance Being There."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      25.1
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/xz/26/bl/ry/being-there-1920-1920-1080-1080-crop-000000.jpg?v=c929110ea8"
+    ],
+    "tmdb_id": "10322"
+  },
+  "O Canto Das Florestas|2025": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Whispers in the Woods",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "17 Dec 2025",
+      "Runtime": "95 min",
+      "Genre": "Documentary",
+      "Director": "Vincent Munier",
+      "Writer": "N/A",
+      "Actors": "Michel Munier, Simon Munier, Vincent Munier",
+      "Plot": "A journey of uncommon beauty into the heart of wild forests.",
+      "Language": "French",
+      "Country": "France",
+      "Awards": "3 wins & 6 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYTEwMTA5OGItN2FlNS00ZjFiLWIyNzktYTVmZDZlOGNlMGYwXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.8/10"
+        }
+      ],
+      "Metascore": "N/A",
+      "imdbRating": "7.8",
+      "imdbVotes": "1,241",
+      "imdbID": "tt32368068",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1309373"
+  },
+  "The Loneliest Man In Town|2026": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }
