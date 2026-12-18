@@ -114296,7 +114296,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "110736",
-    "wiki_tries": 2
+    "wiki_tries": 3
   },
   "O DIA MAIS CURTO|None": {
     "lbxd": null,
@@ -115408,7 +115408,7 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "27432",
-    "wiki_tries": 1
+    "wiki_tries": 2
   },
   "A Trip to the Moon|1902": {
     "lbxd": {
@@ -117452,5 +117452,75 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null
+  },
+  "Bird|2024": {
+    "lbxd": {
+      "rating": 3.74,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/7/2/3/0/1017230-bird-2024-0-500-0-750-crop.jpg?v=5b4b801129",
+      "description": "12-year-old Bailey lives with her single dad Bug and brother Hunter in a squat in North Kent. Bug doesn’t have much time for his kids, and Bailey, who is approaching puberty, seeks attention and adventure elsewhere.",
+      "genres": [
+        "Drama"
+      ],
+      "country": "France",
+      "lb_director": "Andrea Arnold",
+      "lb_director_slug": "andrea-arnold",
+      "lb_year": 2024,
+      "lb_title": "Bird",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/z6/9n/lu/zz/nueVVebU9F78VwWLy5wxPubelDM-1920-1920-1080-1080-crop-000000.jpg?v=7c6271846d",
+      "imdb_id": "tt28277817",
+      "tmdb_id": "1128752"
+    },
+    "omdb": {
+      "Title": "Bird",
+      "Year": "2024",
+      "Rated": "R",
+      "Released": "23 Dec 2024",
+      "Runtime": "119 min",
+      "Genre": "Drama",
+      "Director": "Andrea Arnold",
+      "Writer": "Andrea Arnold",
+      "Actors": "Nykiya Adams, Franz Rogowski, Barry Keoghan",
+      "Plot": "Bailey lives with her brother Hunter and her father Bug, who raises them alone in a squat in northern Kent. Bug doesn't have much time to devote to them. Bailey looks for attention and adventure elsewhere.",
+      "Language": "English",
+      "Country": "United Kingdom, United States, France, Germany",
+      "Awards": "Nominated for 1 BAFTA Award. 9 wins & 36 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMGYzZDI4OTktZWJkZC00NjdiLTlkMjYtMzA1ZTVjMDU2M2FhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "86%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "74/100"
+        }
+      ],
+      "Metascore": "74",
+      "imdbRating": "7.0",
+      "imdbVotes": "13,332",
+      "imdbID": "tt28277817",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$147,838",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {
+      "plot_pt": "Fundindo fantasia e realismo social, este drama acompanha Bailey, uma menina de 12 anos que vive com o irmão e o pai numa ocupação nos subúrbios de Kent, na Inglaterra. Em busca de atenção e aventura fora de casa, conhece Bird, uma figura enigmática que se torna uma inesperada referência emocional. Estreado em competição pela Palma de Ouro no Festival de Cannes, o mais recente filme de Arnold explora identidade e pertença através de uma sensibilidade apurada e de um registo poético. Na abertura da sessão, será exibido o videoclipe “No Touch”, de Sleaford Mods e Sue Tompkins, também realizado pela cineasta."
+    },
+    "dir_checked": true,
+    "stills_focus": [
+      27.5
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/z6/9n/lu/zz/nueVVebU9F78VwWLy5wxPubelDM-1920-1920-1080-1080-crop-000000.jpg?v=7c6271846d"
+    ],
+    "tmdb_id": "1128752"
   }
 }
