@@ -1,100 +1,6 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-18T14:53:31.125926+00:00",
+  "generated": "2026-12-19T14:03:49.914773+00:00",
   "movies": [
-    {
-      "id": "cinemateca_20600",
-      "title": "Stranded",
-      "director": "Frank Borzage",
-      "year": 1935,
-      "duration": 78,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/3/9/1/125391-stranded-0-500-0-750-crop.jpg?v=393a874fe2",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20600",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "15:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.21,
-      "plot": "A Traveler's Aid worker who delights in solving people's problems gets mixed up with gangsters.",
-      "country": "USA",
-      "director_lbxd_slug": "frank-borzage"
-    },
-    {
-      "id": "cinemateca_20583",
-      "title": "Katei Nikki",
-      "director": "Hiroshi Shimizu",
-      "year": 1938,
-      "duration": 99,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjJlYjI3MjctMDM2NC00ZTNmLWEyZGEtMTIwNjUwYzEwM2VhXkEyXkFqcGdeQXVyNzU3NjUzNTc@._V1_SX300.jpg",
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20583",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:00",
-          "cinema": "cinemateca"
-        }
-      ],
-      "title_en": "Home Diary",
-      "country": "Japan"
-    },
-    {
-      "id": "cinemateca_20639",
-      "title": "Linhas de Wellington",
-      "director": "Valeria Sarmiento",
-      "year": 2012,
-      "duration": 151,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/2/0/8/96208-lines-of-wellington-0-500-0-750-crop.jpg?v=cfbb1bb461",
-      "genres": [
-        "Drama",
-        "War",
-        "History"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20639",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.21,
-      "plot": "Passionate romance, brutal treachery, and selfless nobility are set against the background of Napoleon’s 1810 invasion of Portugal.",
-      "plot_pt": "As Linhas de Torres (em francês:  Les Lignes de Wellington; em inglês:  Lines of Wellington; no Brasil: Linhas de Wellington) é um filme franco-português de género drama histórico de 2012, realizado por Valeria Sarmiento, escrito por Carlos Saboga e produzido por Paulo Branco. O filme foi editado numa minissérie intitulada As Linhas de Torres, para ser exibida na RTP1. A trama passa-se em torno da Batalha do Buçaco (1810). Esta obra é protagonizada por John Malkovich, Mathieu Amalric, Nuno Lopes e Soraia Chaves.",
-      "title_en": "Lines of Wellington",
-      "country": "Portugal",
-      "director_lbxd_slug": "valeria-sarmiento"
-    },
-    {
-      "id": "cinemateca_20584",
-      "title": "Anma To Onna",
-      "director": "Hiroshi Shimizu",
-      "year": 1938,
-      "duration": 66,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/7/6/3/0/8/76308-the-masseurs-and-a-woman-0-500-0-750-crop.jpg?v=abce0fc1b6",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20584",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.76,
-      "plot": "A pair of blind masseurs, an enigmatic city woman, a lonely man and his ill-behaved nephew—The Masseurs and a Woman is made up of crisscrossing miniature studies of love and family at a remote resort in the mountains. With delicate and surprising humor, Hiroshi Shimizu paints a timeless portrait of loneliness and the human need to connect.",
-      "title_en": "The Masseurs and a Woman",
-      "country": "Japan",
-      "director_lbxd_slug": "hiroshi-shimizu-2"
-    },
     {
       "id": "cinemateca_20563",
       "title": "Cinema Fora da Câmara",
@@ -707,8 +613,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20641",
@@ -930,21 +835,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/gradiva-2026",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "17:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "21:00",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "21:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-19",
           "time": "18:45",
@@ -1322,171 +1212,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "tiago-guedes"
     },
     {
-      "id": "nimas_m-butterfly-1993",
-      "title": "M. Butterfly",
-      "director": "David Cronenberg",
-      "year": 1993,
-      "duration": 101,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/wl/43/rp/y4/c7oXl40SpsPifAePUiI1KcGu0SX-0-500-0-750-crop.jpg?v=f4dde71924",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/m-butterfly-1993",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.51,
-      "plot": "In 1960s China, French diplomat Rene Gallimard falls in love with an opera singer, Song Liling – but Song is not at all who Gallimard thinks.",
-      "plot_pt": "Rodado em parte na China, com Jeremy Irons, este é um filme sobre a origem ‘mental’ do desejo da sensualidade, escreveu Gianni Canova, um filme feito de cores luxuriantes, máscaras e subtis enganos. Transforma-se o amador na cousa amada.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/12/ny/zp/tc/m-butterfly-1920-1920-1080-1080-crop-000000.jpg?v=2b83d5f78a"
-      ],
-      "stills_focus": [
-        37.6
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "david-cronenberg"
-    },
-    {
-      "id": "nimas_a-casa-encantada-1945",
-      "title": "A Casa Encantada",
-      "director": "Alfred Hitchcock",
-      "year": 1945,
-      "duration": 118,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/4/49484-spellbound-0-500-0-750-crop.jpg?v=4832105dee",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Mystery"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-casa-encantada-1945",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "17:15",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "19:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.81,
-      "plot": "When Dr. Anthony Edwardes arrives at a Vermont mental hospital to replace the outgoing hospital director, Dr. Constance Peterson, a psychoanalyst, discovers Edwardes is actually an impostor. The man confesses that the real Dr. Edwardes is dead and fears he may have killed him, but cannot recall anything. Dr. Peterson, however is convinced his impostor is innocent of the man's murder, and joins him on a quest to unravel his amnesia through psychoanalysis.",
-      "plot_pt": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
-      "title_en": "Spellbound",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/60/2w/wu/32/spellbound-1920-1920-1080-1080-crop-000000.jpg?v=bf25137801"
-      ],
-      "stills_focus": [
-        23.3
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "alfred-hitchcock"
-    },
-    {
-      "id": "nimas_victor-como-toda-a-gente-2026",
-      "title": "Victor como Toda a Gente",
-      "director": "Pascal Bonitzer",
-      "year": 2026,
-      "duration": 89,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/1/9/2/6/1331926-hugo-2026-0-500-0-750-crop.jpg?v=5255c6afce",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://medeiafilmes.com/filmes/victor-como-toda-a-gente-2026",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "15:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 2.98,
-      "plot": "Imbued with Victor Hugo, the actor Robert Zucchini searches for his place between the stage and life. Every evening, he fills theaters by sharing his love of words. Until the day his daughter, whom he hasn’t seen grow up, reappears.",
-      "plot_pt": "Mergulhado na obra de Victor Hugo, o actor Robert Zucchini tenta definir o seu lugar entre o palco e a vida, entre a matéria das palavras e o mundo contemporâneo. Todas as noites, ele enche uma sala parisiense que só o quer ouvir recitar o clássico francês. O reaparecimento da filha, com quem perdera contacto, cria uma brecha emocional na sua melancolia quotidiana. Entre o palco e a vida, o novo filme de Pascal Bonitzer traça um retrato divertido e sensível de um homem confrontado com as contradições do seu tempo.",
-      "title_en": "Hugo",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/victor_1.jpg",
-        "https://medeiafilmes.com/uploads/library/victor-2.jpg",
-        "https://medeiafilmes.com/uploads/library/victor-3.jpg"
-      ],
-      "stills_focus": [
-        29.7,
-        32.4,
-        47.7
-      ],
-      "country": "France",
-      "director_lbxd_slug": "pascal-bonitzer"
-    },
-    {
-      "id": "nimas_stromboli-1950",
-      "title": "Stromboli",
-      "director": "Roberto Rossellini",
-      "year": 1950,
-      "duration": 81,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/5/49485-stromboli-0-500-0-750-crop.jpg?v=0b7d69d524",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/stromboli-1950",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "13:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.84,
-      "plot": "After the end of WWII, a young Lithuanian woman and a young Italian man from Stromboli impulsively marry, but married life on the island is more demanding than she can accept.",
-      "plot_pt": "Karen é uma refugiada. De modo a poder ficar em Itália, ela casa-se com um marinheiro da ilha de Stromboli, na Sicília. Rapidamente, o facto de ambos terem mentalidades diferentes cria conflitos entre o casal. Odiada pelos habitantes da ilha e praticamente ignorada pelo marido, Karen procura forças para sobreviver nesse contexto. Este é o filme que marca a primeira colaboração entre Rossellini e Ingrid Bergman.",
-      "country": "Italy",
-      "director_lbxd_slug": "roberto-rossellini"
-    },
-    {
-      "id": "nimas_casablanca-1942",
-      "title": "Casablanca",
-      "director": "Michael Curtiz",
-      "year": 1942,
-      "duration": 100,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/kq/vf/8s/1p/wOBKAoUJZb5qTsWv5XXvVV2vUzz-0-500-0-750-crop.jpg?v=cdb9b25970",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/casablanca-1942",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "13:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-24",
-          "time": "15:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.28,
-      "plot": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
-      "plot_pt": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/n5/my/ok/gp/casablanca-1920-1920-1080-1080-crop-000000.jpg?v=4292711d08"
-      ],
-      "stills_focus": [
-        46.5
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "michael-curtiz"
-    },
-    {
       "id": "nimas_lawrence-da-arabia-1962",
       "title": "Lawrence da Arábia",
       "director": "David Lean",
@@ -1527,6 +1252,42 @@ window.CINEMA_DATA = {
       ],
       "country": "UK",
       "director_lbxd_slug": "david-lean"
+    },
+    {
+      "id": "nimas_casablanca-1942",
+      "title": "Casablanca",
+      "director": "Michael Curtiz",
+      "year": 1942,
+      "duration": 100,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/kq/vf/8s/1p/wOBKAoUJZb5qTsWv5XXvVV2vUzz-0-500-0-750-crop.jpg?v=cdb9b25970",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "link": "https://medeiafilmes.com/filmes/casablanca-1942",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "13:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "15:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.28,
+      "plot": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
+      "plot_pt": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/n5/my/ok/gp/casablanca-1920-1920-1080-1080-crop-000000.jpg?v=4292711d08"
+      ],
+      "stills_focus": [
+        46.5
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "michael-curtiz"
     },
     {
       "id": "nimas_stalker-1979",
@@ -1584,6 +1345,42 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
+      "id": "nimas_the-grand-budapest-hotel-2014",
+      "title": "The Grand Budapest Hotel",
+      "director": "Wes Anderson",
+      "year": 2014,
+      "duration": 100,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-500-0-750-crop.jpg?v=6ac71cf4ba",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "15:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.23,
+      "plot": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+      "plot_pt": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/iz/zi/e3/3y/45AFDE44-4A07-4ADC-92B3-702BABCBBC05-1920-1920-1080-1080-crop-000000.jpg?v=26cded064b"
+      ],
+      "stills_focus": [
+        34.5
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "wes-anderson"
+    },
+    {
       "id": "nimas_club-kid-2026",
       "title": "Club Kid",
       "director": "Jordan Firstman",
@@ -1596,16 +1393,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "21:15",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "21:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-19",
           "time": "17:30",
@@ -1677,6 +1464,11 @@ window.CINEMA_DATA = {
           "cinema": "nimas"
         },
         {
+          "date": "2026-12-25",
+          "time": "19:00",
+          "cinema": "trindade"
+        },
+        {
           "date": "2026-12-26",
           "time": "21:30",
           "cinema": "nimas"
@@ -1710,40 +1502,43 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "jordan-firstman"
     },
     {
-      "id": "nimas_the-grand-budapest-hotel-2014",
-      "title": "The Grand Budapest Hotel",
-      "director": "Wes Anderson",
-      "year": 2014,
-      "duration": 100,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-500-0-750-crop.jpg?v=6ac71cf4ba",
+      "id": "nimas_guerra-e-paz-1956",
+      "title": "Guerra e Paz",
+      "director": "King Vidor",
+      "year": 1956,
+      "duration": 208,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/0/4/8/45048-war-and-peace-0-500-0-750-crop.jpg?v=15599b4a1e",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Romance",
+        "Drama",
+        "History",
+        "War"
       ],
-      "link": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014",
+      "link": "https://medeiafilmes.com/filmes/guerra-e-paz-1956",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "15:30",
+          "date": "2026-12-20",
+          "time": "10:30",
           "cinema": "nimas"
         },
         {
-          "date": "2026-12-29",
-          "time": "21:30",
+          "date": "2026-12-30",
+          "time": "20:30",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.23,
-      "plot": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
-      "plot_pt": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
+      "rating": 3.38,
+      "plot": "The love story of young Countess Natasha Rostova and Count Pierre Bezukhov is interwoven with the Great Patriotic War of 1812 against Napoleon's invading army.",
+      "plot_pt": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
+      "title_en": "War and Peace",
       "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/iz/zi/e3/3y/45AFDE44-4A07-4ADC-92B3-702BABCBBC05-1920-1920-1080-1080-crop-000000.jpg?v=26cded064b"
+        "https://a.ltrbxd.com/resized/sm/upload/gu/wi/sh/ew/war-and-peace-1920-1920-1080-1080-crop-000000.jpg?v=a68e84dc86"
       ],
       "stills_focus": [
-        34.5
+        21.9
       ],
-      "country": "USA",
-      "director_lbxd_slug": "wes-anderson"
+      "country": "Italy",
+      "director_lbxd_slug": "king-vidor"
     },
     {
       "id": "nimas_fatherland-2026",
@@ -1758,16 +1553,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "16:45",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "17:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-19",
           "time": "14:30",
@@ -1839,6 +1624,16 @@ window.CINEMA_DATA = {
           "cinema": "trindade"
         },
         {
+          "date": "2026-12-25",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "18:00",
+          "cinema": "trindade"
+        },
+        {
           "date": "2026-12-29",
           "time": "17:30",
           "cinema": "nimas"
@@ -1865,45 +1660,6 @@ window.CINEMA_DATA = {
       ],
       "country": "Poland",
       "director_lbxd_slug": "pawel-pawlikowski-1"
-    },
-    {
-      "id": "nimas_guerra-e-paz-1956",
-      "title": "Guerra e Paz",
-      "director": "King Vidor",
-      "year": 1956,
-      "duration": 208,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/0/4/8/45048-war-and-peace-0-500-0-750-crop.jpg?v=15599b4a1e",
-      "genres": [
-        "Romance",
-        "Drama",
-        "History",
-        "War"
-      ],
-      "link": "https://medeiafilmes.com/filmes/guerra-e-paz-1956",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "10:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "20:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.38,
-      "plot": "The love story of young Countess Natasha Rostova and Count Pierre Bezukhov is interwoven with the Great Patriotic War of 1812 against Napoleon's invading army.",
-      "plot_pt": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
-      "title_en": "War and Peace",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/gu/wi/sh/ew/war-and-peace-1920-1920-1080-1080-crop-000000.jpg?v=a68e84dc86"
-      ],
-      "stills_focus": [
-        21.9
-      ],
-      "country": "Italy",
-      "director_lbxd_slug": "king-vidor"
     },
     {
       "id": "nimas_veludo-azul-1986",
@@ -2012,6 +1768,92 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "nathan-fielder"
     },
     {
+      "id": "nimas_cavalo-selvagem-nove-2026",
+      "title": "Cavalo Selvagem Nove",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 118,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:30",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "19:15",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:30",
+          "cinema": "trindade"
+        }
+      ],
+      "rating": 4.09,
+      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "plot_pt": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e Ailín Salas) ameaça transformar a viagem de todos neste paraíso remoto num verdadeiro caos.",
+      "title_en": "Wild Horse Nine",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/b17UWf3LqHgKolQkXckne32qv0.jpg",
+        "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1bf7dbeoTLNFFwk35bmzvgB6knZ.jpg"
+      ],
+      "stills_focus": [
+        23.0,
+        59.3,
+        27.0
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "martin-mcdonagh"
+    },
+    {
+      "id": "nimas_a-vida-de-adele-capitulos-1-e-2-2013",
+      "title": "A Vida de Adèle: Capítulos 1 e 2",
+      "director": "Abdellatif Kechiche",
+      "year": 2013,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/7/6/114576-blue-is-the-warmest-color-0-500-0-750-crop.jpg?v=039edf9ea6",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-vida-de-adele-capitulos-1-e-2-2013",
+      "sessions": [
+        {
+          "date": "2026-12-22",
+          "time": "16:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.18,
+      "plot": "Adèle's life is changed when she meets Emma, a young woman with blue hair, who will allow her to discover desire, to assert herself as a woman and as an adult. In front of others, Adele grows, seeks herself, loses herself, finds herself.",
+      "plot_pt": "Aos 15 anos, Adèle nem sequer questiona este facto: uma rapariga namora com rapazes. A vida dela vai dar uma volta quando conhece Emma, uma rapariga jovem e de cabelo azul, que lhe vai permitir descobrir o desejo e afirmar-se como mulher, e como adulta. Adèle cresce, procura-se a si mesma, perde-se e eventualmente reencontra-se...",
+      "title_en": "Blue Is the Warmest Color",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/lva_photo_hd_24.jpg",
+        "https://medeiafilmes.com/uploads/library/lva_photo_hd_20.jpg"
+      ],
+      "stills_focus": [
+        39.6,
+        37.5
+      ],
+      "country": "Belgium",
+      "director_lbxd_slug": "abdellatif-kechiche-1"
+    },
+    {
       "id": "nimas_morte-em-veneza-1971",
       "title": "Morte em Veneza",
       "director": "Luchino Visconti",
@@ -2089,85 +1931,40 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "jean-renoir"
     },
     {
-      "id": "nimas_cavalo-selvagem-nove-2026",
-      "title": "Cavalo Selvagem Nove",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": 118,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
+      "id": "nimas_uma-mulher-sob-influencia-1974",
+      "title": "Uma Mulher Sob Influência",
+      "director": "John Cassavetes",
+      "year": 1974,
+      "duration": 155,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/2/5/0/2/32502-a-woman-under-the-influence-0-500-0-750-crop.jpg?v=b86a71d9ea",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
+        "Romance",
+        "Drama"
       ],
-      "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
+      "link": "https://medeiafilmes.com/filmes/uma-mulher-sob-influencia-1974",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:15",
+          "date": "2026-12-23",
+          "time": "15:15",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.09,
-      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "plot_pt": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e Ailín Salas) ameaça transformar a viagem de todos neste paraíso remoto num verdadeiro caos.",
-      "title_en": "Wild Horse Nine",
+      "rating": 4.4,
+      "plot": "Mabel Longhetti, desperate and lonely, is married to a Los Angeles municipal construction worker, Nick. Increasingly unstable, especially in the company of others, she craves happiness, but her extremely volatile behavior convinces Nick that she poses a danger to their family and decides to commit her to an institution for six months. Alone with a trio of kids to raise on his own, he awaits her return, which holds more than a few surprises.",
+      "plot_pt": "Devido à indiferença do seu marido e não aguentando a pressão do meio social em que vive, uma mulher cai a pouco e pouco numa espécie de suave loucura. É um dos grandes papéis de Gena Rowlands e um dos mais célebres filmes de Cassavetes.",
+      "title_en": "A Woman Under the Influence",
       "stills": [
-        "https://image.tmdb.org/t/p/w1280/b17UWf3LqHgKolQkXckne32qv0.jpg",
-        "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-        "https://image.tmdb.org/t/p/w1280/1bf7dbeoTLNFFwk35bmzvgB6knZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/uOLcJJYZ3hbFSrKQPDaLhrYnjUv.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZLfWyl8xP8wPnxIX1bvtXAZeqv.jpg",
+        "https://image.tmdb.org/t/p/w1280/6PfevwdU37RmNiE28n8Jupkd0v5.jpg"
       ],
       "stills_focus": [
-        23.0,
-        59.3,
-        27.0
+        30.1,
+        30.0,
+        26.6
       ],
-      "country": "UK",
-      "director_lbxd_slug": "martin-mcdonagh"
-    },
-    {
-      "id": "nimas_a-vida-de-adele-capitulos-1-e-2-2013",
-      "title": "A Vida de Adèle: Capítulos 1 e 2",
-      "director": "Abdellatif Kechiche",
-      "year": 2013,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/7/6/114576-blue-is-the-warmest-color-0-500-0-750-crop.jpg?v=039edf9ea6",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-vida-de-adele-capitulos-1-e-2-2013",
-      "sessions": [
-        {
-          "date": "2026-12-22",
-          "time": "16:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.18,
-      "plot": "Adèle's life is changed when she meets Emma, a young woman with blue hair, who will allow her to discover desire, to assert herself as a woman and as an adult. In front of others, Adele grows, seeks herself, loses herself, finds herself.",
-      "plot_pt": "Aos 15 anos, Adèle nem sequer questiona este facto: uma rapariga namora com rapazes. A vida dela vai dar uma volta quando conhece Emma, uma rapariga jovem e de cabelo azul, que lhe vai permitir descobrir o desejo e afirmar-se como mulher, e como adulta. Adèle cresce, procura-se a si mesma, perde-se e eventualmente reencontra-se...",
-      "title_en": "Blue Is the Warmest Color",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/lva_photo_hd_24.jpg",
-        "https://medeiafilmes.com/uploads/library/lva_photo_hd_20.jpg"
-      ],
-      "stills_focus": [
-        39.6,
-        37.5
-      ],
-      "country": "Belgium",
-      "director_lbxd_slug": "abdellatif-kechiche-1"
+      "country": "USA",
+      "director_lbxd_slug": "john-cassavetes"
     },
     {
       "id": "nimas_a-bola-negra-2026",
@@ -2182,11 +1979,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-19",
           "time": "11:00",
@@ -2236,6 +2028,11 @@ window.CINEMA_DATA = {
           "date": "2026-12-23",
           "time": "21:15",
           "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "21:15",
+          "cinema": "trindade"
         }
       ],
       "rating": 4.32,
@@ -2292,40 +2089,40 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "luchino-visconti"
     },
     {
-      "id": "nimas_uma-mulher-sob-influencia-1974",
-      "title": "Uma Mulher Sob Influência",
-      "director": "John Cassavetes",
-      "year": 1974,
-      "duration": 155,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/2/5/0/2/32502-a-woman-under-the-influence-0-500-0-750-crop.jpg?v=b86a71d9ea",
+      "id": "nimas_viagem-em-italia-1954",
+      "title": "Viagem em Itália",
+      "director": "Roberto Rossellini",
+      "year": 1954,
+      "duration": 97,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/1/2/1/50121-journey-to-italy-0-500-0-750-crop.jpg?v=242f483a5f",
       "genres": [
         "Romance",
         "Drama"
       ],
-      "link": "https://medeiafilmes.com/filmes/uma-mulher-sob-influencia-1974",
+      "link": "https://medeiafilmes.com/filmes/viagem-em-italia-1954",
       "sessions": [
         {
-          "date": "2026-12-23",
-          "time": "15:15",
+          "date": "2026-12-24",
+          "time": "13:00",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.4,
-      "plot": "Mabel Longhetti, desperate and lonely, is married to a Los Angeles municipal construction worker, Nick. Increasingly unstable, especially in the company of others, she craves happiness, but her extremely volatile behavior convinces Nick that she poses a danger to their family and decides to commit her to an institution for six months. Alone with a trio of kids to raise on his own, he awaits her return, which holds more than a few surprises.",
-      "plot_pt": "Devido à indiferença do seu marido e não aguentando a pressão do meio social em que vive, uma mulher cai a pouco e pouco numa espécie de suave loucura. É um dos grandes papéis de Gena Rowlands e um dos mais célebres filmes de Cassavetes.",
-      "title_en": "A Woman Under the Influence",
+      "rating": 3.79,
+      "plot": "Married for eight years with no children, Brits Katherine and Alex Joyce are driving to Italy, their ultimate destination just outside of Naples to sell the villa they have just inherited from his uncle, the villa where they will be staying during their time there. On the drive, they come to the realization that this trip marks the first time that they have truly been alone together, and as such don't really know one another in the true sense.",
+      "plot_pt": "Os Joyce são um casal inglês interpretado por Ingrid Bergman e George Sanders que viaja para Itália com o objectivo de ver uma propriedade perto de Nápoles, recentemente herdada. Rossellini transforma a história de um casal aborrecido a viajar por Itália numa história sobre crueldade e cinismo, à medida que o casamento destas duas personagens se desintegra.",
+      "title_en": "Journey to Italy",
       "stills": [
-        "https://image.tmdb.org/t/p/w1280/uOLcJJYZ3hbFSrKQPDaLhrYnjUv.jpg",
-        "https://image.tmdb.org/t/p/w1280/wZLfWyl8xP8wPnxIX1bvtXAZeqv.jpg",
-        "https://image.tmdb.org/t/p/w1280/6PfevwdU37RmNiE28n8Jupkd0v5.jpg"
+        "https://image.tmdb.org/t/p/w1280/5SDqKj8AfUazPqXvOCDL1nmE8Zb.jpg",
+        "https://image.tmdb.org/t/p/w1280/qRQvhvJmhk8qAqStlOQNqcpqMTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ak2nqz3vlPuBOWFQZK2GCGshWMK.jpg"
       ],
       "stills_focus": [
-        30.1,
-        30.0,
-        26.6
+        33.5,
+        17.0,
+        25.2
       ],
-      "country": "USA",
-      "director_lbxd_slug": "john-cassavetes"
+      "country": "Italy",
+      "director_lbxd_slug": "roberto-rossellini"
     },
     {
       "id": "nimas_tempo-suspenso-2024",
@@ -2375,42 +2172,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "olivier-assayas"
     },
     {
-      "id": "nimas_viagem-em-italia-1954",
-      "title": "Viagem em Itália",
-      "director": "Roberto Rossellini",
-      "year": 1954,
-      "duration": 97,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/1/2/1/50121-journey-to-italy-0-500-0-750-crop.jpg?v=242f483a5f",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/viagem-em-italia-1954",
-      "sessions": [
-        {
-          "date": "2026-12-24",
-          "time": "13:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.79,
-      "plot": "Married for eight years with no children, Brits Katherine and Alex Joyce are driving to Italy, their ultimate destination just outside of Naples to sell the villa they have just inherited from his uncle, the villa where they will be staying during their time there. On the drive, they come to the realization that this trip marks the first time that they have truly been alone together, and as such don't really know one another in the true sense.",
-      "plot_pt": "Os Joyce são um casal inglês interpretado por Ingrid Bergman e George Sanders que viaja para Itália com o objectivo de ver uma propriedade perto de Nápoles, recentemente herdada. Rossellini transforma a história de um casal aborrecido a viajar por Itália numa história sobre crueldade e cinismo, à medida que o casamento destas duas personagens se desintegra.",
-      "title_en": "Journey to Italy",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/5SDqKj8AfUazPqXvOCDL1nmE8Zb.jpg",
-        "https://image.tmdb.org/t/p/w1280/qRQvhvJmhk8qAqStlOQNqcpqMTe.jpg",
-        "https://image.tmdb.org/t/p/w1280/Ak2nqz3vlPuBOWFQZK2GCGshWMK.jpg"
-      ],
-      "stills_focus": [
-        33.5,
-        17.0,
-        25.2
-      ],
-      "country": "Italy",
-      "director_lbxd_slug": "roberto-rossellini"
-    },
-    {
       "id": "nimas_mulholland-drive-2001",
       "title": "Mulholland Drive",
       "director": "David Lynch",
@@ -2455,6 +2216,132 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "david-lynch"
+    },
+    {
+      "id": "nimas_2001-odisseia-no-espaco-1968",
+      "title": "2001 – Odisseia no Espaço",
+      "director": "Stanley Kubrick",
+      "year": 1968,
+      "duration": 149,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/8/7/51987-2001-a-space-odyssey-0-500-0-750-crop.jpg?v=a69c46a272",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Mystery"
+      ],
+      "link": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "11:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.23,
+      "plot": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+      "plot_pt": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no Espaço é aclamado como um dos maiores e mais influentes filmes da história do cinema.",
+      "title_en": "2001: A Space Odyssey",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/6gyZF4SeifiUUYDELkCS8nOqsu2.jpg",
+        "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+        "https://image.tmdb.org/t/p/w1280/spoZUN4X1KiOc5S0plOyGAXLNtb.jpg"
+      ],
+      "stills_focus": [
+        37.6,
+        43.0,
+        39.9
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "stanley-kubrick"
+    },
+    {
+      "id": "nimas_a-casa-encantada-1945",
+      "title": "A Casa Encantada",
+      "director": "Alfred Hitchcock",
+      "year": 1945,
+      "duration": 118,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/4/49484-spellbound-0-500-0-750-crop.jpg?v=4832105dee",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-casa-encantada-1945",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "19:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.81,
+      "plot": "When Dr. Anthony Edwardes arrives at a Vermont mental hospital to replace the outgoing hospital director, Dr. Constance Peterson, a psychoanalyst, discovers Edwardes is actually an impostor. The man confesses that the real Dr. Edwardes is dead and fears he may have killed him, but cannot recall anything. Dr. Peterson, however is convinced his impostor is innocent of the man's murder, and joins him on a quest to unravel his amnesia through psychoanalysis.",
+      "plot_pt": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
+      "title_en": "Spellbound",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/60/2w/wu/32/spellbound-1920-1920-1080-1080-crop-000000.jpg?v=bf25137801"
+      ],
+      "stills_focus": [
+        23.3
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "alfred-hitchcock"
+    },
+    {
+      "id": "nimas_chungking-express-1994",
+      "title": "Chungking Express",
+      "director": "Wong Kar Wai",
+      "year": 1994,
+      "duration": 102,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/6/0/2/45602-chungking-express-0-500-0-750-crop.jpg?v=9475abb05b",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "link": "https://medeiafilmes.com/filmes/chungking-express-1994",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "21:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "14:30",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "21:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "15:30",
+          "cinema": "campo_alegre"
+        }
+      ],
+      "rating": 4.27,
+      "plot": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
+      "plot_pt": "Sob os neons da paisagem urbana de Hong Kong, duas histórias paralelas exploram a melancolia do amor perdido e a inocência das novas paixões. A primeira narrativa segue o agente 223, um polícia que projecta o seu destino numa colecção de latas de ananás cujo prazo de validade expira a 1 de Maio. Um encontro com uma mulher misteriosa que usa uma peruca loira arranca-o do estado de estagnação em que se encontra. A segunda história desenrola-se em torno do agente 663 e do fim da sua relação com uma assistente de bordo, uma tragédia que chega aos ouvidos do empregado de um snack-bar que começa à procura de formas de o animar. Com as suas cores vibrantes e movimento efervescente, Chungking Express marcou o momento de internacionalização de Wong Kar Wai.",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
+        "https://image.tmdb.org/t/p/w1280/hqyA3dCWdc0cCH2Ba8ZhZTjDA8y.jpg",
+        "https://image.tmdb.org/t/p/w1280/u76U7t1v5pulSr8XOEZ4W41xN1x.jpg"
+      ],
+      "stills_focus": [
+        29.2,
+        26.2,
+        38.4
+      ],
+      "country": "Hong Kong",
+      "director_lbxd_slug": "wong-kar-wai"
     },
     {
       "id": "nimas_um-crime-no-expresso-do-oriente-1974",
@@ -2543,135 +2430,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "wong-kar-wai"
     },
     {
-      "id": "nimas_2001-odisseia-no-espaco-1968",
-      "title": "2001 – Odisseia no Espaço",
-      "director": "Stanley Kubrick",
-      "year": 1968,
-      "duration": 149,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/8/7/51987-2001-a-space-odyssey-0-500-0-750-crop.jpg?v=a69c46a272",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Mystery"
-      ],
-      "link": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "11:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.23,
-      "plot": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
-      "plot_pt": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no Espaço é aclamado como um dos maiores e mais influentes filmes da história do cinema.",
-      "title_en": "2001: A Space Odyssey",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/6gyZF4SeifiUUYDELkCS8nOqsu2.jpg",
-        "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-        "https://image.tmdb.org/t/p/w1280/spoZUN4X1KiOc5S0plOyGAXLNtb.jpg"
-      ],
-      "stills_focus": [
-        37.6,
-        43.0,
-        39.9
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "stanley-kubrick"
-    },
-    {
-      "id": "nimas_chungking-express-1994",
-      "title": "Chungking Express",
-      "director": "Wong Kar Wai",
-      "year": 1994,
-      "duration": 102,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/6/0/2/45602-chungking-express-0-500-0-750-crop.jpg?v=9475abb05b",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/chungking-express-1994",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "21:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "15:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2027-01-01",
-          "time": "14:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "21:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "15:30",
-          "cinema": "campo_alegre"
-        }
-      ],
-      "rating": 4.27,
-      "plot": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
-      "plot_pt": "Sob os neons da paisagem urbana de Hong Kong, duas histórias paralelas exploram a melancolia do amor perdido e a inocência das novas paixões. A primeira narrativa segue o agente 223, um polícia que projecta o seu destino numa colecção de latas de ananás cujo prazo de validade expira a 1 de Maio. Um encontro com uma mulher misteriosa que usa uma peruca loira arranca-o do estado de estagnação em que se encontra. A segunda história desenrola-se em torno do agente 663 e do fim da sua relação com uma assistente de bordo, uma tragédia que chega aos ouvidos do empregado de um snack-bar que começa à procura de formas de o animar. Com as suas cores vibrantes e movimento efervescente, Chungking Express marcou o momento de internacionalização de Wong Kar Wai.",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
-        "https://image.tmdb.org/t/p/w1280/hqyA3dCWdc0cCH2Ba8ZhZTjDA8y.jpg",
-        "https://image.tmdb.org/t/p/w1280/u76U7t1v5pulSr8XOEZ4W41xN1x.jpg"
-      ],
-      "stills_focus": [
-        29.2,
-        26.2,
-        38.4
-      ],
-      "country": "Hong Kong",
-      "director_lbxd_slug": "wong-kar-wai"
-    },
-    {
-      "id": "nimas_barry-lyndon-1975",
-      "title": "Barry Lyndon",
-      "director": "Stanley Kubrick",
-      "year": 1975,
-      "duration": 184,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/0f/r6/bn/w7/x2JQCgLjieWOwvImeGtLmuNgsrq-0-500-0-750-crop.jpg?v=9c250ee969",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "link": "https://medeiafilmes.com/filmes/barry-lyndon-1975",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "time": "14:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.42,
-      "plot": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
-      "plot_pt": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/su/h6/e2/cr/barry-lyndon-1920-1920-1080-1080-crop-000000.jpg?v=b70b5426e8"
-      ],
-      "stills_focus": [
-        32.6
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "stanley-kubrick"
-    },
-    {
       "id": "nimas_solaris-1972",
       "title": "Solaris",
       "director": "Andrei Tarkovsky",
@@ -2728,73 +2486,32 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
-      "id": "nimas_shining-1980",
-      "title": "Shining",
+      "id": "nimas_barry-lyndon-1975",
+      "title": "Barry Lyndon",
       "director": "Stanley Kubrick",
-      "year": 1980,
-      "duration": 146,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/7s/m2/bw/d0/caoYMcjUamGoBVy65i1AHJBvdzw-0-500-0-750-crop.jpg?v=88d9d6cce4",
+      "year": 1975,
+      "duration": 184,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/0f/r6/bn/w7/x2JQCgLjieWOwvImeGtLmuNgsrq-0-500-0-750-crop.jpg?v=9c250ee969",
       "genres": [
-        "Horror",
-        "Thriller"
+        "Drama",
+        "History"
       ],
-      "link": "https://medeiafilmes.com/filmes/shining-1980",
+      "link": "https://medeiafilmes.com/filmes/barry-lyndon-1975",
       "sessions": [
         {
-          "date": "2026-12-28",
-          "time": "15:00",
+          "date": "2026-12-27",
+          "time": "14:00",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.21,
-      "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-      "plot_pt": "Jack Torrence, escritor e antigo professor, aceita trabalhar como guarda do Overlook Hotel, um lugar remoto cujo historial de violência explica o clima de tensão que aí se vive. À medida que o próprio Jack fica cada vez mais perturbado e agressivo, o seu filho, Danny, procura usar os seus poderes telepáticos – o “shining” – para estabelecer uma ligação com o exterior. Ainda que classificá-lo como terror psicológico possa ser redutivo, e as ambiguidades do filme tenham dado lugar às mais diversas interpretações, a vontade de Kubrick em explorar o género é inegável: “Há algo de inerentemente errado com a personalidade humana […] As histórias de terror revelam-nos os arquétipos do inconsciente; conseguimos ver o lado negro sem ter de o confrontar directamente”. Baseado no romance homónimo de Stephen King, que Kubrick extrapola largamente, Shining revela a marca do cineasta ao resistir à ideia de um sentido que não seja o do próprio enigma. Segue, pois, o percurso traçado em 2001: Odisseia no Espaço, de que é “precisamente o remake rarefeito e alucinado” (Enrico Ghezzi, Stanley Kubrick, ed. Il Castoro).",
-      "title_en": "The Shining",
+      "rating": 4.42,
+      "plot": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+      "plot_pt": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
       "stills": [
-        "https://medeiafilmes.com/uploads/library/stanley-kubricks-the-shining-at-universals-halloween-horror-nights-2017.jpg",
-        "https://medeiafilmes.com/uploads/library/image.jpeg",
-        "https://medeiafilmes.com/uploads/library/hit-the-road-jack-torrance-drives-his-wife-wendy-and-son-danny-to-the-overlook-hotel.jpg"
+        "https://a.ltrbxd.com/resized/sm/upload/su/h6/e2/cr/barry-lyndon-1920-1920-1080-1080-crop-000000.jpg?v=b70b5426e8"
       ],
       "stills_focus": [
-        38.7,
-        36.6,
-        40.5
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "stanley-kubrick"
-    },
-    {
-      "id": "nimas_dr-estranhoamor-1964",
-      "title": "Dr. Estranhoamor",
-      "director": "Stanley Kubrick",
-      "year": 1964,
-      "duration": 95,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/8/51218-dr-strangelove-or-how-i-learned-to-stop-worrying-and-love--0-500-0-750-crop.jpg?v=c814dfbae0",
-      "genres": [
-        "Comedy",
-        "War"
-      ],
-      "link": "https://medeiafilmes.com/filmes/dr-estranhoamor-1964",
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "time": "19:45",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.3,
-      "plot": "After the insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union, a war room full of politicians, generals and a Russian diplomat all frantically try to stop it.",
-      "plot_pt": "Esta comédia negra sobre o nuclear em plena Guerra Fria é uma das obras-primas de Kubrick, com fabulosas actuações, destacando-se Peter Sellers, que interpreta de forma sublime várias personagens.",
-      "title_en": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/strangelove.jpg",
-        "https://medeiafilmes.com/uploads/library/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb-1964-5.jpg",
-        "https://medeiafilmes.com/uploads/library/mv5bzgqwmzu2mwutmzrjni00zmu5lwe4mdmtmgi2mji1zgvkzdc5xkeyxkfqcgdeqxvynjkxmjm5nzc_v1.jpg"
-      ],
-      "stills_focus": [
-        20.3,
-        37.6,
-        38.0
+        32.6
       ],
       "country": "UK",
       "director_lbxd_slug": "stanley-kubrick"
@@ -2868,6 +2585,78 @@ window.CINEMA_DATA = {
       ],
       "country": "Canada",
       "director_lbxd_slug": "david-cronenberg"
+    },
+    {
+      "id": "nimas_shining-1980",
+      "title": "Shining",
+      "director": "Stanley Kubrick",
+      "year": 1980,
+      "duration": 146,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/7s/m2/bw/d0/caoYMcjUamGoBVy65i1AHJBvdzw-0-500-0-750-crop.jpg?v=88d9d6cce4",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "link": "https://medeiafilmes.com/filmes/shining-1980",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.21,
+      "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "plot_pt": "Jack Torrence, escritor e antigo professor, aceita trabalhar como guarda do Overlook Hotel, um lugar remoto cujo historial de violência explica o clima de tensão que aí se vive. À medida que o próprio Jack fica cada vez mais perturbado e agressivo, o seu filho, Danny, procura usar os seus poderes telepáticos – o “shining” – para estabelecer uma ligação com o exterior. Ainda que classificá-lo como terror psicológico possa ser redutivo, e as ambiguidades do filme tenham dado lugar às mais diversas interpretações, a vontade de Kubrick em explorar o género é inegável: “Há algo de inerentemente errado com a personalidade humana […] As histórias de terror revelam-nos os arquétipos do inconsciente; conseguimos ver o lado negro sem ter de o confrontar directamente”. Baseado no romance homónimo de Stephen King, que Kubrick extrapola largamente, Shining revela a marca do cineasta ao resistir à ideia de um sentido que não seja o do próprio enigma. Segue, pois, o percurso traçado em 2001: Odisseia no Espaço, de que é “precisamente o remake rarefeito e alucinado” (Enrico Ghezzi, Stanley Kubrick, ed. Il Castoro).",
+      "title_en": "The Shining",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/stanley-kubricks-the-shining-at-universals-halloween-horror-nights-2017.jpg",
+        "https://medeiafilmes.com/uploads/library/image.jpeg",
+        "https://medeiafilmes.com/uploads/library/hit-the-road-jack-torrance-drives-his-wife-wendy-and-son-danny-to-the-overlook-hotel.jpg"
+      ],
+      "stills_focus": [
+        38.7,
+        36.6,
+        40.5
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "stanley-kubrick"
+    },
+    {
+      "id": "nimas_dr-estranhoamor-1964",
+      "title": "Dr. Estranhoamor",
+      "director": "Stanley Kubrick",
+      "year": 1964,
+      "duration": 95,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/8/51218-dr-strangelove-or-how-i-learned-to-stop-worrying-and-love--0-500-0-750-crop.jpg?v=c814dfbae0",
+      "genres": [
+        "Comedy",
+        "War"
+      ],
+      "link": "https://medeiafilmes.com/filmes/dr-estranhoamor-1964",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "19:45",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.3,
+      "plot": "After the insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union, a war room full of politicians, generals and a Russian diplomat all frantically try to stop it.",
+      "plot_pt": "Esta comédia negra sobre o nuclear em plena Guerra Fria é uma das obras-primas de Kubrick, com fabulosas actuações, destacando-se Peter Sellers, que interpreta de forma sublime várias personagens.",
+      "title_en": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/strangelove.jpg",
+        "https://medeiafilmes.com/uploads/library/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb-1964-5.jpg",
+        "https://medeiafilmes.com/uploads/library/mv5bzgqwmzu2mwutmzrjni00zmu5lwe4mdmtmgi2mji1zgvkzdc5xkeyxkfqcgdeqxvynjkxmjm5nzc_v1.jpg"
+      ],
+      "stills_focus": [
+        20.3,
+        37.6,
+        38.0
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "stanley-kubrick"
     },
     {
       "id": "nimas_fallen-angels-anjos-caidos-1995",
@@ -3014,68 +2803,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "arnaud-desplechin"
     },
     {
-      "id": "nimas_o-espelho-1974",
-      "title": "O Espelho",
-      "director": "Andrei Tarkovsky",
-      "year": 1975,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/4/51064-mirror-0-500-0-750-crop.jpg?v=88898b6c6e",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/o-espelho-1974",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "22:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.31,
-      "plot": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
-      "plot_pt": "Um filme sobre memória, reflexão e mistério, que agita o espectador até às profundezas da sua alma. Um homem moribundo aos quarenta anos recorda o passado. A sua infância, a mãe, a Guerra, momentos pessoais, o misticismo do quotidiano e aspectos relacionados com a história da Rússia moderna, que se perdem nas preocupações mundanas do dia-a-dia.",
-      "title_en": "Mirror",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/eSZZiDs6Y6dIt5BFNi1Sg3vvSVS.jpg",
-        "https://image.tmdb.org/t/p/w1280/fciks3kQnA4ESOlsMgxXF8iEnY8.jpg",
-        "https://image.tmdb.org/t/p/w1280/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg"
-      ],
-      "stills_focus": [
-        28.0,
-        38.2,
-        44.0
-      ],
-      "country": "USSR",
-      "director_lbxd_slug": "andrei-tarkovsky"
-    },
-    {
-      "id": "nimas_a-vida-e-um-jogo-1961",
-      "title": "A Vida é um Jogo",
-      "director": "Robert Rossen",
-      "year": 1961,
-      "duration": 134,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/9/51179-the-hustler-0-500-0-750-crop.jpg?v=d989cf6c7a",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-vida-e-um-jogo-1961",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "16:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.1,
-      "plot": "Fast Eddie Felson is a small-time pool hustler with a lot of talent but a self-destructive attitude. His bravado causes him to challenge the legendary Minnesota Fats to a high-stakes match.",
-      "plot_pt": "Um dos mais celebrados papéis de Paul Newman, como Eddie Felson, talentoso jogador de snooker, e uma das obras-primas de Robert Rossen, The Hustler, filmado num fabuloso CinemaScope, é uma meditação sombria sobre o êxito e o fracasso, com um olhar humanista sobre pessoas “anormais” que têm algo de extraordinário.",
-      "title_en": "The Hustler",
-      "country": "USA",
-      "director_lbxd_slug": "robert-rossen"
-    },
-    {
       "id": "nimas_eraserhead-no-ceu-tudo-e-perfeito-1977",
       "title": "Eraserhead — No Céu tudo é Perfeito",
       "director": "David Lynch",
@@ -3112,6 +2839,42 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-lynch"
     },
     {
+      "id": "nimas_o-espelho-1974",
+      "title": "O Espelho",
+      "director": "Andrei Tarkovsky",
+      "year": 1975,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/4/51064-mirror-0-500-0-750-crop.jpg?v=88898b6c6e",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/o-espelho-1974",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "22:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.31,
+      "plot": "A dying man in his forties recalls his childhood, his mother, the war and personal moments that tell of and juxtapose pivotal moments in Soviet history with daily life.",
+      "plot_pt": "Um filme sobre memória, reflexão e mistério, que agita o espectador até às profundezas da sua alma. Um homem moribundo aos quarenta anos recorda o passado. A sua infância, a mãe, a Guerra, momentos pessoais, o misticismo do quotidiano e aspectos relacionados com a história da Rússia moderna, que se perdem nas preocupações mundanas do dia-a-dia.",
+      "title_en": "Mirror",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/eSZZiDs6Y6dIt5BFNi1Sg3vvSVS.jpg",
+        "https://image.tmdb.org/t/p/w1280/fciks3kQnA4ESOlsMgxXF8iEnY8.jpg",
+        "https://image.tmdb.org/t/p/w1280/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg"
+      ],
+      "stills_focus": [
+        28.0,
+        38.2,
+        44.0
+      ],
+      "country": "USSR",
+      "director_lbxd_slug": "andrei-tarkovsky"
+    },
+    {
       "id": "nimas_a-amiga-silenciosa-2025",
       "title": "A Amiga Silenciosa",
       "director": "Ildikó Enyedi",
@@ -3145,6 +2908,70 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "ildiko-enyedi"
+    },
+    {
+      "id": "nimas_a-vida-e-um-jogo-1961",
+      "title": "A Vida é um Jogo",
+      "director": "Robert Rossen",
+      "year": 1961,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/9/51179-the-hustler-0-500-0-750-crop.jpg?v=d989cf6c7a",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-vida-e-um-jogo-1961",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "16:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.1,
+      "plot": "Fast Eddie Felson is a small-time pool hustler with a lot of talent but a self-destructive attitude. His bravado causes him to challenge the legendary Minnesota Fats to a high-stakes match.",
+      "plot_pt": "Um dos mais celebrados papéis de Paul Newman, como Eddie Felson, talentoso jogador de snooker, e uma das obras-primas de Robert Rossen, The Hustler, filmado num fabuloso CinemaScope, é uma meditação sombria sobre o êxito e o fracasso, com um olhar humanista sobre pessoas “anormais” que têm algo de extraordinário.",
+      "title_en": "The Hustler",
+      "country": "USA",
+      "director_lbxd_slug": "robert-rossen"
+    },
+    {
+      "id": "nimas_sacanas-sem-lei-2009",
+      "title": "Sacanas Sem Lei",
+      "director": "Quentin Tarantino",
+      "year": 2009,
+      "duration": 153,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/5/2/41352-inglourious-basterds-0-500-0-750-crop.jpg?v=0c74c673e0",
+      "genres": [
+        "War",
+        "Drama",
+        "Thriller"
+      ],
+      "link": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "11:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "21:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.37,
+      "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
+      "plot_pt": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de Shosanna (Mélanie Laurent), uma rapariga judia sobrevivente ao massacre da sua família que acaba em Paris, a gerir um cinema durante a ocupação dos alemães. Nessa sala de cinema, durante a grande estreia de \"O Orgulho da Nação\", um filme de propaganda nazi, em que o próprio Hitler e os principais líderes tinham previsto marcar presença, o grupo dos Sacanas e Shosanna cruzam-se com um objectivo comum: a destruição do III Reich.",
+      "title_en": "Inglourious Basterds",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/3k/ei/4w/1h/inglourious-basterds-1920-1920-1080-1080-crop-000000.jpg?v=8d8456f504"
+      ],
+      "stills_focus": [
+        28.9
+      ],
+      "country": "Germany",
+      "director_lbxd_slug": "quentin-tarantino"
     },
     {
       "id": "nimas_a-mosca-1986",
@@ -3254,42 +3081,74 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "luchino-visconti"
     },
     {
-      "id": "nimas_sacanas-sem-lei-2009",
-      "title": "Sacanas Sem Lei",
-      "director": "Quentin Tarantino",
-      "year": 2009,
-      "duration": 153,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/5/2/41352-inglourious-basterds-0-500-0-750-crop.jpg?v=0c74c673e0",
+      "id": "nimas_twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992",
+      "title": "​Twin Peaks: Os Últimos Sete Dias de Laura Palmer",
+      "director": "David Lynch",
+      "year": 1992,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/xb/qg/78/zd/tOQekTHJmVCgfUYXTb6dLAu6l8W-0-500-0-750-crop.jpg?v=647348df81",
       "genres": [
-        "War",
         "Drama",
-        "Thriller"
+        "Mystery",
+        "Horror"
       ],
-      "link": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009",
+      "link": "https://medeiafilmes.com/filmes/twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992",
       "sessions": [
         {
-          "date": "2027-01-02",
-          "time": "11:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-10",
-          "time": "21:30",
+          "date": "2027-01-03",
+          "time": "16:45",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.37,
-      "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
-      "plot_pt": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de Shosanna (Mélanie Laurent), uma rapariga judia sobrevivente ao massacre da sua família que acaba em Paris, a gerir um cinema durante a ocupação dos alemães. Nessa sala de cinema, durante a grande estreia de \"O Orgulho da Nação\", um filme de propaganda nazi, em que o próprio Hitler e os principais líderes tinham previsto marcar presença, o grupo dos Sacanas e Shosanna cruzam-se com um objectivo comum: a destruição do III Reich.",
-      "title_en": "Inglourious Basterds",
+      "rating": 4.36,
+      "plot": "In the questionable town of Deer Meadow, Washington, FBI Agent Desmond inexplicably disappears while hunting for the man who murdered a teen girl. The killer is never apprehended, and, after experiencing dark visions and supernatural encounters, Agent Dale Cooper chillingly predicts that the culprit will claim another life. Meanwhile, in the more cozy town of Twin Peaks, hedonistic beauty Laura Palmer hangs with lowlifes and seems destined for a grisly fate.",
+      "plot_pt": "Uma cidade pequena e tranquila situada num vale. População: 51.201. Uma morte misteriosa e um inquérito como uma charada. Um diário mantido em segredo, um pacto, um outro eu malévolo e um anel. Sonhos, alucinações, pressentimentos. Histórias de amor efémeras, uma cantora a destilar lembranças de um tempo passado. Um quarto vermelho, linhas brancas e uma adolescente que acaba de incendiar a sua vida? Este é o mundo de Twin Peaks: Fire Walk With Me.",
+      "title_en": "Twin Peaks: Fire Walk with Me",
       "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/3k/ei/4w/1h/inglourious-basterds-1920-1920-1080-1080-crop-000000.jpg?v=8d8456f504"
+        "https://medeiafilmes.com/uploads/library/71555270-firewalkwithme2-1536x864.jpeg",
+        "https://medeiafilmes.com/uploads/library/7c4031aa-firewalkwithme3.jpeg",
+        "https://a.ltrbxd.com/resized/sm/upload/cb/kc/9q/tm/g5G19q0xgkzWEvfcGo1KcL8nQOk-1920-1920-1080-1080-crop-000000.jpg?v=c77496f3f2"
       ],
       "stills_focus": [
-        28.9
+        21.4,
+        31.2,
+        28.0
       ],
-      "country": "Germany",
-      "director_lbxd_slug": "quentin-tarantino"
+      "country": "USA",
+      "director_lbxd_slug": "david-lynch"
+    },
+    {
+      "id": "nimas_a-desaparecida-1956",
+      "title": "A Desaparecida",
+      "director": "John Ford",
+      "year": 1956,
+      "duration": 119,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/5/8/49858-the-searchers-0-500-0-750-crop.jpg?v=51443f7735",
+      "genres": [
+        "Western"
+      ],
+      "link": "https://medeiafilmes.com/filmes/a-desaparecida-1956",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "14:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.94,
+      "plot": "As a Civil War veteran spends years searching for a young niece captured by Indians, his motivation becomes increasingly questionable.",
+      "plot_pt": "Consta que quando o viu, um jovem crítico dos Cahiers, de nome Jean-Luc Godard chorou e disse: “Como posso odiar John Wayne por defender Goldwater [um político conservador] e amá-lo tão ternamente quando de súbito ergue Natalie Wood e a abraça na última bobine?”",
+      "title_en": "The Searchers",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/iob9mpyquocknbhhjfuazrdlggg-1200-1200-675-675-crop-000000.jpg",
+        "https://medeiafilmes.com/uploads/library/the_searchers-455064490-large.jpg"
+      ],
+      "stills_focus": [
+        25.1,
+        48.8
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "john-ford-2"
     },
     {
       "id": "nimas_ludwig-luis-da-baviera-1973",
@@ -3326,43 +3185,6 @@ window.CINEMA_DATA = {
       ],
       "country": "Germany",
       "director_lbxd_slug": "luchino-visconti"
-    },
-    {
-      "id": "nimas_twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992",
-      "title": "​Twin Peaks: Os Últimos Sete Dias de Laura Palmer",
-      "director": "David Lynch",
-      "year": 1992,
-      "duration": 134,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/xb/qg/78/zd/tOQekTHJmVCgfUYXTb6dLAu6l8W-0-500-0-750-crop.jpg?v=647348df81",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Horror"
-      ],
-      "link": "https://medeiafilmes.com/filmes/twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992",
-      "sessions": [
-        {
-          "date": "2027-01-03",
-          "time": "16:45",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.36,
-      "plot": "In the questionable town of Deer Meadow, Washington, FBI Agent Desmond inexplicably disappears while hunting for the man who murdered a teen girl. The killer is never apprehended, and, after experiencing dark visions and supernatural encounters, Agent Dale Cooper chillingly predicts that the culprit will claim another life. Meanwhile, in the more cozy town of Twin Peaks, hedonistic beauty Laura Palmer hangs with lowlifes and seems destined for a grisly fate.",
-      "plot_pt": "Uma cidade pequena e tranquila situada num vale. População: 51.201. Uma morte misteriosa e um inquérito como uma charada. Um diário mantido em segredo, um pacto, um outro eu malévolo e um anel. Sonhos, alucinações, pressentimentos. Histórias de amor efémeras, uma cantora a destilar lembranças de um tempo passado. Um quarto vermelho, linhas brancas e uma adolescente que acaba de incendiar a sua vida? Este é o mundo de Twin Peaks: Fire Walk With Me.",
-      "title_en": "Twin Peaks: Fire Walk with Me",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/71555270-firewalkwithme2-1536x864.jpeg",
-        "https://medeiafilmes.com/uploads/library/7c4031aa-firewalkwithme3.jpeg",
-        "https://a.ltrbxd.com/resized/sm/upload/cb/kc/9q/tm/g5G19q0xgkzWEvfcGo1KcL8nQOk-1920-1920-1080-1080-crop-000000.jpg?v=c77496f3f2"
-      ],
-      "stills_focus": [
-        21.4,
-        31.2,
-        28.0
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "david-lynch"
     },
     {
       "id": "nimas_007-spectre-2015",
@@ -3439,75 +3261,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-cronenberg"
     },
     {
-      "id": "nimas_a-desaparecida-1956",
-      "title": "A Desaparecida",
-      "director": "John Ford",
-      "year": 1956,
-      "duration": 119,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/5/8/49858-the-searchers-0-500-0-750-crop.jpg?v=51443f7735",
-      "genres": [
-        "Western"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-desaparecida-1956",
-      "sessions": [
-        {
-          "date": "2027-01-03",
-          "time": "14:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.94,
-      "plot": "As a Civil War veteran spends years searching for a young niece captured by Indians, his motivation becomes increasingly questionable.",
-      "plot_pt": "Consta que quando o viu, um jovem crítico dos Cahiers, de nome Jean-Luc Godard chorou e disse: “Como posso odiar John Wayne por defender Goldwater [um político conservador] e amá-lo tão ternamente quando de súbito ergue Natalie Wood e a abraça na última bobine?”",
-      "title_en": "The Searchers",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/iob9mpyquocknbhhjfuazrdlggg-1200-1200-675-675-crop-000000.jpg",
-        "https://medeiafilmes.com/uploads/library/the_searchers-455064490-large.jpg"
-      ],
-      "stills_focus": [
-        25.1,
-        48.8
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "john-ford-2"
-    },
-    {
-      "id": "nimas_noites-brancas-1957",
-      "title": "Noites Brancas",
-      "director": "Luchino Visconti",
-      "year": 1957,
-      "duration": 97,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/1/9/1/5/21915-le-notti-bianche-0-500-0-750-crop.jpg?v=edfb7397ac",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/noites-brancas-1957",
-      "sessions": [
-        {
-          "date": "2027-01-04",
-          "time": "15:15",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.0,
-      "plot": "A middle-aged man meets a young woman who is waiting on a canal bridge for her lover's return.",
-      "plot_pt": "Baseado num conto de Dostoievski, o filme conta a história de Mario, um homem solitário que encontra a bela Natalia chorando numa ponte. Ao longo das noites, Natalia conta a Mario a história da sua paixão por um homem misterioso que se hospedou na pensão da sua avó, e de como ele a deixou, há um ano, prometendo voltar. Encantado com a inocência da rapariga, Mario apaixona-se e tenta fazer com que ela esqueça o antigo namorado.",
-      "title_en": "Le Notti Bianche",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/fWkNhudvl6dtEHWSdQD6nl92GnD.jpg",
-        "https://image.tmdb.org/t/p/w1280/2ijE67SW7xwy7hBb1mdsSOTdaxy.jpg",
-        "https://image.tmdb.org/t/p/w1280/dnDosm06hZFRX5ljT0snBrDNCoo.jpg"
-      ],
-      "stills_focus": [
-        43.5,
-        22.4,
-        26.8
-      ],
-      "country": "France",
-      "director_lbxd_slug": "luchino-visconti"
-    },
-    {
       "id": "nimas_o-homem-elefante-1980",
       "title": "O Homem Elefante",
       "director": "David Lynch",
@@ -3542,6 +3295,39 @@ window.CINEMA_DATA = {
       ],
       "country": "USA",
       "director_lbxd_slug": "david-lynch"
+    },
+    {
+      "id": "nimas_uma-historia-de-violencia-2005",
+      "title": "Uma História de Violência",
+      "director": "David Cronenberg",
+      "year": 2005,
+      "duration": 95,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/7g/wl/b8/1g/mz1qCHXxTUJm2AqOdW3IIpwYdo3-0-500-0-750-crop.jpg?v=782f3e510e",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "link": "https://medeiafilmes.com/filmes/uma-historia-de-violencia-2005",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "21:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.73,
+      "plot": "An average family is thrust into the spotlight after the father commits a seemingly self-defense murder at his diner.",
+      "plot_pt": "\"É uma história muito americana, muito peculiar, situada numa determinada cidade [inventada] mas que tem ressonâncias universais.\" – David Cronenberg",
+      "title_en": "A History of Violence",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/zx/qa/h7/ci/a-history-of-violence-1920-1920-1080-1080-crop-000000.jpg?v=59630e3041"
+      ],
+      "stills_focus": [
+        24.8
+      ],
+      "country": "Germany",
+      "director_lbxd_slug": "david-cronenberg"
     },
     {
       "id": "nimas_a-morte-de-um-apostador-chines-1976",
@@ -3581,71 +3367,77 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "john-cassavetes"
     },
     {
-      "id": "nimas_uma-historia-de-violencia-2005",
-      "title": "Uma História de Violência",
-      "director": "David Cronenberg",
-      "year": 2005,
-      "duration": 95,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/7g/wl/b8/1g/mz1qCHXxTUJm2AqOdW3IIpwYdo3-0-500-0-750-crop.jpg?v=782f3e510e",
+      "id": "nimas_noites-brancas-1957",
+      "title": "Noites Brancas",
+      "director": "Luchino Visconti",
+      "year": 1957,
+      "duration": 97,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/1/9/1/5/21915-le-notti-bianche-0-500-0-750-crop.jpg?v=edfb7397ac",
       "genres": [
-        "Thriller",
         "Drama",
-        "Crime"
+        "Romance"
       ],
-      "link": "https://medeiafilmes.com/filmes/uma-historia-de-violencia-2005",
+      "link": "https://medeiafilmes.com/filmes/noites-brancas-1957",
       "sessions": [
         {
           "date": "2027-01-04",
-          "time": "21:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.73,
-      "plot": "An average family is thrust into the spotlight after the father commits a seemingly self-defense murder at his diner.",
-      "plot_pt": "\"É uma história muito americana, muito peculiar, situada numa determinada cidade [inventada] mas que tem ressonâncias universais.\" – David Cronenberg",
-      "title_en": "A History of Violence",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/zx/qa/h7/ci/a-history-of-violence-1920-1920-1080-1080-crop-000000.jpg?v=59630e3041"
-      ],
-      "stills_focus": [
-        24.8
-      ],
-      "country": "Germany",
-      "director_lbxd_slug": "david-cronenberg"
-    },
-    {
-      "id": "nimas_as-badaladas-da-meia-noite-1966",
-      "title": "As Badaladas da Meia-noite",
-      "director": "Orson Welles",
-      "year": 1965,
-      "duration": 119,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/8/3/51183-chimes-at-midnight-0-500-0-750-crop.jpg?v=a70d9fc0b7",
-      "genres": [
-        "History",
-        "Comedy",
-        "Drama",
-        "War"
-      ],
-      "link": "https://medeiafilmes.com/filmes/as-badaladas-da-meia-noite-1966",
-      "sessions": [
-        {
-          "date": "2027-01-05",
-          "time": "19:30",
+          "time": "15:15",
           "cinema": "nimas"
         }
       ],
       "rating": 4.0,
-      "plot": "Henry IV usurps the English throne, sets in motion the factious War of the Roses and now faces a rebellion led by Northumberland scion Hotspur. Henry's heir, Prince Hal, is a ne'er-do-well carouser who drinks and causes mischief with his low-class friends, especially his rotund father figure, John Falstaff. To redeem his title, Hal may have to choose between allegiance to his real father and loyalty to his friend.",
-      "plot_pt": "“A obra de Welles, fiel a Shakespeare neste aspecto, é uma reflexão sobre a própria ideia de Poder: esse excesso de liberdade que ninguém pode perseguir sem encontrar, no fim, a degradação e o ridículo. O Poder é um mal que dá vida apenas àqueles que ainda não a possuem.” – Serge Daney",
-      "title_en": "Chimes at Midnight",
+      "plot": "A middle-aged man meets a young woman who is waiting on a canal bridge for her lover's return.",
+      "plot_pt": "Baseado num conto de Dostoievski, o filme conta a história de Mario, um homem solitário que encontra a bela Natalia chorando numa ponte. Ao longo das noites, Natalia conta a Mario a história da sua paixão por um homem misterioso que se hospedou na pensão da sua avó, e de como ele a deixou, há um ano, prometendo voltar. Encantado com a inocência da rapariga, Mario apaixona-se e tenta fazer com que ela esqueça o antigo namorado.",
+      "title_en": "Le Notti Bianche",
       "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
+        "https://image.tmdb.org/t/p/w1280/fWkNhudvl6dtEHWSdQD6nl92GnD.jpg",
+        "https://image.tmdb.org/t/p/w1280/2ijE67SW7xwy7hBb1mdsSOTdaxy.jpg",
+        "https://image.tmdb.org/t/p/w1280/dnDosm06hZFRX5ljT0snBrDNCoo.jpg"
       ],
       "stills_focus": [
-        28.5
+        43.5,
+        22.4,
+        26.8
       ],
-      "country": "Spain",
-      "director_lbxd_slug": "orson-welles-1"
+      "country": "France",
+      "director_lbxd_slug": "luchino-visconti"
+    },
+    {
+      "id": "nimas_estrada-perdida-1997",
+      "title": "Estrada Perdida",
+      "director": "David Lynch",
+      "year": 1997,
+      "duration": 134,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/25/5e/r1/3t/z6yhgEzGUJaBBgAxoyggRzwLnVM-0-500-0-750-crop.jpg?v=49d0ffd43f",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "link": "https://medeiafilmes.com/filmes/estrada-perdida-1997",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "time": "21:45",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.12,
+      "plot": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
+      "plot_pt": "Fred Madison, um saxofonista de jazz, é acusado de assassinar a sua mulher Renee. No corredor da morte, transforma-se inexplicavelmente num jovem chamado Pete Dayton. Quando Pete é libertado, os caminhos dele e de Fred começam a cruzar-se numa teia de intrigas surrealista e cheia de suspense, orquestrada por um misterioso gangster chamado Dick Laurent.",
+      "title_en": "Lost Highway",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/5v3Iubz9lkZwMEG17j0RHPLcwvx.jpg",
+        "https://image.tmdb.org/t/p/w1280/77GJuRgBByi9TNgGXEex2ZCrHxR.jpg",
+        "https://image.tmdb.org/t/p/w1280/78gVOKZBL4gI2AWXex53q7tFqL3.jpg"
+      ],
+      "stills_focus": [
+        39.5,
+        26.6,
+        33.0
+      ],
+      "country": "France",
+      "director_lbxd_slug": "david-lynch"
     },
     {
       "id": "nimas_days-of-being-wild-dias-selvagens-1990",
@@ -3685,6 +3477,40 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "wong-kar-wai"
     },
     {
+      "id": "nimas_as-badaladas-da-meia-noite-1966",
+      "title": "As Badaladas da Meia-noite",
+      "director": "Orson Welles",
+      "year": 1965,
+      "duration": 119,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/8/3/51183-chimes-at-midnight-0-500-0-750-crop.jpg?v=a70d9fc0b7",
+      "genres": [
+        "History",
+        "Comedy",
+        "Drama",
+        "War"
+      ],
+      "link": "https://medeiafilmes.com/filmes/as-badaladas-da-meia-noite-1966",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "time": "19:30",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 4.0,
+      "plot": "Henry IV usurps the English throne, sets in motion the factious War of the Roses and now faces a rebellion led by Northumberland scion Hotspur. Henry's heir, Prince Hal, is a ne'er-do-well carouser who drinks and causes mischief with his low-class friends, especially his rotund father figure, John Falstaff. To redeem his title, Hal may have to choose between allegiance to his real father and loyalty to his friend.",
+      "plot_pt": "“A obra de Welles, fiel a Shakespeare neste aspecto, é uma reflexão sobre a própria ideia de Poder: esse excesso de liberdade que ninguém pode perseguir sem encontrar, no fim, a degradação e o ridículo. O Poder é um mal que dá vida apenas àqueles que ainda não a possuem.” – Serge Daney",
+      "title_en": "Chimes at Midnight",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/rf/km/nc/cd/Untitled-1-1920-1920-1080-1080-crop-000000.jpg?v=849f1f9488"
+      ],
+      "stills_focus": [
+        28.5
+      ],
+      "country": "Spain",
+      "director_lbxd_slug": "orson-welles-1"
+    },
+    {
       "id": "nimas_a-infancia-de-ivan-1962",
       "title": "A Infância de Ivan",
       "director": "Andrei Tarkovsky",
@@ -3721,41 +3547,41 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
-      "id": "nimas_estrada-perdida-1997",
-      "title": "Estrada Perdida",
-      "director": "David Lynch",
-      "year": 1997,
-      "duration": 134,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/25/5e/r1/3t/z6yhgEzGUJaBBgAxoyggRzwLnVM-0-500-0-750-crop.jpg?v=49d0ffd43f",
+      "id": "nimas_as-tears-go-by-ao-sabor-da-ambicao-1988",
+      "title": "As Tears Go By - Ao Sabor da Ambição",
+      "director": "Wong Kar Wai",
+      "year": 1988,
+      "duration": 102,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/9/7/5/36975-as-tears-go-by-0-500-0-750-crop.jpg?v=69fb90b74c",
       "genres": [
         "Drama",
-        "Thriller",
-        "Mystery"
+        "Crime",
+        "Romance"
       ],
-      "link": "https://medeiafilmes.com/filmes/estrada-perdida-1997",
+      "link": "https://medeiafilmes.com/filmes/as-tears-go-by-ao-sabor-da-ambicao-1988",
       "sessions": [
         {
-          "date": "2027-01-05",
-          "time": "21:45",
+          "date": "2027-01-06",
+          "time": "13:00",
           "cinema": "nimas"
         }
       ],
-      "rating": 4.12,
-      "plot": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
-      "plot_pt": "Fred Madison, um saxofonista de jazz, é acusado de assassinar a sua mulher Renee. No corredor da morte, transforma-se inexplicavelmente num jovem chamado Pete Dayton. Quando Pete é libertado, os caminhos dele e de Fred começam a cruzar-se numa teia de intrigas surrealista e cheia de suspense, orquestrada por um misterioso gangster chamado Dick Laurent.",
-      "title_en": "Lost Highway",
+      "rating": 3.61,
+      "plot": "Mid-level gangster Wah falls in love with his beautiful cousin, but must also continue to protect his volatile partner-in-crime and friend, Fly.",
+      "plot_pt": "Estreia na realização de Wong Kar Wai, Ao Sabor da Ambição é um filme de gangsters à la Scorsese que tem lugar nas ruas de Mongkok, em Hong Kong. Andy Lau interpreta um baixo funcionário da máfia, dividido entre um romance florescente com a sua prima (Maggie Cheung, na primeira de muitas colaborações com o cineasta) e a sua lealdade para com o seu impulsivo parceiro de crime (Jacky Cheung), cujas tentativas imprudentes de ganhar reconhecimento resultam num ciclo de violência que parece não ter fim. Introdução do autor àquele que se tornaria o seu inconfundível estilo visual, o filme fez furor em Cannes pela singularidade dos seus cenários impressionistas e romantismo profano. Como escreveu Nathan Leen no New York Times, Ao Sabor da Ambição é “um filme de Wong Kar Wai do primeiro ao último frame, […] uma obra que encontra o seu propósito num tom (o fatalismo onírico), numa textura (o grunge impressionista), e numa pose (tão, tão cool)”.",
+      "title_en": "As Tears Go By",
       "stills": [
-        "https://image.tmdb.org/t/p/w1280/5v3Iubz9lkZwMEG17j0RHPLcwvx.jpg",
-        "https://image.tmdb.org/t/p/w1280/77GJuRgBByi9TNgGXEex2ZCrHxR.jpg",
-        "https://image.tmdb.org/t/p/w1280/78gVOKZBL4gI2AWXex53q7tFqL3.jpg"
+        "https://image.tmdb.org/t/p/w1280/tEqeyPPBJfyDJl0lO08YiqefYqd.jpg",
+        "https://image.tmdb.org/t/p/w1280/n83htssllqNBIENwXPE1qyzU8l9.jpg",
+        "https://image.tmdb.org/t/p/w1280/f379mzgpUBxVgZs56SJlW93pQ9L.jpg"
       ],
       "stills_focus": [
-        39.5,
-        26.6,
-        33.0
+        20.4,
+        45.7,
+        25.9
       ],
-      "country": "France",
-      "director_lbxd_slug": "david-lynch"
+      "country": "Hong Kong",
+      "director_lbxd_slug": "wong-kar-wai"
     },
     {
       "id": "nimas_experiencia-alucinante-1983",
@@ -3816,43 +3642,6 @@ window.CINEMA_DATA = {
       ],
       "country": "USA",
       "director_lbxd_slug": "victor-fleming"
-    },
-    {
-      "id": "nimas_as-tears-go-by-ao-sabor-da-ambicao-1988",
-      "title": "As Tears Go By - Ao Sabor da Ambição",
-      "director": "Wong Kar Wai",
-      "year": 1988,
-      "duration": 102,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/9/7/5/36975-as-tears-go-by-0-500-0-750-crop.jpg?v=69fb90b74c",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Romance"
-      ],
-      "link": "https://medeiafilmes.com/filmes/as-tears-go-by-ao-sabor-da-ambicao-1988",
-      "sessions": [
-        {
-          "date": "2027-01-06",
-          "time": "13:00",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 3.61,
-      "plot": "Mid-level gangster Wah falls in love with his beautiful cousin, but must also continue to protect his volatile partner-in-crime and friend, Fly.",
-      "plot_pt": "Estreia na realização de Wong Kar Wai, Ao Sabor da Ambição é um filme de gangsters à la Scorsese que tem lugar nas ruas de Mongkok, em Hong Kong. Andy Lau interpreta um baixo funcionário da máfia, dividido entre um romance florescente com a sua prima (Maggie Cheung, na primeira de muitas colaborações com o cineasta) e a sua lealdade para com o seu impulsivo parceiro de crime (Jacky Cheung), cujas tentativas imprudentes de ganhar reconhecimento resultam num ciclo de violência que parece não ter fim. Introdução do autor àquele que se tornaria o seu inconfundível estilo visual, o filme fez furor em Cannes pela singularidade dos seus cenários impressionistas e romantismo profano. Como escreveu Nathan Leen no New York Times, Ao Sabor da Ambição é “um filme de Wong Kar Wai do primeiro ao último frame, […] uma obra que encontra o seu propósito num tom (o fatalismo onírico), numa textura (o grunge impressionista), e numa pose (tão, tão cool)”.",
-      "title_en": "As Tears Go By",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/tEqeyPPBJfyDJl0lO08YiqefYqd.jpg",
-        "https://image.tmdb.org/t/p/w1280/n83htssllqNBIENwXPE1qyzU8l9.jpg",
-        "https://image.tmdb.org/t/p/w1280/f379mzgpUBxVgZs56SJlW93pQ9L.jpg"
-      ],
-      "stills_focus": [
-        20.4,
-        45.7,
-        25.9
-      ],
-      "country": "Hong Kong",
-      "director_lbxd_slug": "wong-kar-wai"
     },
     {
       "id": "nimas_a-historia-da-minha-mulher-2021",
@@ -3955,40 +3744,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "alfred-hitchcock"
     },
     {
-      "id": "nimas_werwulf-2026",
-      "title": "Werwulf",
-      "director": "Robert Eggers",
-      "year": 2026,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
-      "genres": [
-        "Horror"
-      ],
-      "link": "https://medeiafilmes.com/filmes/werwulf-2026",
-      "sessions": [
-        {
-          "date": "2027-01-09",
-          "time": "22:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-13",
-          "time": "22:00",
-          "cinema": "nimas"
-        }
-      ],
-      "plot": "A tale of devotion, damnation and the devil within.",
-      "plot_pt": "Na Inglaterra do século XIII, uma criatura misteriosa assombra os campos envoltos em névoa. Para os aldeões, o folclore local torna-se realidade quando um agricultor vê a sua vida e a sua família ameaçadas por uma força que desafia toda a compreensão humana.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/eu/sz/is/6g/jmW9NkzbpI9vhyxJU2x644Nj7VU-1920-1920-1080-1080-crop-000000.jpg?v=10defc5f45"
-      ],
-      "stills_focus": [
-        14.3
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "robert-eggers"
-    },
-    {
       "id": "nimas_o-beco-do-paraiso-1978",
       "title": "O Beco do Paraíso",
       "director": "Sylvester Stallone",
@@ -4052,40 +3807,39 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-lynch"
     },
     {
-      "id": "nimas_cronicas-de-franca-do-liberty-kansas-evening-sun-2021",
-      "title": "Crónicas de França do Liberty, Kansas, Evening Sun",
-      "director": "Wes Anderson",
-      "year": 2021,
-      "duration": 107,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/1/2/0/7/471207-the-french-dispatch-of-the-liberty-kansas-0-500-0-750-crop.jpg?v=e344a82574",
+      "id": "nimas_werwulf-2026",
+      "title": "Werwulf",
+      "director": "Robert Eggers",
+      "year": 2026,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Horror",
+        "Fantasy"
       ],
-      "link": "https://medeiafilmes.com/filmes/cronicas-de-franca-do-liberty-kansas-evening-sun-2021",
+      "link": "https://medeiafilmes.com/filmes/werwulf-2026",
       "sessions": [
         {
-          "date": "2027-01-11",
+          "date": "2027-01-09",
+          "time": "22:00",
+          "cinema": "nimas"
+        },
+        {
+          "date": "2027-01-13",
           "time": "22:00",
           "cinema": "nimas"
         }
       ],
-      "rating": 3.66,
-      "plot": "The staff of an American magazine based in France puts out its last issue, with stories featuring an artist sentenced to life imprisonment, student riots, and a kidnapping resolved by a chef.",
-      "plot_pt": "Depois da decisão de aguardar um ano pela estreia mundial em Cannes, The French Dispatch parte na sua expedição pela conquista de espectadores. Assim como Um Peixe Fora de Água era em parte um tributo às viagens exploratórias do popular oceanógrafo francês Jacques Cousteau, também o mais recente filme de Wes Anderson é uma homenagem paródica e nostálgica aos editores e jornalistas destemidos e aventurosos de revistas literárias similares a uma The New Yorker, ambientada numa fictícia cidade francesa no século XX. O realizador homenageia o espírito e o tipo específico de “editores de sonho” que davam aos seus escritores e colaboradores uma margem de liberdade que hoje em dia é praticamente uma miragem.",
-      "title_en": "The French Dispatch of the Liberty, Kansas Evening Sun",
+      "plot": "A tale of devotion, damnation and the devil within.",
+      "plot_pt": "Na Inglaterra do século XIII, uma criatura misteriosa assombra os campos envoltos em névoa. Para os aldeões, o folclore local torna-se realidade quando um agricultor vê a sua vida e a sua família ameaçadas por uma força que desafia toda a compreensão humana.",
       "stills": [
-        "https://medeiafilmes.com/uploads/library/e1a3f839e148049135065b480ee1b11d.jpeg",
-        "https://medeiafilmes.com/uploads/library/4b04b5928f5392a23ea69600e266fcd8.jpeg",
-        "https://a.ltrbxd.com/resized/sm/upload/so/sr/fc/im/french%203-1920-1920-1080-1080-crop-000000.jpg?v=c49f740775"
+        "https://a.ltrbxd.com/resized/sm/upload/eu/sz/is/6g/jmW9NkzbpI9vhyxJU2x644Nj7VU-1920-1920-1080-1080-crop-000000.jpg?v=10defc5f45"
       ],
       "stills_focus": [
-        29.6,
-        33.7,
-        18.2
+        14.3
       ],
-      "country": "USA",
-      "director_lbxd_slug": "wes-anderson"
+      "country": "UK",
+      "director_lbxd_slug": "robert-eggers"
     },
     {
       "id": "nimas_nostalgia-1983-1983",
@@ -4121,6 +3875,42 @@ window.CINEMA_DATA = {
       ],
       "country": "Italy",
       "director_lbxd_slug": "andrei-tarkovsky"
+    },
+    {
+      "id": "nimas_cronicas-de-franca-do-liberty-kansas-evening-sun-2021",
+      "title": "Crónicas de França do Liberty, Kansas, Evening Sun",
+      "director": "Wes Anderson",
+      "year": 2021,
+      "duration": 107,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/1/2/0/7/471207-the-french-dispatch-of-the-liberty-kansas-0-500-0-750-crop.jpg?v=e344a82574",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "link": "https://medeiafilmes.com/filmes/cronicas-de-franca-do-liberty-kansas-evening-sun-2021",
+      "sessions": [
+        {
+          "date": "2027-01-11",
+          "time": "22:00",
+          "cinema": "nimas"
+        }
+      ],
+      "rating": 3.66,
+      "plot": "The staff of an American magazine based in France puts out its last issue, with stories featuring an artist sentenced to life imprisonment, student riots, and a kidnapping resolved by a chef.",
+      "plot_pt": "Depois da decisão de aguardar um ano pela estreia mundial em Cannes, The French Dispatch parte na sua expedição pela conquista de espectadores. Assim como Um Peixe Fora de Água era em parte um tributo às viagens exploratórias do popular oceanógrafo francês Jacques Cousteau, também o mais recente filme de Wes Anderson é uma homenagem paródica e nostálgica aos editores e jornalistas destemidos e aventurosos de revistas literárias similares a uma The New Yorker, ambientada numa fictícia cidade francesa no século XX. O realizador homenageia o espírito e o tipo específico de “editores de sonho” que davam aos seus escritores e colaboradores uma margem de liberdade que hoje em dia é praticamente uma miragem.",
+      "title_en": "The French Dispatch of the Liberty, Kansas Evening Sun",
+      "stills": [
+        "https://medeiafilmes.com/uploads/library/e1a3f839e148049135065b480ee1b11d.jpeg",
+        "https://medeiafilmes.com/uploads/library/4b04b5928f5392a23ea69600e266fcd8.jpeg",
+        "https://a.ltrbxd.com/resized/sm/upload/so/sr/fc/im/french%203-1920-1920-1080-1080-crop-000000.jpg?v=c49f740775"
+      ],
+      "stills_focus": [
+        29.6,
+        33.7,
+        18.2
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "wes-anderson"
     },
     {
       "id": "nimas_meia-luz-1944",
@@ -4197,11 +3987,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/ADEUS-MUNDO-CRUEL",
       "sessions": [
         {
-          "date": "2026-12-18",
-          "time": "19:00",
-          "cinema": "fernando"
-        },
-        {
           "date": "2026-12-19",
           "time": "14:30",
           "cinema": "fernando"
@@ -4230,33 +4015,6 @@ window.CINEMA_DATA = {
       "plot": "14-year-old Otto vanishes after writing goodbye letters to his classmates. Everyone thinks he's dead, but his classmate Léna spots him walking the streets one night.",
       "title_en": "Adieu monde cruel",
       "country": "France"
-    },
-    {
-      "id": "fernando_os_quatrocentos_golpes_ciclo_cinema_e_direito_sessa_o_especial",
-      "title": "OS QUATROCENTOS GOLPES - ciclo cinema e direito (sessão especial)",
-      "director": null,
-      "year": 2018,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/5/8/2/476582-cinema-is-coming-to-town-0-500-0-750-crop.jpg?v=cb85e04453",
-      "genres": [
-        "Family",
-        "Drama"
-      ],
-      "festival": null,
-      "link": "https://cinemafernandolopes.pt/OS-QUATROCENTOS-GOLPES-CICLO-CINEMA-E-DIREITO-SESSAO-ESPECIAL",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "21:30",
-          "cinema": "fernando",
-          "labels": [
-            "Sessão especial"
-          ]
-        }
-      ],
-      "plot": "A itinerant cinema comes to Rita’s small town and she has the opportunity to go to the movies for the first time in a long time.",
-      "country": "Brazil",
-      "director_lbxd_slug": "gabriela-queiroz"
     },
     {
       "id": "fernando_o_canto_das_florestas",
@@ -4316,16 +4074,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "18:30",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-19",
           "time": "14:00",
@@ -4410,6 +4158,11 @@ window.CINEMA_DATA = {
           "date": "2026-12-23",
           "time": "21:00",
           "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "21:30",
+          "cinema": "trindade"
         }
       ],
       "rating": 3.71,
@@ -4443,43 +4196,6 @@ window.CINEMA_DATA = {
           "cinema": "fernando"
         }
       ]
-    },
-    {
-      "id": "batalha_sksnoWB149W1qwq8",
-      "title": "A Matter of Life and Death",
-      "director": "Michael Powell e Emeric Pressburger",
-      "year": 1946,
-      "duration": 104,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/3/8/6/9/33869-a-matter-of-life-and-death-0-500-0-750-crop.jpg?v=7da2d41a7b",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Drama",
-        "Fantasy"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/a-matter-of-life-and-death",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "22:15",
-          "cinema": "batalha"
-        }
-      ],
-      "plot_pt": "Ambientado na Segunda Guerra Mundial, este drama romântico com elementos de fantasia acompanha um piloto britânico (David Niven) que, após saltar de um avião sem paraquedas, sobrevive devido a um erro administrativo no Além. Enquanto se apaixona por June (Kim Hunter), a operadora de rádio estadunidense a quem dirigiu as suas últimas palavras antes da queda, vê-se obrigado a defender o direito à vida e ao amor perante um tribunal celestial. Um dos filmes mais celebrados de Powell e Pressburger, A Matter of Life and Death encerra este ciclo sobre a vida, a morte e o que o cinema imagina entre ambas, afirmando-se como uma obra de profundo humanismo e notável inovação formal.",
-      "plot": "A British wartime aviator who cheats death must argue for his life before a celestial court, hoping to prolong his fledgling romance with an American girl.",
-      "country": "UK",
-      "rating": 4.26,
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/bY7DvsYsAODykqUJfkPZA3BHKOd.jpg",
-        "https://image.tmdb.org/t/p/w1280/1Uu7T38ByqvyeT8pQCf2EMShMzf.jpg",
-        "https://image.tmdb.org/t/p/w1280/5HPPIHg9lEyH1rvzi5bAAbo2RxW.jpg"
-      ],
-      "stills_focus": [
-        36.0,
-        20.2,
-        41.3
-      ],
-      "director_lbxd_slug": "emeric-pressburger"
     },
     {
       "id": "batalha_sxn4XgfvHh5DXRZF",
@@ -4925,6 +4641,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5733,6 +5450,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
       "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
       "country": "USA",
       "rating": 3.97,
@@ -5821,7 +5539,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
-      "plot_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964.",
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
       "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "country": "Japan",
       "rating": 4.22,
@@ -6660,11 +6378,6 @@ window.CINEMA_DATA = {
       "link": "https://cinematrindade.pt/pt/filmes/naza",
       "sessions": [
         {
-          "date": "2026-12-18",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-19",
           "time": "14:30",
           "cinema": "trindade"
@@ -6704,6 +6417,11 @@ window.CINEMA_DATA = {
         {
           "date": "2026-12-19",
           "time": "19:30",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "16:00",
           "cinema": "trindade"
         }
       ],
@@ -7456,30 +7174,25 @@ window.CINEMA_DATA = {
     }
   ],
   "directors": {
-    "Frank Borzage": {
-      "lbxd_slug": "frank-borzage",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Frank_Borzage_Best_Dramatic_Director_1929.jpg/500px-Frank_Borzage_Best_Dramatic_Director_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Frank Borzage ( né Borzaga; April 23, 1894 – June 19, 1962) was an American film director and actor. He was the first person to win the Academy Award for Best Director for his film 7th Heaven (1927) at the 1st Academy Awards. Born to Italian and Swiss immigrant parents in Salt Lake City, Borzage began his career as a teenager performing with traveling theater groups throughout the western United States."
-    },
-    "Hiroshi Shimizu": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": "Hiroshi Shimizu  may refer to:"
-    },
-    "Valeria Sarmiento": {
-      "lbxd_slug": "valeria-sarmiento",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Con_valeria_y_Jorge_%28cropped%29.jpg/500px-Con_valeria_y_Jorge_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Valeria Sarmiento (born 29 October 1948) is a film editor, director and screenwriter best known for her work in France, Portugal and her native Chile. She has worked both in film and television, directing 20 feature films, documentaries and television series'. She is the widow of Chilean film director Raúl Ruiz (1941-2011) with whom she collaborated for decades as regular editor and co-writer."
-    },
     "Gene Kelly, Stanley Donen": {
       "lbxd_slug": "stanley-donen",
       "photo": null,
       "bio": null
     },
+    "Frank Borzage": {
+      "lbxd_slug": "frank-borzage",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Frank_Borzage_Best_Dramatic_Director_1929.jpg/500px-Frank_Borzage_Best_Dramatic_Director_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Frank Borzage ( né Borzaga; April 23, 1894 – June 19, 1962) was an American film director and actor. He was the first person to win the Academy Award for Best Director for his film 7th Heaven (1927) at the 1st Academy Awards. Born to Italian and Swiss immigrant parents in Salt Lake City, Borzage began his career as a teenager performing with traveling theater groups throughout the western United States."
+    },
     "Chester Franklin, Frances Marion, Frank Borzage": {
       "lbxd_slug": null,
       "photo": null,
       "bio": null
+    },
+    "Hiroshi Shimizu": {
+      "lbxd_slug": "hiroshi-shimizu-2",
+      "photo": null,
+      "bio": "Hiroshi Shimizu  may refer to:"
     },
     "George Cukor": {
       "lbxd_slug": "george-cukor",
@@ -7586,60 +7299,40 @@ window.CINEMA_DATA = {
       "photo": null,
       "bio": "Tiago Guedes (born 20 June 1971) is a Portuguese filmmaker. Most known for his films The Domain (2019) and Aquí (2026), and the television series Glória (2021)."
     },
-    "David Cronenberg": {
-      "lbxd_slug": "david-cronenberg",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/David_Cronenberg.jpg/500px-David_Cronenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "David Paul Cronenberg (born March 15, 1943) is a Canadian film director, screenwriter, producer and actor. He is a principal originator of the body horror genre, with his films exploring visceral bodily transformation, infectious diseases, and the intertwining of the psychological, physical, and technological. Cronenberg is best known for exploring these themes through sci-fi horror films such as Shivers (1975), Scanners (1981), Videodrome (1983) and The Fly (1986), though he has also directed dramas, psychological thrillers and gangster films."
-    },
-    "Alfred Hitchcock": {
-      "lbxd_slug": "alfred-hitchcock",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Hitchcock%2C_Alfred_02.jpg/500px-Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today."
-    },
-    "Pascal Bonitzer": {
-      "lbxd_slug": "pascal-bonitzer",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Pascal_bonitzer_deauville.jpg/500px-Pascal_bonitzer_deauville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Pascal Bonitzer (French: [bɔnitsɛʁ]; born 1 February 1946) is a French screenwriter, film director, actor, and former film critic for Cahiers du cinéma. Since 1967, he has written for 48 films, appeared in 30 films, and directed 10. He starred in Raúl Ruiz's 1978 film The Suspended Vocation."
-    },
-    "Roberto Rossellini": {
-      "lbxd_slug": "roberto-rossellini",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Roberto_Rossellini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "bio": "Roberto Gastone Zeffiro Rossellini (8 May 1906 – 3 June 1977) was an Italian film director, screenwriter and producer. He was one of the most prominent directors of the Italian neorealist cinema, contributing to the movement with films such as Rome, Open City (1945), Paisan (1946), and Germany, Year Zero (1948). He is also known for his films starring his then wife Ingrid Bergman, Stromboli (1950), Europe '51 (1952), Journey to Italy (1954), Fear (1954) and Joan of Arc at the Stake (1954)."
+    "David Lean": {
+      "lbxd_slug": "david-lean",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg/500px-Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Sir David Lean (25 March 1908 – 16 April 1991) was an English filmmaker and editor, widely considered one of the most important figures of British cinema. He directed the large-scale epics The Bridge on the River Kwai (1957), Lawrence of Arabia (1962), Doctor Zhivago (1965), Ryan's Daughter (1970), and A Passage to India (1984). He also directed the film adaptations of Charles Dickens novels Great Expectations (1946) and Oliver Twist (1948), as well as the romantic drama Brief Encounter (1945)."
     },
     "Michael Curtiz": {
       "lbxd_slug": "michael-curtiz",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Curtiz_1928_portrait.jpg/500px-Curtiz_1928_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Michael Curtiz (; born Manó Kaminer; from 1905 Mihály Kertész; Hungarian: Kertész Mihály; December 25, 1886 –  April 10, 1962) was a Hungarian and American film director, recognized as one of the most prolific directors in history. He directed classic films from the silent era and numerous others during\nHollywood's Golden Age, when the studio system was prevalent. Curtiz was already a well-known director in Europe when Warner Bros."
     },
-    "David Lean": {
-      "lbxd_slug": "david-lean",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg/500px-Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sir David Lean (25 March 1908 – 16 April 1991) was an English filmmaker and editor, widely considered one of the most important figures of British cinema. He directed the large-scale epics The Bridge on the River Kwai (1957), Lawrence of Arabia (1962), Doctor Zhivago (1965), Ryan's Daughter (1970), and A Passage to India (1984). He also directed the film adaptations of Charles Dickens novels Great Expectations (1946) and Oliver Twist (1948), as well as the romantic drama Brief Encounter (1945)."
-    },
     "Andrei Tarkovsky": {
       "lbxd_slug": "andrei-tarkovsky",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrei_tarkovsky_stamp_russia_2007.jpg",
       "bio": "Andrei Arsenyevich Tarkovsky (Russian: Андрей Арсеньевич Тарковский, pronounced [ɐnˈdrʲej ɐrˈsʲenʲjɪvʲɪtɕ tɐrˈkofskʲɪj] ; 4 April 1932 – 29 December 1986) was a Soviet film director and screenwriter of Russian origin. He is widely considered one of the greatest directors in cinema history. His films explore spiritual and metaphysical themes and are known for their slow pacing and long takes, dreamlike visual imagery and preoccupation with nature and memory."
-    },
-    "Jordan Firstman": {
-      "lbxd_slug": "jordan-firstman",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/JordanFirstman%283%29TIFF2026_%28cropped%29.jpg/500px-JordanFirstman%283%29TIFF2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Jordan Firstman (born July 8, 1991) is an American actor, filmmaker, comedian, and singer living in Los Angeles, California. He is known for starring in the feature film Rotting in the Sun (2023) and for writing, directing, and starring in the film Club Kid (2026). Firstman rose to prominence for his short skits, called Impressions, shared on Instagram Live in 2020, during the COVID-19 pandemic."
     },
     "Wes Anderson": {
       "lbxd_slug": "wes-anderson",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Wesley Wales Anderson (born May 1, 1969) is an American filmmaker. His films are known for themes of grief, loss of innocence, and dysfunctional families. Due to his films' eccentricity, distinctive visual and narrative styles, and frequent use of ensemble casts, critics have described Anderson as an auteur."
     },
-    "Pawel Pawlikowski": {
-      "lbxd_slug": "pawel-pawlikowski-1",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg/500px-Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Paweł Aleksander Pawlikowski (Polish: [ˈpavɛw alɛˈksandɛr pavliˈkɔfskʲi]; born 15 September 1957) is a Polish filmmaker. He garnered early praise for a string of documentaries in the 1990s and for his award-winning feature films of the 2000s, Last Resort (2000) and My Summer of Love (2004). His success continued into the 2010s with Ida (2013), which won the Academy Award for Best International Feature Film representing Poland."
+    "Jordan Firstman": {
+      "lbxd_slug": "jordan-firstman",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/JordanFirstman%283%29TIFF2026_%28cropped%29.jpg/500px-JordanFirstman%283%29TIFF2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Jordan Firstman (born July 8, 1991) is an American actor, filmmaker, comedian, and singer living in Los Angeles, California. He is known for starring in the feature film Rotting in the Sun (2023) and for writing, directing, and starring in the film Club Kid (2026). Firstman rose to prominence for his short skits, called Impressions, shared on Instagram Live in 2020, during the COVID-19 pandemic."
     },
     "King Vidor": {
       "lbxd_slug": "king-vidor",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/King_Vidor%2C_American_film_director_%281894-1982%29.jpg/500px-King_Vidor%2C_American_film_director_%281894-1982%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "King Wallis Vidor ( VEE-dor; February 8, 1894 – November 1, 1982) was an American film director, film producer, and screenwriter. His 67-year career spanned the silent and sound eras, with works distinguished by a sympathetic depiction of contemporary social issues. Considered an auteur director, Vidor approached multiple genres and allowed the subject matter to determine the style, often pressing the limits of film-making conventions."
+    },
+    "Pawel Pawlikowski": {
+      "lbxd_slug": "pawel-pawlikowski-1",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg/500px-Pawe%C5%82_Pawlikowski_fot._Aleksandra_Modrzejewska.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Paweł Aleksander Pawlikowski (Polish: [ˈpavɛw alɛˈksandɛr pavliˈkɔfskʲi]; born 15 September 1957) is a Polish filmmaker. He garnered early praise for a string of documentaries in the 1990s and for his award-winning feature films of the 2000s, Last Resort (2000) and My Summer of Love (2004). His success continued into the 2010s with Ida (2013), which won the Academy Award for Best International Feature Film representing Poland."
     },
     "David Lynch": {
       "lbxd_slug": "david-lynch",
@@ -7656,16 +7349,6 @@ window.CINEMA_DATA = {
       "photo": null,
       "bio": null
     },
-    "Luchino Visconti": {
-      "lbxd_slug": "luchino-visconti",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Luchino_Visconti_1972b.jpg/500px-Luchino_Visconti_1972b.jpg",
-      "bio": "Luchino Visconti di Modrone, Count of Lonate Pozzolo (Italian: [luˈkiːno viˈskonti di moˈdroːne]; 2 November 1906 – 17 March 1976) was an Italian filmmaker, theatre and opera director, and screenwriter. He was one of the fathers of cinematic neorealism but later moved towards luxurious, sweeping epics dealing with themes of beauty, decadence, death, and European history, especially the decay of the nobility and the bourgeoisie. Critic Jonathan Jones wrote that \"no one did as much to shape Italian cinema as Luchino Visconti.”\nBorn into a Milanese noble family with close ties to the artistic world, Visconti began his career in France as an assistant director to Jean Renoir."
-    },
-    "Jean Renoir": {
-      "lbxd_slug": "jean-renoir",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jean_Renoir_%281959%29.tif/lossy-page1-500px-Jean_Renoir_%281959%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Jean Renoir (French: [ʁənwaʁ]; 15 September 1894 – 12 February 1979) was a French filmmaker, actor, producer and author. His La Grande Illusion (1937) and The Rules of the Game (1939) are often cited by critics as among the  greatest films ever made. In 2002, he was ranked fourth on the BFI's Sight & Sound poll of the greatest directors."
-    },
     "Martin McDonagh": {
       "lbxd_slug": "martin-mcdonagh",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg/500px-Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -7676,85 +7359,110 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Abdellatif_Kechiche_Cannes_2013.jpg/500px-Abdellatif_Kechiche_Cannes_2013.jpg",
       "bio": "Abdellatif Kechiche (French: [abdɛlatif keʃiʃ]; Arabic: عبد اللطيف كشيش, born 7 December 1960), also known as Abdel Kechiche, is a Tunisian-French filmmaker and actor. Known for his naturalistic style, he has been awarded several times at the César Awards, including Best Film for Games of Love and Chance (2003) and The Secret of the Grain (2007), and the Palme d'Or at the 2013 Cannes Film Festival for his film Blue Is the Warmest Colour."
     },
-    "Javier Calvo, Javier Ambrossi": {
-      "lbxd_slug": "javier-ambrossi",
-      "photo": null,
-      "bio": null
+    "Luchino Visconti": {
+      "lbxd_slug": "luchino-visconti",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Luchino_Visconti_1972b.jpg/500px-Luchino_Visconti_1972b.jpg",
+      "bio": "Luchino Visconti di Modrone, Count of Lonate Pozzolo (Italian: [luˈkiːno viˈskonti di moˈdroːne]; 2 November 1906 – 17 March 1976) was an Italian filmmaker, theatre and opera director, and screenwriter. He was one of the fathers of cinematic neorealism but later moved towards luxurious, sweeping epics dealing with themes of beauty, decadence, death, and European history, especially the decay of the nobility and the bourgeoisie. Critic Jonathan Jones wrote that \"no one did as much to shape Italian cinema as Luchino Visconti.”\nBorn into a Milanese noble family with close ties to the artistic world, Visconti began his career in France as an assistant director to Jean Renoir."
+    },
+    "Jean Renoir": {
+      "lbxd_slug": "jean-renoir",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jean_Renoir_%281959%29.tif/lossy-page1-500px-Jean_Renoir_%281959%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Jean Renoir (French: [ʁənwaʁ]; 15 September 1894 – 12 February 1979) was a French filmmaker, actor, producer and author. His La Grande Illusion (1937) and The Rules of the Game (1939) are often cited by critics as among the  greatest films ever made. In 2002, he was ranked fourth on the BFI's Sight & Sound poll of the greatest directors."
     },
     "John Cassavetes": {
       "lbxd_slug": "john-cassavetes",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/John_Cassavetes_Johnny_Staccato_1959.jpg/500px-John_Cassavetes_Johnny_Staccato_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "John Nicholas Cassavetes (December 9, 1929 – February 3, 1989) was an American filmmaker and actor. He began as an actor in film and television before helping to pioneer modern American independent cinema as a writer and director, often self-financing, producing, and distributing his own films. He received nominations for three Academy Awards, two BAFTA Awards, four Golden Globe Awards, and an Emmy Award."
     },
+    "Javier Calvo, Javier Ambrossi": {
+      "lbxd_slug": "javier-ambrossi",
+      "photo": null,
+      "bio": null
+    },
+    "Roberto Rossellini": {
+      "lbxd_slug": "roberto-rossellini",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Roberto_Rossellini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "bio": "Roberto Gastone Zeffiro Rossellini (8 May 1906 – 3 June 1977) was an Italian film director, screenwriter and producer. He was one of the most prominent directors of the Italian neorealist cinema, contributing to the movement with films such as Rome, Open City (1945), Paisan (1946), and Germany, Year Zero (1948). He is also known for his films starring his then wife Ingrid Bergman, Stromboli (1950), Europe '51 (1952), Journey to Italy (1954), Fear (1954) and Joan of Arc at the Stake (1954)."
+    },
     "Olivier Assayas": {
       "lbxd_slug": "olivier-assayas",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Viennale_2010.10.30_Olivier_Assayas.jpg/500px-Viennale_2010.10.30_Olivier_Assayas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Olivier Assayas (French: [ɔlivje asajas]; born 25 January 1955) is a French film director, screenwriter and film critic. Assayas is known for his eclectic filmography, consisting of slow-burning period pieces, psychological thrillers, neo-noirs, and comedies. He has directed French, Spanish, and English-language films with international casts."
-    },
-    "Sidney Lumet": {
-      "lbxd_slug": "sidney-lumet",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sidney_Lumet_1970.jpg/500px-Sidney_Lumet_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sidney Arthur Lumet ( loo-MET; June 25, 1924 – April 9, 2011) was an American film director. Lumet started his career in theatre before moving to directing television in 1950, and then directing films from 1957, where he gained a reputation for making realistic and gritty New York dramas that focused on the working class, tackled social injustices, and often questioned authority. He received various accolades including an Academy Honorary Award and a Golden Globe Award as well as nominations for nine British Academy Film Awards and a Primetime Emmy Award."
-    },
-    "Wong Kar Wai": {
-      "lbxd_slug": "wong-kar-wai",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Wong Kar-wai  (born 17 July 1958) is a Hong Kong filmmaker. His films are characterised by nonlinear narratives, atmospheric music, and vivid cinematography with bold, saturated colours. An auteur of Hong Kong cinema, Wong frequently appears at international film festivals."
     },
     "Stanley Kubrick": {
       "lbxd_slug": "stanley-kubrick",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg/500px-Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Stanley Kubrick (July 26, 1928 – March 7, 1999) was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers. His films spanned a number of genres and gained recognition for their attention to detail, innovative cinematography, extensive set design, and dark humor."
     },
+    "Alfred Hitchcock": {
+      "lbxd_slug": "alfred-hitchcock",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Hitchcock%2C_Alfred_02.jpg/500px-Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today."
+    },
+    "Wong Kar Wai": {
+      "lbxd_slug": "wong-kar-wai",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Wong Kar-wai  (born 17 July 1958) is a Hong Kong filmmaker. His films are characterised by nonlinear narratives, atmospheric music, and vivid cinematography with bold, saturated colours. An auteur of Hong Kong cinema, Wong frequently appears at international film festivals."
+    },
+    "Sidney Lumet": {
+      "lbxd_slug": "sidney-lumet",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sidney_Lumet_1970.jpg/500px-Sidney_Lumet_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Sidney Arthur Lumet ( loo-MET; June 25, 1924 – April 9, 2011) was an American film director. Lumet started his career in theatre before moving to directing television in 1950, and then directing films from 1957, where he gained a reputation for making realistic and gritty New York dramas that focused on the working class, tackled social injustices, and often questioned authority. He received various accolades including an Academy Honorary Award and a Golden Globe Award as well as nominations for nine British Academy Film Awards and a Primetime Emmy Award."
+    },
     "Ingmar Bergman": {
       "lbxd_slug": "ingmar-bergman",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ingmar_Bergman_%281966%29.jpg/500px-Ingmar_Bergman_%281966%29.jpg",
       "bio": "Ernst Ingmar Bergman (14 July 1918 – 30 July 2007) was a Swedish film and theatre director and screenwriter. He is considered one of the greatest and most important filmmakers in the history of cinema, most notably as a prominent figure of both European film industry and Swedish cinema. His films have been described as \"profoundly personal meditations into the myriad struggles facing the psyche and the soul.\"\nAmong his most acclaimed works are The Seventh Seal (1957), Wild Strawberries (1957), Persona (1966) and Fanny and Alexander (1982), which were included in the 2012 edition of Sight & Sound's Greatest Films of All Time."
+    },
+    "David Cronenberg": {
+      "lbxd_slug": "david-cronenberg",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/David_Cronenberg.jpg/500px-David_Cronenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "David Paul Cronenberg (born March 15, 1943) is a Canadian film director, screenwriter, producer and actor. He is a principal originator of the body horror genre, with his films exploring visceral bodily transformation, infectious diseases, and the intertwining of the psychological, physical, and technological. Cronenberg is best known for exploring these themes through sci-fi horror films such as Shivers (1975), Scanners (1981), Videodrome (1983) and The Fly (1986), though he has also directed dramas, psychological thrillers and gangster films."
     },
     "Arnaud Desplechin": {
       "lbxd_slug": "arnaud-desplechin",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Arnaud_Desplechin_at_TIFF_2025_02.jpg/500px-Arnaud_Desplechin_at_TIFF_2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Arnaud Desplechin (French: [aʁno depləʃɛ̃]; born 31 October 1960) is a French filmmaker. His films usually explore contemporary French society, featuring melodramatic settings or heavily inspired by François Truffaut. He is most known for Esther Kahn (2000), Kings and Queen (2004), A Christmas Tale (2008) and My Golden Days (2015), for the latter he won the César Award for Best Director."
     },
-    "Robert Rossen": {
-      "lbxd_slug": "robert-rossen",
-      "photo": null,
-      "bio": "Robert Rossen (March 16, 1908 – February 18, 1966) was an American screenwriter, film director, and producer whose film career spanned almost three decades. His 1949 film All the King's Men won Oscars for Best Picture, Best Actor and Best Supporting Actress, while Rossen was nominated for the Academy Award for Best Director. He won the Golden Globe for Best Director and the film won the Golden Globe Award for Best Picture."
-    },
     "Ildikó Enyedi": {
       "lbxd_slug": "ildiko-enyedi",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Ildik%C3%B3_Enyedi_at_82nd_Venice_International_Film_Festival-2_%28cropped%29.jpg/500px-Ildik%C3%B3_Enyedi_at_82nd_Venice_International_Film_Festival-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Ildikó Enyedi (born 15 November 1955) is a Hungarian film director and screenwriter. She is best known for directing On Body and Soul, which won the Golden Bear at the 67th Berlin International Film Festival, among other awards, including a nomination for the Academy Award for Best Foreign Language Film, representing Hungary."
+    },
+    "Robert Rossen": {
+      "lbxd_slug": "robert-rossen",
+      "photo": null,
+      "bio": "Robert Rossen (March 16, 1908 – February 18, 1966) was an American screenwriter, film director, and producer whose film career spanned almost three decades. His 1949 film All the King's Men won Oscars for Best Picture, Best Actor and Best Supporting Actress, while Rossen was nominated for the Academy Award for Best Director. He won the Golden Globe for Best Director and the film won the Golden Globe Award for Best Picture."
     },
     "Quentin Tarantino": {
       "lbxd_slug": "quentin-tarantino",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Quentin_Tarantino_by_Gage_Skidmore.jpg/500px-Quentin_Tarantino_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Quentin Jerome Tarantino ( TARR-ən-TEE-noh; born March 27, 1963) is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular culture. His work has earned a cult following alongside critical and commercial success, and he has been named by some as the most influential director of his generation."
     },
-    "Sam Mendes": {
-      "lbxd_slug": "sam-mendes",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sam_Mendes_in_2022-2.jpg/500px-Sam_Mendes_in_2022-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sir Samuel Alexander Mendes  (born 1 August 1965) is a British filmmaker and stage director. Mendes was appointed a CBE for his services to drama in 2000, and he was knighted in 2020 by Queen Elizabeth II. Known for his directorial work on stage and screen, he has received various accolades including an Academy Award, five BAFTA Awards, two Golden Globe Awards, three Olivier Awards and two Tony Awards."
-    },
     "John Ford": {
       "lbxd_slug": "john-ford-2",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/John_Ford_1946.jpg/500px-John_Ford_1946.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "John Martin Feeney (February 1, 1894 – August 31, 1973), better known as John Ford, was an American film director and producer. He is regarded as one of the most important and influential filmmakers during the Golden Age of Hollywood, and was one of the first American directors to be recognized as an auteur. In a career of more than 50 years, he directed over 130 films between 1917 and 1970 (although most of his silent films are now lost), and received a record four Academy Awards for Best Director for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941), and The Quiet Man (1952)."
+    },
+    "Sam Mendes": {
+      "lbxd_slug": "sam-mendes",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sam_Mendes_in_2022-2.jpg/500px-Sam_Mendes_in_2022-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Sir Samuel Alexander Mendes  (born 1 August 1965) is a British filmmaker and stage director. Mendes was appointed a CBE for his services to drama in 2000, and he was knighted in 2020 by Queen Elizabeth II. Known for his directorial work on stage and screen, he has received various accolades including an Academy Award, five BAFTA Awards, two Golden Globe Awards, three Olivier Awards and two Tony Awards."
     },
     "Victor Fleming": {
       "lbxd_slug": "victor-fleming",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Victor_Fleming_%281927_headshot%29.jpg/500px-Victor_Fleming_%281927_headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Victor Lonzo Fleming (February 23, 1889 – January 6, 1949) was an American film director, cinematographer, and producer. His most popular films were the historical drama Gone with the Wind, for which he won an Academy Award for Best Director, and the fantasy film The Wizard of Oz (both 1939). Those films are also in the top 10 of the American Film Institute's 2007 AFI's 100 Years...100 Movies list."
     },
-    "Robert Eggers": {
-      "lbxd_slug": "robert-eggers",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Robert Houston Eggers (born July 7, 1983) is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), and Nosferatu (2024). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology."
-    },
     "Sylvester Stallone": {
       "lbxd_slug": "sylvester-stallone",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "bio": "Sylvester Gardenzio Stallone (born July 6, 1946) is an American actor and film director. He is known for his memorable leading roles as Rocky Balboa in the Rocky franchise and as John Rambo in the Rambo franchise. Stallone has received several accolades, including a Golden Globe Award, a Critics' Choice Movie Award, and the Kennedy Center Honor, and has been nominated for three Academy Awards."
+    },
+    "Robert Eggers": {
+      "lbxd_slug": "robert-eggers",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Robert Houston Eggers (born July 7, 1983) is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), and Nosferatu (2024). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology."
     },
     "Félix de Givry": {
       "lbxd_slug": null,
@@ -7773,11 +7481,6 @@ window.CINEMA_DATA = {
     },
     "Tizza Covi e Rainer Frimmel": {
       "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
-    "Michael Powell e Emeric Pressburger": {
-      "lbxd_slug": "emeric-pressburger",
       "photo": null,
       "bio": null
     },
