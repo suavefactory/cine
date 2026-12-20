@@ -1,104 +1,6 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-19T14:03:49.914773+00:00",
+  "generated": "2026-12-20T14:15:07.073800+00:00",
   "movies": [
-    {
-      "id": "cinemateca_20563",
-      "title": "Cinema Fora da Câmara",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20563",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "11:00",
-          "cinema": "cinemateca"
-        }
-      ]
-    },
-    {
-      "id": "cinemateca_20564",
-      "title": "Singin' in The Rain",
-      "director": "Gene Kelly, Stanley Donen",
-      "year": 1952,
-      "duration": 103,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/xc/8e/3x/nt/nUP6Kna8oiUl2VNbEQ4BJhTcpO8-0-500-0-750-crop.jpg?v=2c7de99ac3",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20564",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 4.35,
-      "plot": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures.",
-      "plot_pt": "Singin' in the Rain (no Brasil, Cantando na Chuva e em Portugal, Serenata à Chuva) é um filme estadunidense do gênero comédia musical, estreado em 1952, dirigido e coreografado por Gene Kelly e Stanley Donen e estrelada por Kelly, Donald O'Connor e Debbie Reynolds. A história do filme retrata o ambiente dos anos 1920s em Hollywood na transição do cinema mudo para o cinema falado.\nO filme ocupa a primeira colocação na Lista dos 25 Maiores Musicais Americanos de todos os tempos, idealizada pelo American Film Institute (AFI) e divulgada em 2006.\nO filme foi um sucesso modesto quando lançado pela primeira vez, com a vitória de O'Connor Melhor como \"melhor ator\" no Globo de Ouro e de Comden e Green no Writers Guild of America, sendo os únicos grandes reconhecimentos.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/8l/xx/8i/v5/singin-in-the-rain-1920-1920-1080-1080-crop-000000.jpg?v=777530184a"
-      ],
-      "stills_focus": [
-        39.5
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "stanley-donen"
-    },
-    {
-      "id": "cinemateca_20603",
-      "title": "Living On Velvet",
-      "director": "Frank Borzage",
-      "year": 1935,
-      "duration": 75,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/3/2/4/3/153243-living-on-velvet-0-500-0-750-crop.jpg?v=7bc6689ba0",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20603",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "19:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.17,
-      "plot": "A lay-about falls for his best friend's fiancee. The two of them run away from a life of privilege to one of middle-class normalcy. When an influx of money enters their life, their differences come to light.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/mw/fo/ff/jm/8xLRyUV9XxXS4X9585SwsqkJVpz-1920-1920-1080-1080-crop-000000.jpg?v=8f7cfe56a4"
-      ],
-      "stills_focus": [
-        30.4
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "frank-borzage"
-    },
-    {
-      "id": "cinemateca_20618",
-      "title": "The Song of Love",
-      "director": "Chester Franklin, Frances Marion, Frank Borzage",
-      "year": 1923,
-      "duration": 96,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20618",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "21:30",
-          "cinema": "cinemateca",
-          "labels": [
-            "Sessão com intervalo entre os dois filmes \r\n\r\nconversa com David Phelps no final da projeção (em inglês)"
-          ]
-        }
-      ]
-    },
     {
       "id": "cinemateca_20619",
       "title": "Nugget Jim's Partner | The Gun Woman",
@@ -613,8 +515,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20641",
@@ -837,16 +738,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/gradiva-2026",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "18:45",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:15",
-          "cinema": "ideal"
-        },
-        {
           "date": "2026-12-20",
           "time": "11:00",
           "cinema": "ideal"
@@ -985,11 +876,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "15:30",
-          "cinema": "campo_alegre"
-        },
         {
           "date": "2026-12-20",
           "time": "18:15",
@@ -1227,11 +1113,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/lawrence-da-arabia-1962",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "20:00",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-25",
           "time": "16:30",
           "cinema": "nimas"
@@ -1268,11 +1149,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/casablanca-1942",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "13:30",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-24",
           "time": "15:00",
           "cinema": "nimas"
@@ -1303,11 +1179,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/stalker-1979",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-26",
           "time": "17:30",
@@ -1359,11 +1230,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "15:30",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-29",
           "time": "21:30",
           "cinema": "nimas"
@@ -1394,21 +1260,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "17:30",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "19:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:30",
-          "cinema": "fernando"
-        },
         {
           "date": "2026-12-20",
           "time": "16:30",
@@ -1554,21 +1405,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "16:45",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "18:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-20",
           "time": "11:30",
@@ -1783,11 +1619,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-21",
           "time": "14:30",
           "cinema": "trindade"
@@ -1980,21 +1811,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "11:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-20",
           "time": "16:00",
@@ -3843,41 +3659,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-lynch"
     },
     {
-      "id": "nimas_werwulf-2026",
-      "title": "Werwulf",
-      "director": "Robert Eggers",
-      "year": 2026,
-      "duration": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
-      "genres": [
-        "Horror",
-        "Fantasy"
-      ],
-      "link": "https://medeiafilmes.com/filmes/werwulf-2026",
-      "sessions": [
-        {
-          "date": "2027-01-09",
-          "time": "22:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2027-01-13",
-          "time": "22:00",
-          "cinema": "nimas"
-        }
-      ],
-      "plot": "A tale of devotion, damnation and the devil within.",
-      "plot_pt": "Na Inglaterra do século XIII, uma criatura misteriosa assombra os campos envoltos em névoa. Para os aldeões, o folclore local torna-se realidade quando um agricultor vê a sua vida e a sua família ameaçadas por uma força que desafia toda a compreensão humana.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/eu/sz/is/6g/jmW9NkzbpI9vhyxJU2x644Nj7VU-1920-1920-1080-1080-crop-000000.jpg?v=10defc5f45"
-      ],
-      "stills_focus": [
-        14.3
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "robert-eggers"
-    },
-    {
       "id": "nimas_nostalgia-1983-1983",
       "title": "Nostalgia (1983)",
       "director": "Andrei Tarkovsky",
@@ -4023,11 +3804,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/ADEUS-MUNDO-CRUEL",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "14:30",
-          "cinema": "fernando"
-        },
-        {
           "date": "2026-12-20",
           "time": "19:00",
           "cinema": "fernando"
@@ -4065,11 +3841,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/O-CANTO-DAS-FLORESTAS",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "16:30",
-          "cinema": "fernando"
-        },
         {
           "date": "2026-12-20",
           "time": "14:30",
@@ -4110,26 +3881,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "14:00",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "18:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "18:30",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-20",
           "time": "14:00",
@@ -4232,95 +3983,6 @@ window.CINEMA_DATA = {
           "cinema": "fernando"
         }
       ]
-    },
-    {
-      "id": "batalha_sxn4XgfvHh5DXRZF",
-      "title": "Ernest and Celestine — Winter Tales",
-      "director": "Julien Chheng e Jean-Christophe Roger",
-      "year": 2017,
-      "duration": 48,
-      "poster": null,
-      "genres": [],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/ernest-e-celestine-contos-de-inverno",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "16:15",
-          "cinema": "batalha"
-        }
-      ],
-      "original_title": "Ernest et Célestine en hiver",
-      "plot_pt": "Baseada nos livros de Gabrielle Vincent, esta coleção de histórias de animação acompanha a improvável amizade entre Ernest, um grande e desajeitado urso, e Célestine, uma pequena e curiosa ratinha. Num mundo onde estas espécies vivem divididas pelo preconceito — os ursos acham que os ratos são excêntricos, os ratos acham que os ursos são conflituosos —, os dois amigos desafiam as regras estabelecidas. Esta compilação reúne quatro episódios da série de 2017, incluindo aventuras ternurentas em cenários de inverno e oferecendo uma visão poética sobre aceitação e solidariedade.",
-      "plot": "Based on the books by Gabrielle Vincent, this collection of animated stories follows the unlikely friendship between Ernest, a big, clumsy bear, and Célestine, a small, curious little mouse. In a world where these creatures live divided by prejudice—bears think mice are eccentric, and mice think bears are confrontational—the two friends defy the established rules. This compilation brings together four episodes from the 2017 series, including heartwarming adventures set in winter landscapes and offering a poetic perspective on acceptance and solidarity.",
-      "country": "França"
-    },
-    {
-      "id": "batalha_srWR3locDluyjv1A",
-      "title": "Wasp",
-      "director": "Andrea Arnold",
-      "year": 2003,
-      "duration": 26,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/0/7/0/7/20707-wasp-0-500-0-750-crop.jpg?v=63cb373c9d",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/01-wasp",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "22:15",
-          "cinema": "batalha"
-        }
-      ],
-      "plot_pt": "Vencedor do Óscar de Melhor Curta-metragem, Wasp segue uma mãe solteira que, após ser convidada para um encontro pela primeira vez em anos, decide não deixar que os filhos se tornem um obstáculo na sua vida amorosa. Acompanhando a luta diária para garantir o mínimo para alimentar as crianças, o filme expõe, de forma subtil, as fissuras de um sistema que empurra as mães trabalhadoras para uma condição de difícil sobrevivência.",
-      "plot": "Zoë is a single mother who lives with her four children in Dartford. She is poor and can't afford to buy food. One day her old flame drives by and asks her to go on a date with him. Scared that he doesn't want to go out with her, she lies and tells him that she is just babysitting the kids. This will be her first date in years.",
-      "country": "UK",
-      "rating": 3.9,
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/8cg5rj2q4ZdVMhIE9xjoNDHFNen.jpg",
-        "https://image.tmdb.org/t/p/w1280/vIb0N8a48co4ol3SahkiDS7ptvw.jpg",
-        "https://image.tmdb.org/t/p/w1280/e9Y9wK1VbQ6rE7J3I6wgv8dzes7.jpg"
-      ],
-      "stills_focus": [
-        41.5,
-        24.8,
-        26.7
-      ],
-      "director_lbxd_slug": "andrea-arnold"
-    },
-    {
-      "id": "batalha_se2Z6ouad6gS42Sn",
-      "title": "Fish Tank",
-      "director": "Andrea Arnold",
-      "year": 2009,
-      "duration": 123,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/qi/51/2f/90/fish-tank-0-500-0-750-crop.jpg?v=d3f97e3b7b",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/02-fish-tank",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "22:15",
-          "cinema": "batalha"
-        }
-      ],
-      "plot_pt": "Vencedor do Prémio do Júri no Festival de Cannes, Fish Tank acompanha Mia, uma adolescente de 15 anos que vive com a mãe alcoólica e a irmã num bairro social de Essex, na Inglaterra. Expulsa da escola e afastada dos amigos, passa os dias oscilando entre as sensações de frustração e isolamento. A inquietação adolescente e a sexualidade emergente atingem um pico aquando da chegada de Connor, o novo namorado da mãe. Com um olhar fortemente orientado para o realismo social, Andrea Arnold constrói uma obra impactante sobre a vivência da juventude num contexto precário.",
-      "plot": "Fifteen-year-old Mia is in a constant state of war with her family and the world around her. When she meets her party-girl mother’s charming new boyfriend Connor, she is amazed to find he returns her attention, and believes he might help her start to make sense of her life.",
-      "country": "Netherlands",
-      "rating": 3.82,
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/4VgiVdd2I3AktHkOpCeSjtP4t8b.jpg",
-        "https://image.tmdb.org/t/p/w1280/kUa5p73cjzDXoqB6SKncfYKmMu2.jpg",
-        "https://image.tmdb.org/t/p/w1280/rxjDSSmwkFF5m65jqYSfB1gO1cO.jpg"
-      ],
-      "stills_focus": [
-        17.0,
-        28.6,
-        43.3
-      ],
-      "director_lbxd_slug": "andrea-arnold"
     },
     {
       "id": "batalha_sLMyw8PSXq20Y1MZ",
@@ -4677,6 +4339,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5485,6 +5148,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
       "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
       "country": "USA",
       "rating": 3.97,
@@ -5573,7 +5237,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
-      "plot_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964.",
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
       "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "country": "Japan",
       "rating": 4.22,
@@ -6400,83 +6064,6 @@ window.CINEMA_DATA = {
       "title_en": "O Canto das Amapolas"
     },
     {
-      "id": "trindade_9535",
-      "title": "Naza",
-      "director": "Yuval Abraham, Rachel Szor",
-      "year": 2026,
-      "duration": 80,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-500-0-750-crop.jpg?v=c34667d5c5",
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/naza",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.38,
-      "plot": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-      "plot_pt": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1920-1920-1080-1080-crop-000000.jpg?v=48df2c0386"
-      ],
-      "stills_focus": [
-        61.2
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "yuval-abraham"
-    },
-    {
-      "id": "trindade_8757",
-      "title": "O Convite",
-      "director": "Olivia Wilde",
-      "year": 2026,
-      "duration": 107,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-500-0-750-crop.jpg?v=ee72905e48",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/o-convite",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "19:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "16:00",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.04,
-      "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
-      "plot_pt": "Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
-      "title_en": "The Invite",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg",
-        "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
-        "https://image.tmdb.org/t/p/w1280/25PFe4nByh8qc9YPZ79YcUhrLiS.jpg"
-      ],
-      "stills_focus": [
-        26.2,
-        28.2,
-        29.0
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "olivia-wilde"
-    },
-    {
       "id": "trindade_10031",
       "title": "O Dia Mais Curto 2026",
       "director": "Matilde Camacho, Alexandre Siqueira, Marcy Page, João Niza Ribeiro",
@@ -6684,6 +6271,36 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "emmanuel-marre"
     },
     {
+      "id": "trindade_9535",
+      "title": "Naza",
+      "director": "Yuval Abraham, Rachel Szor",
+      "year": 2026,
+      "duration": 80,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-500-0-750-crop.jpg?v=c34667d5c5",
+      "genres": [
+        "Documentary"
+      ],
+      "link": "https://cinematrindade.pt/pt/filmes/naza",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "cinema": "trindade"
+        }
+      ],
+      "rating": 4.38,
+      "plot": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
+      "plot_pt": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1920-1920-1080-1080-crop-000000.jpg?v=48df2c0386"
+      ],
+      "stills_focus": [
+        61.2
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "yuval-abraham"
+    },
+    {
       "id": "trindade_9371",
       "title": "Adolescência, Sexo e Morte No Campo Miasma",
       "director": "Jane Schoenbrun",
@@ -6751,6 +6368,43 @@ window.CINEMA_DATA = {
       ],
       "country": "Belgium",
       "director_lbxd_slug": "leos-carax"
+    },
+    {
+      "id": "trindade_8757",
+      "title": "O Convite",
+      "director": "Olivia Wilde",
+      "year": 2026,
+      "duration": 107,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-500-0-750-crop.jpg?v=ee72905e48",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "link": "https://cinematrindade.pt/pt/filmes/o-convite",
+      "sessions": [
+        {
+          "date": "2026-12-25",
+          "time": "16:00",
+          "cinema": "trindade"
+        }
+      ],
+      "rating": 4.04,
+      "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+      "plot_pt": "Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
+      "title_en": "The Invite",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg",
+        "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+        "https://image.tmdb.org/t/p/w1280/25PFe4nByh8qc9YPZ79YcUhrLiS.jpg"
+      ],
+      "stills_focus": [
+        26.2,
+        28.2,
+        29.0
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "olivia-wilde"
     },
     {
       "id": "trindade_10128",
@@ -7150,7 +6804,7 @@ window.CINEMA_DATA = {
     {
       "id": "ideal_o_dia_mais_curto",
       "title": "O DIA MAIS CURTO",
-      "director": "NOVAS CURTAS PORTUGUESAS",
+      "director": null,
       "year": null,
       "duration": null,
       "poster": "https://www.cinemaidealemcasa.pt/wp-content/uploads/ded26418-a929-572d-6d88-ea884ebaf82a.jpg",
@@ -7208,21 +6862,6 @@ window.CINEMA_DATA = {
     }
   ],
   "directors": {
-    "Gene Kelly, Stanley Donen": {
-      "lbxd_slug": "stanley-donen",
-      "photo": null,
-      "bio": null
-    },
-    "Frank Borzage": {
-      "lbxd_slug": "frank-borzage",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Frank_Borzage_Best_Dramatic_Director_1929.jpg/500px-Frank_Borzage_Best_Dramatic_Director_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Frank Borzage ( né Borzaga; April 23, 1894 – June 19, 1962) was an American film director and actor. He was the first person to win the Academy Award for Best Director for his film 7th Heaven (1927) at the 1st Academy Awards. Born to Italian and Swiss immigrant parents in Salt Lake City, Borzage began his career as a teenager performing with traveling theater groups throughout the western United States."
-    },
-    "Chester Franklin, Frances Marion, Frank Borzage": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
     "Hiroshi Shimizu": {
       "lbxd_slug": "hiroshi-shimizu-2",
       "photo": null,
@@ -7232,6 +6871,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "george-cukor",
       "photo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/06/George_Cukor_-_1946.jpg/500px-George_Cukor_-_1946.jpg",
       "bio": "George Dewey Cukor ( KEW-kor; July 7, 1899 – January 24, 1983) was an American film director and producer. He mainly concentrated on comedies and literary adaptations. His career flourished at RKO when David O."
+    },
+    "Frank Borzage": {
+      "lbxd_slug": "frank-borzage",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Frank_Borzage_Best_Dramatic_Director_1929.jpg/500px-Frank_Borzage_Best_Dramatic_Director_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Frank Borzage ( né Borzaga; April 23, 1894 – June 19, 1962) was an American film director and actor. He was the first person to win the Academy Award for Best Director for his film 7th Heaven (1927) at the 1st Academy Awards. Born to Italian and Swiss immigrant parents in Salt Lake City, Borzage began his career as a teenager performing with traveling theater groups throughout the western United States."
     },
     "Ben Sharpsteen": {
       "lbxd_slug": "ben-sharpsteen",
@@ -7518,16 +7162,6 @@ window.CINEMA_DATA = {
       "photo": null,
       "bio": null
     },
-    "Julien Chheng e Jean-Christophe Roger": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
-    "Andrea Arnold": {
-      "lbxd_slug": "andrea-arnold",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Andrea_Arnold_receiving_2024_Carrosse_d%27Or_Award_at_2024_Cannes_Film_Festival_group_%28cropped%29.jpg/500px-Andrea_Arnold_receiving_2024_Carrosse_d%27Or_Award_at_2024_Cannes_Film_Festival_group_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Andrea Patricia Arnold OBE (born 5 April 1961) is an English filmmaker and former actress. She won an Academy Award for her short film Wasp in 2005. Her feature films include Red Road (2006), Fish Tank (2009) and American Honey (2016), all of which have won the Jury Prize at the Cannes Film Festival, while her first documentary feature Cow premiered at the 2021 Cannes Film Festival."
-    },
     "Frank Capra": {
       "lbxd_slug": "frank-capra",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Frank_Capra.jpg/500px-Frank_Capra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -7552,6 +7186,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "paul-thomas-anderson",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Paul_Thomas_Anderson_in_2025.jpg/500px-Paul_Thomas_Anderson_in_2025.jpg",
       "bio": "Paul Thomas Anderson (born June 26, 1970), also known by his initials PTA, is an American filmmaker. Often described as one of the preeminent filmmakers of his generation, he is the recipient of three Academy Awards, three Golden Globe Awards, four BAFTAs, three Critics Choice Awards, and nominations for a Grammy. He is the only person to have won the Academy Award for Best Director and directorial prizes at Europe's three major film festivals: Cannes Film Festival, Venice Film Festival, and the Berlin International Film Festival."
+    },
+    "Andrea Arnold": {
+      "lbxd_slug": "andrea-arnold",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Andrea_Arnold_receiving_2024_Carrosse_d%27Or_Award_at_2024_Cannes_Film_Festival_group_%28cropped%29.jpg/500px-Andrea_Arnold_receiving_2024_Carrosse_d%27Or_Award_at_2024_Cannes_Film_Festival_group_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Andrea Patricia Arnold OBE (born 5 April 1961) is an English filmmaker and former actress. She won an Academy Award for her short film Wasp in 2005. Her feature films include Red Road (2006), Fish Tank (2009) and American Honey (2016), all of which have won the Jury Prize at the Cannes Film Festival, while her first documentary feature Cow premiered at the 2021 Cannes Film Festival."
     },
     "Walter Salles, Daniela Thomas": {
       "lbxd_slug": "walter-salles",
@@ -7778,16 +7417,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg/500px-Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "bio": "Ali Abbasi may refer to:"
     },
-    "Yuval Abraham, Rachel Szor": {
-      "lbxd_slug": "yuval-abraham",
-      "photo": null,
-      "bio": null
-    },
-    "Olivia Wilde": {
-      "lbxd_slug": "olivia-wilde",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg/500px-Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Olivia Jane Cockburn (born March 10, 1984), known professionally as Olivia Wilde, is an American actress and filmmaker. She played Remy \"Thirteen\" Hadley on the medical-drama television series House (2007–2012), and appeared in the action films Tron: Legacy (2010) and Cowboys & Aliens (2011), the romantic drama film Her (2013), the comedy film The Incredible Burt Wonderstone (2013), and the horror film The Lazarus Effect (2015). She made her Broadway debut playing Julia in 1984 (2017)."
-    },
     "Matilde Camacho, Alexandre Siqueira, Marcy Page, João Niza Ribeiro": {
       "lbxd_slug": null,
       "photo": null,
@@ -7823,10 +7452,20 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmanuel_Marre_at_the_2026_Cannes_Film_Festival_02.jpg/500px-Emmanuel_Marre_at_the_2026_Cannes_Film_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Emmanuel Marre (French pronunciation: [emanɥɛl maʁ]; born 1979 or 1980) is a French film director and screenwriter. He is best known for his films Zero Fucks Given (2021) and A Man of His Time (2026), the latter of which won him the Cannes Film Festival Award for Best Screenplay."
     },
+    "Yuval Abraham, Rachel Szor": {
+      "lbxd_slug": "yuval-abraham",
+      "photo": null,
+      "bio": null
+    },
     "Jane Schoenbrun": {
       "lbxd_slug": "jane-schoenbrun",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/JaneSchoenbrun-byPhilipRomano_%28cropped%29.jpg/500px-JaneSchoenbrun-byPhilipRomano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Jane Flannery Schoenbrun (; born February 5, 1987) is an American filmmaker. They are known for directing the films We're All Going to the World's Fair (2021), I Saw the TV Glow (2024), and Teenage Sex and Death at Camp Miasma (2026)."
+    },
+    "Olivia Wilde": {
+      "lbxd_slug": "olivia-wilde",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg/500px-Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Olivia Jane Cockburn (born March 10, 1984), known professionally as Olivia Wilde, is an American actress and filmmaker. She played Remy \"Thirteen\" Hadley on the medical-drama television series House (2007–2012), and appeared in the action films Tron: Legacy (2010) and Cowboys & Aliens (2011), the romantic drama film Her (2013), the comedy film The Incredible Burt Wonderstone (2013), and the horror film The Lazarus Effect (2015). She made her Broadway debut playing Julia in 1984 (2017)."
     },
     "Louis Clichy": {
       "lbxd_slug": "louis-clichy",
@@ -7873,11 +7512,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Judith_Godr%C3%A8che_2007.jpg/500px-Judith_Godr%C3%A8che_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Judith Godrèche (French pronunciation: [ʒydit ɡɔdʁɛʃ]; born 23 March 1972 in Paris) is a French actress, author and feminist activist, who has appeared in more than 30 films."
     },
-    "NOVAS CURTAS PORTUGUESAS": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
     "Talk with Back to Back Theatre": {
       "lbxd_slug": null,
       "photo": null,
@@ -7889,5 +7523,14 @@ window.CINEMA_DATA = {
       "bio": "Back to Back Theatre is an Australian theater company that engages with disabilities on stage. The company is based in Geelong, Victoria. It creates its work nationally and tours around the world."
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "cinema": "Medeia Nimas",
+      "error": "Não foi possível extrair global.data para Nimas"
+    },
+    {
+      "cinema": "Campo Alegre",
+      "error": "Não foi possível extrair global.data para Campo Alegre"
+    }
+  ]
 };
