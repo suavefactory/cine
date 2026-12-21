@@ -116794,8 +116794,7 @@
       "plot_pt": "Em 1977, na Berlim Ocidental, Edda tenta conciliar o trabalho enquanto fotógrafa freelancer com os seus projetos artísticos e as suas responsabilidades de mãe solteira. Quando é contratada, em conjunto com outras fotógrafas, para fazer um retrato da cidade, decide aproveitar a oportunidade para mostrar uma Berlim diferente daquela que os seus clientes esperam. Entre trabalhos precários, exigências familiares e pressões profissionais, a artista luta para defender o seu olhar e a sua autonomia. Pioneira do cinema feminista alemão, a cineasta Helke Sander realiza e protagoniza uma obra singular que navega entre a ficção e o documental."
     },
     "dir_checked": true,
-    "stills": null,
-    "tmdb_id": "188165"
+    "stills": null
   },
   "Removed|1999": {
     "lbxd": {
@@ -117524,5 +117523,13 @@
     ],
     "tmdb_id": "1128752",
     "wiki_tries": 3
+  },
+  "BICHOS A BORDO|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }

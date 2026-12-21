@@ -1,5 +1,5 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-20T14:15:07.073800+00:00",
+  "generated": "2026-12-21T17:46:07.569041+00:00",
   "movies": [
     {
       "id": "cinemateca_20619",
@@ -515,8 +515,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20641",
@@ -739,21 +738,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/gradiva-2026",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "11:00",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "15:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:00",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-21",
           "time": "16:30",
           "cinema": "trindade"
@@ -802,6 +786,46 @@ window.CINEMA_DATA = {
           "date": "2026-12-23",
           "time": "21:00",
           "cinema": "campo_alegre"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "11:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:15",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-31",
@@ -877,11 +901,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "18:15",
-          "cinema": "campo_alegre"
-        },
         {
           "date": "2026-12-27",
           "time": "11:00",
@@ -1168,56 +1187,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "michael-curtiz"
     },
     {
-      "id": "nimas_stalker-1979",
-      "title": "Stalker",
-      "director": "Andrei Tarkovsky",
-      "year": 1979,
-      "duration": 162,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-500-0-750-crop.jpg?v=1852068db9",
-      "genres": [
-        "Drama",
-        "Science Fiction"
-      ],
-      "link": "https://medeiafilmes.com/filmes/stalker-1979",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "17:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "21:00",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:30",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2027-01-06",
-          "time": "21:00",
-          "cinema": "campo_alegre"
-        }
-      ],
-      "rating": 4.39,
-      "plot": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
-      "plot_pt": "Na chamada \"Zona Proibida\" há rumores de que existe um quarto onde os mais íntimos desejos são realizados. Um badalado escritor e um professor autoritário partem em busca deste quarto, cada um com as suas razões, que preferem não revelar. São guiados por Stalker – o guia da Zona, que é tanto um santo tolo como o apóstolo de uma nova fé.",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg",
-        "https://image.tmdb.org/t/p/w1280/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
-        "https://image.tmdb.org/t/p/w1280/3djnplHuJZmmFTTCA7CiETSR9E.jpg"
-      ],
-      "stills_focus": [
-        34.8,
-        41.3,
-        54.6
-      ],
-      "country": "USSR",
-      "director_lbxd_slug": "andrei-tarkovsky"
-    },
-    {
       "id": "nimas_the-grand-budapest-hotel-2014",
       "title": "The Grand Budapest Hotel",
       "director": "Wes Anderson",
@@ -1261,26 +1230,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "16:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "17:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:45",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-21",
           "time": "17:15",
@@ -1327,6 +1276,16 @@ window.CINEMA_DATA = {
           "cinema": "nimas"
         },
         {
+          "date": "2026-12-28",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
           "date": "2026-12-30",
           "time": "13:30",
           "cinema": "nimas"
@@ -1370,11 +1329,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/guerra-e-paz-1956",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "10:30",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-30",
           "time": "20:30",
           "cinema": "nimas"
@@ -1406,31 +1360,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "11:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "16:45",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "17:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-21",
           "time": "16:45",
@@ -1468,13 +1397,43 @@ window.CINEMA_DATA = {
         },
         {
           "date": "2026-12-25",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-25",
           "time": "18:00",
           "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:45",
+          "cinema": "ideal"
         },
         {
           "date": "2026-12-29",
           "time": "17:30",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:45",
+          "cinema": "ideal"
         },
         {
           "date": "2027-01-05",
@@ -1513,11 +1472,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/veludo-azul-1986",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-26",
           "time": "14:00",
@@ -1812,11 +1766,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-21",
           "time": "21:15",
@@ -3805,16 +3754,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/ADEUS-MUNDO-CRUEL",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "19:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:00",
-          "cinema": "fernando"
-        },
-        {
           "date": "2026-12-22",
           "time": "19:00",
           "cinema": "fernando"
@@ -3842,16 +3781,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/O-CANTO-DAS-FLORESTAS",
       "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "16:00",
-          "cinema": "fernando"
-        },
         {
           "date": "2026-12-22",
           "time": "17:00",
@@ -3883,36 +3812,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "14:00",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "18:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "18:30",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "21:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-21",
           "time": "18:30",
           "cinema": "ideal"
@@ -3948,9 +3847,49 @@ window.CINEMA_DATA = {
           "cinema": "fernando"
         },
         {
+          "date": "2026-12-24",
+          "time": "16:45",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
           "date": "2026-12-25",
           "time": "21:30",
           "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:00",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "21:15",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:30",
+          "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:30",
+          "cinema": "ideal"
         }
       ],
       "rating": 3.71,
@@ -3964,86 +3903,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "andrey-zvyagintsev-1"
-    },
-    {
-      "id": "fernando_the_loneliest_man_in_town",
-      "title": "The Loneliest Man In Town",
-      "director": "Tizza Covi e Rainer Frimmel",
-      "year": 2026,
-      "duration": 86,
-      "poster": "https://freight.cargo.site/t/original/i/0661c206091747b268eb1ae6fa618fd79106f50daaf3a95e62ce6c1a7f7df2e1/THELONELIESTMANINTOWN_site-1.jpg",
-      "genres": [
-        "Documentário"
-      ],
-      "festival": null,
-      "link": "https://cinemafernandolopes.pt/THE-LONELIEST-MAN-IN-TOWN",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "14:15",
-          "cinema": "fernando"
-        }
-      ]
-    },
-    {
-      "id": "batalha_sLMyw8PSXq20Y1MZ",
-      "title": "It’s a Wonderful Life",
-      "director": "Frank Capra",
-      "year": 1946,
-      "duration": 130,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-500-0-750-crop.jpg?v=64b72dd083",
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Drama"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/its-a-wonderful-life",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "12:15",
-          "cinema": "batalha"
-        }
-      ],
-      "plot_pt": "Um dos clássicos de Natal mais adorados de sempre, It’s a Wonderful Life acompanha George Bailey (James Stewart), que dedicou a vida a ajudar a comunidade de Bedford Falls, sacrificando os seus próprios sonhos para manter o negócio familiar de empréstimos e travar o controlo do ganancioso Mr. Potter sobre a cidade. Na véspera de Natal, perante uma crise financeira e o desespero pessoal, George pondera o suicídio. É então visitado pelo seu anjo da guarda, que lhe mostra o impacto da sua existência e como seria o mundo sem ele.",
-      "plot": "A holiday favourite for generations... George Bailey has spent his entire life giving to the people of Bedford Falls. All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company. But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-      "country": "USA",
-      "rating": 4.45,
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/3q35nBLCIdEbxYfsr7D5ocYQXKz.jpg",
-        "https://image.tmdb.org/t/p/w1280/rqmE0aFFerz8E8PkGOKPAoIY5Ax.jpg",
-        "https://image.tmdb.org/t/p/w1280/rUITLSnNLW0JAIkZ99bS8wyCfVb.jpg"
-      ],
-      "stills_focus": [
-        28.5,
-        43.7,
-        14.2
-      ],
-      "director_lbxd_slug": "frank-capra"
-    },
-    {
-      "id": "batalha_se9rmDJCiASmVFc9",
-      "title": "The Heart’s Root",
-      "director": "Paulo Rocha",
-      "year": 2000,
-      "duration": 114,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/7/2/2/0/1/172201-the-hearts-root-0-500-0-750-crop.jpg?v=0fd72a8ec0",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://www.batalhacentrodecinema.pt/filmes/a-raiz-do-coracao",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "18:15",
-          "cinema": "batalha"
-        }
-      ],
-      "original_title": "A Raiz do Coração",
-      "plot_pt": "Em tom de fábula urbana, esta comédia musical imagina uma Lisboa no então futuro próximo de2010. Catão, político nacionalista, carismático e sem escrúpulos, desenvolve uma obsessão por Sílvia, uma jovem trans protegida por Ju, figura enigmática que sobrevive através de pequenas chantagens. Quando fotografias comprometedoras de Catão começam a circular entre os partidos da oposição, o seu interesse por Sílvia ameaça pôr em causa a carreira política. Uma das últimas obras de Paulo Rocha, A Raiz do Coração evidencia a experimentação que caracteriza a segunda metade da filmografia do cineasta.\nSessão seguida de conversa com Regina Guimarães (argumentista do filme) e Raquel Morais (Cinemateca Portuguesa)",
-      "plot": "Set in the Lisbon during the festivities of Saint Anthony, the patron saint of lovers and the old town. The story is about Cato, a nationalist politician who is charismatic and unscrupulous. He obsessively pursues Silvia, a mystical and mysterious young transvestite whom he meets at the festival. When Silvia runs into Vicente, a policeman who arrests transvestites and threatens them, Silvia must look towards blackmail to save herself. Compromising photos of Cato start to emerge among opposition parties and he must do all in his power to save his political career.",
-      "country": "France",
-      "director_lbxd_slug": "paulo-rocha-1"
     },
     {
       "id": "batalha_s8MADmCVK3PW3UkA",
@@ -4340,6 +4199,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5148,6 +5008,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
       "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
       "country": "USA",
       "rating": 3.97,
@@ -5236,7 +5097,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
-      "plot_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964.",
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
       "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "country": "Japan",
       "rating": 4.22,
@@ -6063,53 +5924,6 @@ window.CINEMA_DATA = {
       "title_en": "O Canto das Amapolas"
     },
     {
-      "id": "trindade_10031",
-      "title": "O Dia Mais Curto 2026",
-      "director": "Matilde Camacho, Alexandre Siqueira, Marcy Page, João Niza Ribeiro",
-      "year": 2026,
-      "duration": 65,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinematrindade.pt/pt/filmes/o-dia-mais-curto-2026",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "19:30",
-          "cinema": "trindade"
-        }
-      ]
-    },
-    {
-      "id": "trindade_10190",
-      "title": "Everytime",
-      "director": "Sandra Wollner",
-      "year": 2026,
-      "duration": 119,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/9/4/7/1518947-everytime-0-500-0-750-crop.jpg?v=5980567fe9",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/everytime",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "21:15",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 3.81,
-      "plot": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
-      "plot_pt": "Uma tragédia une uma mãe, a sua filha mais nova e o namorado da filha mais velha. Um ano após os funestos acontecimentos em Berlim que interromperam o plano de férias da família, os três fazem a adiada viagem à ilha de Tenerife. Sob o sol das Canárias, passado e presente dialogam, numa tentativa de ultrapassar o luto.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/alternative-backdrop/1/5/1/8/9/4/7/tmdb/ckFYFEIgqGF1u5mDMevwFqSyuSO-1920-1920-1080-1080-crop-000000.jpg?v=fe8ece2694"
-      ],
-      "stills_focus": [
-        34.8
-      ],
-      "country": "Austria",
-      "director_lbxd_slug": "sandra-wollner"
-    },
-    {
       "id": "trindade_2415",
       "title": "Anjos Caídos",
       "director": "Wong Kar-Wai",
@@ -6769,54 +6583,104 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "rodrigo-sorogoyen"
     },
     {
-      "id": "ideal_mem_ria_de_rapariga",
-      "title": "MEMÓRIA DE RAPARIGA",
-      "director": "Judith Godrèche",
-      "year": 2026,
-      "duration": 117,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/9/1/0/9/6/1391096-a-girls-story-0-500-0-750-crop.jpg?v=906f5fa6aa",
-      "genres": [
-        "Drama"
-      ],
-      "festival": null,
-      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=75655",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "14:00",
-          "cinema": "ideal"
-        }
-      ],
-      "rating": 3.3,
-      "plot": "During a book signing in Normandy, Annie Ernaux, 70, revisits her memories of the summer of 1958, when she was 17. That summer, she left her hometown to work as a camp counsellor. At the first party, the head counsellor set out to deflower her. Finding him handsome, she lets him do it, as if against her will... Her body becomes a foreign place for her, an offering to be sacrificed.",
-      "plot_pt": "O César de melhor atriz secundária (em francês: César de la meilleure actrice dans un second rôle) é um prémio cinematográfico atribuído anualmente desde 1976, pela academia dos Césares, à melhor atriz num papel secundário de um filme de produção francesa.\nAlgumas atrizes venceram esta categoria mais de uma vez:\n\nTrês vezes: Dominique Blanc (1991, 1993, 1999)\nDuas vezes: Marie-France Pisier (1976, 1977), Nathalie Baye (1981, 1982), Suzanne Flon (1984, 1990), Valérie Lemercier (1994, 2007), Annie Girardot (1996, 2002), Julie Depardieu (2004, 2008) e Anne Alvaro (2001, 2011)\nA atriz que mais vezes foi nomeada a este prémio é Dominique Blanc, obtendo no total 5 nomeações. Seguidas por:\n\n4 nomeações: Noémie Lvovsky, Stéphane Audran, Dominique Lavanant, Karin Viard;\n3 nomeações: Julie Depardieu, Valérie Lemercier, Danielle Darrieux, Agnès Jaoui, Line Renaud, Catherine Frot, Marie Trintignant;\n2 nomeações: Isabelle Nanty, Ludivine Sagnier, Myriam Boyer,  Mylène Demongeot, Anne Consigny, Jeanne Balibar, Clémentine Célarié, Michèle Laroque, Nelly Borgeaud, Bernadette Lafont, Hélène Vincent, Nicole Garcia, Annie Girardot, Judith Godrèche, Suzanne Flon, Carmen Maura.\nEm 2015, a atriz Kristen Stewart fez história ao ser a primeira atriz norte-americana indicada ao César em 30 anos.",
-      "title_en": "A Girl’s Story",
-      "stills": [
-        "https://a.ltrbxd.com/resized/alternative-backdrop/1/3/9/1/0/9/6/tmdb/lOZJaGCrDUO5NK6PBQ3IhhoVR2z-1920-1920-1080-1080-crop-000000.jpg?v=94f9418989"
-      ],
-      "stills_focus": [
-        44.9
-      ],
-      "country": "France",
-      "director_lbxd_slug": "judith-godreche"
-    },
-    {
-      "id": "ideal_o_dia_mais_curto",
-      "title": "O DIA MAIS CURTO",
+      "id": "ideal_bichos_a_bordo",
+      "title": "BICHOS A BORDO",
       "director": null,
       "year": null,
       "duration": null,
-      "poster": "https://www.cinemaidealemcasa.pt/wp-content/uploads/ded26418-a929-572d-6d88-ea884ebaf82a.jpg",
+      "poster": "https://www.cinemaidealemcasa.pt/wp-content/uploads/bichos.jpg",
       "genres": [],
       "festival": null,
-      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=51626",
+      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=77861",
       "sessions": [
         {
-          "date": "2026-12-20",
-          "time": "21:15",
+          "date": "2026-12-29",
+          "time": "11:00",
           "cinema": "ideal"
         }
       ]
+    },
+    {
+      "id": "ideal_wild_horse_nine",
+      "title": "WILD HORSE NINE",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "festival": null,
+      "link": "https://bilheteira.cinemaidealemcasa.pt/?movieid=75208",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "21:15",
+          "cinema": "ideal"
+        }
+      ],
+      "rating": 4.15,
+      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/alternative-backdrop/8/0/2/6/3/2/tmdb/tk3NDKJYKBAUOKJaH0qshGwCV01-1920-1920-1080-1080-crop-000000.jpg?v=1693d6f7b7"
+      ],
+      "stills_focus": [
+        59.6
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "martin-mcdonagh"
+    },
+    {
+      "id": "nimas_stalker-1979",
+      "title": "Stalker",
+      "director": "Andrei Tarkovsky",
+      "year": 1979,
+      "duration": 162,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-500-0-750-crop.jpg?v=1852068db9",
+      "genres": [
+        "Drama",
+        "Science Fiction"
+      ],
+      "link": "https://medeiafilmes.com/filmes/stalker-1979",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "17:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:00",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:30",
+          "cinema": "campo_alegre"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "21:00",
+          "cinema": "campo_alegre"
+        }
+      ],
+      "rating": 4.39,
+      "plot": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+      "plot_pt": "Na chamada \"Zona Proibida\" há rumores de que existe um quarto onde os mais íntimos desejos são realizados. Um badalado escritor e um professor autoritário partem em busca deste quarto, cada um com as suas razões, que preferem não revelar. São guiados por Stalker – o guia da Zona, que é tanto um santo tolo como o apóstolo de uma nova fé.",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg",
+        "https://image.tmdb.org/t/p/w1280/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
+        "https://image.tmdb.org/t/p/w1280/3djnplHuJZmmFTTCA7CiETSR9E.jpg"
+      ],
+      "stills_focus": [
+        34.8,
+        41.3,
+        54.6
+      ],
+      "country": "USSR",
+      "director_lbxd_slug": "andrei-tarkovsky"
     },
     {
       "id": "culturgest_talk-back-back-theatre-screening-film-agincourt",
@@ -6986,11 +6850,6 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Curtiz_1928_portrait.jpg/500px-Curtiz_1928_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Michael Curtiz (; born Manó Kaminer; from 1905 Mihály Kertész; Hungarian: Kertész Mihály; December 25, 1886 –  April 10, 1962) was a Hungarian and American film director, recognized as one of the most prolific directors in history. He directed classic films from the silent era and numerous others during\nHollywood's Golden Age, when the studio system was prevalent. Curtiz was already a well-known director in Europe when Warner Bros."
     },
-    "Andrei Tarkovsky": {
-      "lbxd_slug": "andrei-tarkovsky",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrei_tarkovsky_stamp_russia_2007.jpg",
-      "bio": "Andrei Arsenyevich Tarkovsky (Russian: Андрей Арсеньевич Тарковский, pronounced [ɐnˈdrʲej ɐrˈsʲenʲjɪvʲɪtɕ tɐrˈkofskʲɪj] ; 4 April 1932 – 29 December 1986) was a Soviet film director and screenwriter of Russian origin. He is widely considered one of the greatest directors in cinema history. His films explore spiritual and metaphysical themes and are known for their slow pacing and long takes, dreamlike visual imagery and preoccupation with nature and memory."
-    },
     "Wes Anderson": {
       "lbxd_slug": "wes-anderson",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Anderson-7541_%28cropped%29.jpg/500px-Wes_Anderson-7541_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -7086,6 +6945,11 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sidney_Lumet_1970.jpg/500px-Sidney_Lumet_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Sidney Arthur Lumet ( loo-MET; June 25, 1924 – April 9, 2011) was an American film director. Lumet started his career in theatre before moving to directing television in 1950, and then directing films from 1957, where he gained a reputation for making realistic and gritty New York dramas that focused on the working class, tackled social injustices, and often questioned authority. He received various accolades including an Academy Honorary Award and a Golden Globe Award as well as nominations for nine British Academy Film Awards and a Primetime Emmy Award."
     },
+    "Andrei Tarkovsky": {
+      "lbxd_slug": "andrei-tarkovsky",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrei_tarkovsky_stamp_russia_2007.jpg",
+      "bio": "Andrei Arsenyevich Tarkovsky (Russian: Андрей Арсеньевич Тарковский, pronounced [ɐnˈdrʲej ɐrˈsʲenʲjɪvʲɪtɕ tɐrˈkofskʲɪj] ; 4 April 1932 – 29 December 1986) was a Soviet film director and screenwriter of Russian origin. He is widely considered one of the greatest directors in cinema history. His films explore spiritual and metaphysical themes and are known for their slow pacing and long takes, dreamlike visual imagery and preoccupation with nature and memory."
+    },
     "Ingmar Bergman": {
       "lbxd_slug": "ingmar-bergman",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ingmar_Bergman_%281966%29.jpg/500px-Ingmar_Bergman_%281966%29.jpg",
@@ -7155,21 +7019,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "andrey-zvyagintsev-1",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg/500px-Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Andrey Petrovich Zvyagintsev (Russian: Андрей Петрович Звягинцев, pronounced [ˈzvʲæɡʲɪntsɨf]; born 6 February 1964) is a Russian filmmaker. His films usually explore Russian society and politics in the 21st century, featuring bleak atmosphere and neo-noir style. His debut film The Return (2003) won the Golden Lion at the Venice Film Festival."
-    },
-    "Tizza Covi e Rainer Frimmel": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
-    "Frank Capra": {
-      "lbxd_slug": "frank-capra",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Frank_Capra.jpg/500px-Frank_Capra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Frank Russell Capra (born Francesco Rosario Capra; May 18, 1897 – September 3, 1991) was an Italian-born American film director, producer, and screenwriter who was the creative force behind several major award-winning films of the 1930s and 1940s. Born in Italy and raised in Los Angeles from the age of five, his rags-to-riches story has led film historians such as Ian Freer to consider him the \"American Dream personified\". Capra became one of America's most influential directors during the 1930s, winning three Academy Awards for Best Director from six nominations."
-    },
-    "Paulo Rocha": {
-      "lbxd_slug": "paulo-rocha-1",
-      "photo": null,
-      "bio": "Paulo Rocha may refer to:"
     },
     "João Canijo": {
       "lbxd_slug": "joao-canijo",
@@ -7416,16 +7265,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg/500px-Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "bio": "Ali Abbasi may refer to:"
     },
-    "Matilde Camacho, Alexandre Siqueira, Marcy Page, João Niza Ribeiro": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
-    "Sandra Wollner": {
-      "lbxd_slug": "sandra-wollner",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sandra_Wollner-0878_%28cropped%29.jpg/500px-Sandra_Wollner-0878_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sandra Wollner (born 1983) is an Austrian film director and screenwriter. She made her feature directorial debut with The Impossible Picture (2016), and also directed and co-wrote The Trouble with Being Born (2020)."
-    },
     "Wong Kar-Wai": {
       "lbxd_slug": "wong-kar-wai",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -7505,11 +7344,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "rodrigo-sorogoyen",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Goyas_2023_-_Sin_identificar_116.jpg/500px-Goyas_2023_-_Sin_identificar_116.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Rodrigo Sorogoyen del Amo (born 16 September 1981) is a Spanish film director and screenwriter. After co-helming the sketch comedy film 8 Dates with Peris Romano in 2008, Sorogoyen has directed the features Stockholm (2013), May God Save Us (2016), The Realm (2018), Mother (2019), and The Beasts (2022). He has also co-created the miniseries Riot Police (2020) and The New Years (2024)."
-    },
-    "Judith Godrèche": {
-      "lbxd_slug": "judith-godreche",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Judith_Godr%C3%A8che_2007.jpg/500px-Judith_Godr%C3%A8che_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Judith Godrèche (French pronunciation: [ʒydit ɡɔdʁɛʃ]; born 23 March 1972 in Paris) is a French actress, author and feminist activist, who has appeared in more than 30 films."
     },
     "Talk with Back to Back Theatre": {
       "lbxd_slug": null,
