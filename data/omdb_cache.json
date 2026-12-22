@@ -10312,15 +10312,32 @@
   },
   "Valor Sentimental|None": {
     "lbxd": {
-      "rating": 4.16,
+      "rating": 4.15,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/5/7/1013357-sentimental-value-2025-0-500-0-750-crop.jpg?v=e89e64a309",
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
       "genres": [
         "Drama"
       ],
-      "country": "Turkey"
+      "country": "Turkey",
+      "lb_director": "Joachim Trier",
+      "lb_director_slug": "joachim-trier",
+      "lb_year": 2025,
+      "lb_title": "Sentimental Value",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/6v/ar/g0/nb/w7s8q7sXbqao6Sp907kxSzUMpL1-1920-1920-1080-1080-crop-000000.jpg?v=b6153fb694",
+      "imdb_id": "tt27714581",
+      "tmdb_id": "1124566"
     },
-    "omdb": null
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      29.7
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/6v/ar/g0/nb/w7s8q7sXbqao6Sp907kxSzUMpL1-1920-1920-1080-1080-crop-000000.jpg?v=b6153fb694"
+    ],
+    "tmdb_id": "1124566"
   },
   "La Ricotta – Director’s Cut|1963": {
     "lbxd": {
@@ -112241,8 +112258,7 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "description": "A tale of devotion, damnation and the devil within.",
       "genres": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
       "country": "UK",
       "lb_director": "Robert Eggers",
@@ -115003,7 +115019,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": null,
+      "imdb_id": null,
+      "extract_pt": "Christiane Tassis (Governador Valadares, 1967) é uma escritora, redatora e roteirista brasileira.\nÉ formada em jornalismo e publicidade. Foi uma das vencedoras da Bolsa de Criação Literária oferecida na FLIP em 2004, o que lhe permitiu escrever seu primeiro livro, o romance Sobre a Neblina. A obra foi mais tarde adaptada para o cinema, no filme Exilados do Vulcão, dirigido por Paula Gaitán, vencedor do Festival de Brasília de 2013."
+    },
     "cinema": {
       "plot_pt": "Depois de um incêndio, uma mulher salva algumas fotografias e um diário: os únicos vestígios do homem que um dia conheceu e amou. Entre montanhas e estradas, esta procura refazer os passos do seu amante. Os lugares por onde passa guardam pessoas, gestos, lembranças e histórias que, pouco a pouco, passam a fazer parte da sua vida. Entre a escala das paisagens e da memória geológica e a escala dos gestos íntimos e do corpo, a perda e o desejo fazem nascer uma gramática de imagens que dá forma à busca, à solidão e à carne entregue ao mundo."
     },
@@ -116229,7 +116249,8 @@
       "plot_pt": "The Execution of Mary Stuart recria a execução de Maria da Escócia e ocupa um lugar pioneiro na história dos efeitos especiais. Numa época em que o cinema ainda dava os primeiros passos, esta curta-metragem recorre à montagem para criar a ilusão da decapitação, interrompendo a ação para substituir a atriz por um manequim no momento do golpe. Este simples, mas engenhoso, truque permitiu representar no ecrã aquilo que seria impossível filmar, revelando desde cedo o potencial da manipulação cinematográfica."
     },
     "dir_checked": true,
-    "stills": null
+    "stills": null,
+    "tmdb_id": "34372"
   },
   "Fly|2012": {
     "lbxd": {
@@ -117531,5 +117552,85 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null
+  },
+  "Sem Alternativa|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Adolescência, Sexo E Morte No Acampamento Miasma|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
+  },
+  "Primetime|None": {
+    "lbxd": {
+      "rating": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/9/6/8/2/1089682-primetime-0-500-0-750-crop.jpg?v=f389cff79f",
+      "description": "Julian is an up and coming star who wants it all. The money, the fame, the recognition - but soon things start to get awry. It doesn’t take long for him to realise he must face the true reality of his situation and decide whether to continue to pursue what he wants or accept what he needs.",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "country": null,
+      "lb_director": "Corey Brandon-Lee James",
+      "lb_director_slug": "corey-brandon-lee-james",
+      "lb_year": 2021,
+      "lb_title": "Primetime",
+      "backdrop": null,
+      "imdb_id": "tt19890934",
+      "tmdb_id": "1204847"
+    },
+    "omdb": {
+      "Title": "Primetime",
+      "Year": "2026",
+      "Rated": "R",
+      "Released": "25 Sep 2026",
+      "Runtime": "109 min",
+      "Genre": "Biography, Crime, Drama",
+      "Director": "Lance Oppenheim",
+      "Writer": "Ajon Singh, Luke Dittrich",
+      "Actors": "Robert Pattinson, Merritt Wever, Skyler Gisondo",
+      "Plot": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "87%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "68/100"
+        }
+      ],
+      "Metascore": "68",
+      "imdbRating": "7.0",
+      "imdbVotes": "31,970",
+      "imdbID": "tt34206385",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$46,796,842",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1204847"
   }
 }

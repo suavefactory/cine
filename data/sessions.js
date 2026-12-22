@@ -1,63 +1,6 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-21T17:46:07.569041+00:00",
+  "generated": "2026-12-22T15:43:03.129397+00:00",
   "movies": [
-    {
-      "id": "cinemateca_20619",
-      "title": "Nugget Jim's Partner | The Gun Woman",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20619",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "15:30",
-          "cinema": "cinemateca"
-        }
-      ]
-    },
-    {
-      "id": "cinemateca_20586",
-      "title": "Nobuko",
-      "director": "Hiroshi Shimizu",
-      "year": 1940,
-      "duration": 90,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/7/1/0/7/3/71073-nobuko-0-500-0-750-crop.jpg?v=768a70d553",
-      "genres": [
-        "Drama"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20586",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:00",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.54,
-      "plot": "A spirited young teacher challenges the conservative school employing her with liberal thinking and teaching methods.",
-      "country": "Japan",
-      "director_lbxd_slug": "hiroshi-shimizu-2"
-    },
-    {
-      "id": "cinemateca_20615",
-      "title": "Day is Done | The Day I Met Caruso | A Ticket For Thaddeus",
-      "director": null,
-      "year": null,
-      "duration": null,
-      "poster": null,
-      "genres": [],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20615",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:30",
-          "cinema": "cinemateca"
-        }
-      ]
-    },
     {
       "id": "cinemateca_20567",
       "title": "O Natal numa Caixa de Sapatos",
@@ -515,8 +458,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20641",
@@ -582,99 +524,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "hal-ashby"
     },
     {
-      "id": "cinemateca_20631_0",
-      "title": "A Vira Páginas",
-      "director": "Filipe Melo",
-      "year": 2026,
-      "duration": 5,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/6/6/0/4/1466604-a-vira-paginas-0-500-0-750-crop.jpg?v=3593b5ec44",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20631",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "title_en": "A Vira-Páginas",
-      "country": "Portugal",
-      "director_lbxd_slug": "filipe-melo-1"
-    },
-    {
-      "id": "cinemateca_20631_1",
-      "title": "The Dark Knot At The Center",
-      "director": "Inês Pedrosa e Melo",
-      "year": 2026,
-      "duration": 17,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/6/3/2/2/3/1563223-the-dark-knot-at-the-center-0-500-0-750-crop.jpg?v=2831fb7f82",
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20631",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "plot": "Drawing from an archive of letters written in the 1960s, the film reimagines women's clandestine journeys from across the United States to Mexican border towns to access underground abortion care.",
-      "country": "Portugal",
-      "director_lbxd_slug": "ines-pedrosa-e-melo"
-    },
-    {
-      "id": "cinemateca_20631_2",
-      "title": "Rio Infinito",
-      "director": "Gonçalo Pina",
-      "year": 2025,
-      "duration": 22,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/5/2/1/1440521-infinity-river-0-500-0-750-crop.jpg?v=738e2e46e1",
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20631",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "plot": "Thousands of workers take the ferry across Lisbon’s Tagus River every day. They’re commuters just like those you see everywhere in buses, trains and subways. In the ceaseless flow of humanity they disappear anonymously into the crowd. This film is Gonçalo Pina’s cinematic tribute to these “invisibles.”",
-      "title_en": "Infinity River",
-      "country": "Portugal",
-      "director_lbxd_slug": "goncalo-pina"
-    },
-    {
-      "id": "cinemateca_20631_3",
-      "title": "Algumas Coisas Que Acontecem Ao Lado De Um Rio",
-      "director": "Daniel Soares",
-      "year": 2026,
-      "duration": 14,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/4/3/6/8/4/1543684-a-few-things-happening-by-a-river-0-500-0-750-crop.jpg?v=63dffe11d4",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://cinemateca.pt/programacao.aspx?id=20631",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "cinemateca"
-        }
-      ],
-      "rating": 3.41,
-      "plot": "A group of teenagers floats down the river, pretending to be dead for social media. One of them drifts away.",
-      "title_en": "A Few Things Happening by a River",
-      "country": "Portugal",
-      "director_lbxd_slug": "daniel-soares"
-    },
-    {
       "id": "cinemateca_20624_0",
       "title": "O Ah! Das Coisas – «Nos Quartos Das Freiras Não Há Espelhos» 7 De Abril (2020)",
       "director": "Rita Azevedo Gomes",
@@ -738,26 +587,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/gradiva-2026",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "16:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:00",
-          "cinema": "campo_alegre"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:15",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-22",
           "time": "14:00",
@@ -850,45 +679,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "marine-atlan"
-    },
-    {
-      "id": "nimas_a-savana-e-a-montanha-2024",
-      "title": "A Savana e a Montanha",
-      "director": "Paulo Carneiro",
-      "year": 2024,
-      "duration": 77,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/5/8/4/4/4/1158444-savanna-and-the-mountain-0-500-0-750-crop.jpg?v=99369ce7f9",
-      "genres": [
-        "Documentary",
-        "Drama"
-      ],
-      "link": "https://medeiafilmes.com/filmes/a-savana-e-a-montanha-2024",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:00",
-          "cinema": "nimas",
-          "labels": [
-            "Conversa com o realizador e Fabian Figueiredo"
-          ]
-        }
-      ],
-      "rating": 3.24,
-      "plot": "The community of Covas do Barroso, in northern Portugal, discovers that the British company Savannah Resources plans to build the largest open-pit lithium mine in Europe just few meters from their homes. Confronted by this imminent threat, the People decide to organize themselves and expel the company from their lands.",
-      "plot_pt": "A comunidade de Covas do Barroso descobre que uma empresa britânica planeia construir a maior mina de lítio a céu aberto da Europa a poucos metros das suas casas. O povo organiza-se para os expulsar das suas terras.",
-      "title_en": "Savanna and the Mountain",
-      "stills": [
-        "https://medeiafilmes.com/uploads/library/20240513114940_79470u0tkn071838bwyn.jpg",
-        "https://medeiafilmes.com/uploads/library/20240513114804_rhj9suizmhz92yz7004n.jpg",
-        "https://a.ltrbxd.com/resized/sm/upload/sq/cv/5u/85/rDXrXDCH5BgNu9IDwKkIT69rVES-1920-1920-1080-1080-crop-000000.jpg?v=17a97b1968"
-      ],
-      "stills_focus": [
-        31.7,
-        42.5,
-        42.6
-      ],
-      "country": "Portugal",
-      "director_lbxd_slug": "paulo-carneiro"
     },
     {
       "id": "nimas_memorias-do-carcere-2026",
@@ -1232,16 +1022,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "17:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "19:00",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-22",
           "time": "19:00",
           "cinema": "trindade"
@@ -1277,9 +1057,19 @@ window.CINEMA_DATA = {
           "cinema": "nimas"
         },
         {
+          "date": "2026-12-27",
+          "time": "18:30",
+          "cinema": "fernando"
+        },
+        {
           "date": "2026-12-28",
           "time": "14:00",
           "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "21:30",
+          "cinema": "fernando"
         },
         {
           "date": "2026-12-29",
@@ -1362,11 +1152,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "16:45",
-          "cinema": "ideal"
-        },
-        {
           "date": "2026-12-22",
           "time": "14:30",
           "cinema": "trindade"
@@ -1413,6 +1198,11 @@ window.CINEMA_DATA = {
         },
         {
           "date": "2026-12-27",
+          "time": "11:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-27",
           "time": "16:45",
           "cinema": "ideal"
         },
@@ -1430,6 +1220,11 @@ window.CINEMA_DATA = {
           "date": "2026-12-29",
           "time": "17:30",
           "cinema": "nimas"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "14:30",
+          "cinema": "fernando"
         },
         {
           "date": "2026-12-30",
@@ -1502,11 +1297,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/a-dama-de-xangai-1947",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "17:00",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-28",
           "time": "17:45",
           "cinema": "nimas"
@@ -1537,11 +1327,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/you-can-see-everything-2026",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "13:30",
-          "cinema": "nimas"
-        },
         {
           "date": "2026-12-22",
           "time": "21:00",
@@ -1574,11 +1359,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-22",
           "time": "19:15",
@@ -1768,11 +1548,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/a-bola-negra-2026",
       "sessions": [
         {
-          "date": "2026-12-21",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-22",
           "time": "16:00",
           "cinema": "trindade"
@@ -1801,6 +1576,11 @@ window.CINEMA_DATA = {
           "date": "2026-12-25",
           "time": "21:15",
           "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:00",
+          "cinema": "fernando"
         }
       ],
       "rating": 4.32,
@@ -3519,8 +3299,7 @@ window.CINEMA_DATA = {
       "duration": null,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "genres": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
       "link": "https://medeiafilmes.com/filmes/werwulf-2026",
       "sessions": [
@@ -3755,13 +3534,13 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/ADEUS-MUNDO-CRUEL",
       "sessions": [
         {
-          "date": "2026-12-22",
-          "time": "19:00",
+          "date": "2026-12-23",
+          "time": "17:00",
           "cinema": "fernando"
         },
         {
-          "date": "2026-12-23",
-          "time": "17:00",
+          "date": "2026-12-28",
+          "time": "18:30",
           "cinema": "fernando"
         }
       ],
@@ -3783,13 +3562,28 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/O-CANTO-DAS-FLORESTAS",
       "sessions": [
         {
-          "date": "2026-12-22",
-          "time": "17:00",
+          "date": "2026-12-23",
+          "time": "11:30",
           "cinema": "fernando"
         },
         {
           "date": "2026-12-23",
           "time": "19:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:30",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "16:30",
           "cinema": "fernando"
         }
       ],
@@ -3812,21 +3606,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "18:30",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "14:15",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-22",
           "time": "18:30",
@@ -3874,8 +3653,18 @@ window.CINEMA_DATA = {
         },
         {
           "date": "2026-12-27",
+          "time": "21:00",
+          "cinema": "fernando"
+        },
+        {
+          "date": "2026-12-27",
           "time": "21:15",
           "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "17:00",
+          "cinema": "fernando"
         },
         {
           "date": "2026-12-28",
@@ -3886,6 +3675,11 @@ window.CINEMA_DATA = {
           "date": "2026-12-29",
           "time": "18:30",
           "cinema": "ideal"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:30",
+          "cinema": "fernando"
         },
         {
           "date": "2026-12-30",
@@ -3904,6 +3698,153 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "andrey-zvyagintsev-1"
+    },
+    {
+      "id": "fernando_naza",
+      "title": "Naza",
+      "director": "Yuval Abraham, Rachel Szor",
+      "year": 2026,
+      "duration": 80,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-500-0-750-crop.jpg?v=c34667d5c5",
+      "genres": [
+        "Documentary"
+      ],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/NAZA",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "16:00",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "16:15",
+          "cinema": "fernando"
+        }
+      ],
+      "rating": 4.38,
+      "plot": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
+      "plot_pt": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1920-1920-1080-1080-crop-000000.jpg?v=48df2c0386"
+      ],
+      "stills_focus": [
+        61.2
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "yuval-abraham"
+    },
+    {
+      "id": "fernando_sem_alternativa",
+      "title": "Sem Alternativa",
+      "director": null,
+      "year": null,
+      "duration": null,
+      "poster": null,
+      "genres": [],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/SEM-ALTERNATIVA",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "18:00",
+          "cinema": "fernando"
+        }
+      ]
+    },
+    {
+      "id": "fernando_valor_sentimental",
+      "title": "Valor Sentimental",
+      "director": null,
+      "year": 2025,
+      "duration": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/5/7/1013357-sentimental-value-2025-0-500-0-750-crop.jpg?v=e89e64a309",
+      "genres": [
+        "Drama"
+      ],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/VALOR-SENTIMENTAL",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "time": "16:00",
+          "cinema": "fernando"
+        }
+      ],
+      "rating": 4.15,
+      "plot": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
+      "title_en": "Sentimental Value",
+      "stills": [
+        "https://a.ltrbxd.com/resized/sm/upload/6v/ar/g0/nb/w7s8q7sXbqao6Sp907kxSzUMpL1-1920-1920-1080-1080-crop-000000.jpg?v=b6153fb694"
+      ],
+      "stills_focus": [
+        29.7
+      ],
+      "country": "Turkey",
+      "director_lbxd_slug": "joachim-trier"
+    },
+    {
+      "id": "fernando_the_loneliest_man_in_town",
+      "title": "The Loneliest Man In Town",
+      "director": "Tizza Covi e Rainer Frimmel",
+      "year": 2026,
+      "duration": 86,
+      "poster": "https://freight.cargo.site/t/original/i/0661c206091747b268eb1ae6fa618fd79106f50daaf3a95e62ce6c1a7f7df2e1/THELONELIESTMANINTOWN_site-1.jpg",
+      "genres": [
+        "Documentário"
+      ],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/THE-LONELIEST-MAN-IN-TOWN",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "16:30",
+          "cinema": "fernando"
+        }
+      ]
+    },
+    {
+      "id": "fernando_adolesce_ncia_sexo_e_morte_no_acampamento_miasma",
+      "title": "Adolescência, Sexo E Morte No Acampamento Miasma",
+      "director": null,
+      "year": null,
+      "duration": null,
+      "poster": null,
+      "genres": [],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/ADOLESCENCIA-SEXO-E-MORTE-NO-ACAMPAMENTO-MIASMA",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "21:00",
+          "cinema": "fernando"
+        }
+      ]
+    },
+    {
+      "id": "fernando_primetime",
+      "title": "Primetime",
+      "director": "Lance Oppenheim",
+      "year": 2021,
+      "duration": 109,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/9/6/8/2/1089682-primetime-0-500-0-750-crop.jpg?v=f389cff79f",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/PRIMETIME",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "21:30",
+          "cinema": "fernando"
+        }
+      ],
+      "plot": "Julian is an up and coming star who wants it all. The money, the fame, the recognition - but soon things start to get awry. It doesn’t take long for him to realise he must face the true reality of his situation and decide whether to continue to pursue what he wants or accept what he needs.",
+      "country": "United States",
+      "director_lbxd_slug": "corey-brandon-lee-james"
     },
     {
       "id": "batalha_s8MADmCVK3PW3UkA",
@@ -4200,6 +4141,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -5008,6 +4950,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
       "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
       "country": "USA",
       "rating": 3.97,
@@ -5096,7 +5039,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
-      "plot_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964.",
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
       "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "country": "Japan",
       "rating": 4.22,
@@ -5923,66 +5866,6 @@ window.CINEMA_DATA = {
       "title_en": "O Canto das Amapolas"
     },
     {
-      "id": "trindade_2415",
-      "title": "Anjos Caídos",
-      "director": "Wong Kar-Wai",
-      "year": 1995,
-      "duration": 99,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/4/8/9/45489-fallen-angels-0-500-0-750-crop.jpg?v=26d8dd7207",
-      "genres": [
-        "Crime",
-        "Romance",
-        "Action"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/anjos-caidos",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:30",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.16,
-      "plot": "An assassin goes through obstacles as he attempts to escape his violent lifestyle despite the opposition of his partner, who is secretly attracted to him.",
-      "plot_pt": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de indivíduos inseridos no ritmo acelerado da vida distorcida da cidade.",
-      "title_en": "Fallen Angels",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/mr/p7/cy/5h/fallen-angels-1920-1920-1080-1080-crop-000000.jpg?v=b79bc8eb91"
-      ],
-      "stills_focus": [
-        11.8
-      ],
-      "country": "Hong Kong",
-      "director_lbxd_slug": "wong-kar-wai"
-    },
-    {
-      "id": "trindade_9984",
-      "title": "Blow Up",
-      "director": "Michelangelo Antonioni",
-      "year": 1966,
-      "duration": 120,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/6/3/51163-blow-up-0-500-0-750-crop.jpg?v=f30e99028b",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Thriller"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/blow-up",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "21:30",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 3.76,
-      "plot": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
-      "plot_pt": "Blow-Up (pt: Blow-Up - História de um Fotógrafo / br: Blow-Up - Depois Daquele Beijo) é um filme ítalo-britânico de 1966. Foi o primeiro filme em língua inglesa do cineasta italiano Michelangelo Antonioni e conta a história do envolvimento acidental de um fotógrafo com um crime de morte, baseado num pequeno conto de Julio Cortázar, Las Babas del Diablo, publicado em 1959, e na vida do famoso fotógrafo da época da Swinging London, o britânico David Bailey.\nO filme, que conquistou o Grand Prix do Festival de Cinema de Cannes, foi escrito por Antonioni e Tonino Guerra e traz no elenco David Hemmings, Vanessa Redgrave, Sarah Miles, Jane Birkin - nas primeiras cenas de nu frontal em filme britânico dirigido ao grande público -  e a supermodelo Veruschka, que interpreta a si própria e tem uma cena então considerada como o \"mais sexy momento cinematográfico da história\", pela revista especializada Premiere.\nO filme foi produzido por Carlo Ponti e em sua trilha sonora traz o jazz de Herbie Hancock e o rock dos Yardbirds.",
-      "title_en": "Blow-Up",
-      "country": "UK",
-      "director_lbxd_slug": "michelangelo-antonioni"
-    },
-    {
       "id": "trindade_9599",
       "title": "A Desconhecida",
       "director": "Arthur Harari",
@@ -6081,36 +5964,6 @@ window.CINEMA_DATA = {
       ],
       "country": "France",
       "director_lbxd_slug": "emmanuel-marre"
-    },
-    {
-      "id": "trindade_9535",
-      "title": "Naza",
-      "director": "Yuval Abraham, Rachel Szor",
-      "year": 2026,
-      "duration": 80,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-500-0-750-crop.jpg?v=c34667d5c5",
-      "genres": [
-        "Documentary"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/naza",
-      "sessions": [
-        {
-          "date": "2026-12-23",
-          "time": "16:00",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.38,
-      "plot": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-      "plot_pt": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-      "stills": [
-        "https://a.ltrbxd.com/resized/sm/upload/4g/94/d6/gn/qkuEfYYOZTW6ymbZMeyJeYQaMd7-1920-1920-1080-1080-crop-000000.jpg?v=48df2c0386"
-      ],
-      "stills_focus": [
-        61.2
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "yuval-abraham"
     },
     {
       "id": "trindade_9371",
@@ -6724,15 +6577,15 @@ window.CINEMA_DATA = {
     }
   ],
   "directors": {
-    "Hiroshi Shimizu": {
-      "lbxd_slug": "hiroshi-shimizu-2",
-      "photo": null,
-      "bio": "Hiroshi Shimizu  may refer to:"
-    },
     "George Cukor": {
       "lbxd_slug": "george-cukor",
       "photo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/06/George_Cukor_-_1946.jpg/500px-George_Cukor_-_1946.jpg",
       "bio": "George Dewey Cukor ( KEW-kor; July 7, 1899 – January 24, 1983) was an American film director and producer. He mainly concentrated on comedies and literary adaptations. His career flourished at RKO when David O."
+    },
+    "Hiroshi Shimizu": {
+      "lbxd_slug": "hiroshi-shimizu-2",
+      "photo": null,
+      "bio": "Hiroshi Shimizu  may refer to:"
     },
     "Frank Borzage": {
       "lbxd_slug": "frank-borzage",
@@ -6784,26 +6637,6 @@ window.CINEMA_DATA = {
       "photo": null,
       "bio": "William Hal Ashby (September 2, 1929 – December 27, 1988) was an American film director and editor. His work exemplified the countercultural attitude of the era. He directed wide-ranging films featuring iconic performances."
     },
-    "Filipe Melo": {
-      "lbxd_slug": "filipe-melo-1",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Filipe_Melo_na_Feira_do_Livro_de_Lisboa.jpg/500px-Filipe_Melo_na_Feira_do_Livro_de_Lisboa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "bio": "Filipe Melo may refer to:"
-    },
-    "Inês Pedrosa e Melo": {
-      "lbxd_slug": "ines-pedrosa-e-melo",
-      "photo": null,
-      "bio": null
-    },
-    "Gonçalo Pina": {
-      "lbxd_slug": "goncalo-pina",
-      "photo": null,
-      "bio": "Ph.D. Universitat Pompeu Fabra 2013"
-    },
-    "Daniel Soares": {
-      "lbxd_slug": "daniel-soares",
-      "photo": null,
-      "bio": "Daniel Soares Brites (born 9 November 1992) is a Portuguese footballer who plays for Swiss club Stade Nyonnais on loan from Servette FC, as a forward."
-    },
     "Rita Azevedo Gomes": {
       "lbxd_slug": null,
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Rita_Azevedo_Bilbon.jpg/500px-Rita_Azevedo_Bilbon.jpg",
@@ -6818,11 +6651,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "marine-atlan",
       "photo": null,
       "bio": "Marine Atlan (French pronunciation: [ma.ʁin at.lɑ̃]; born 1989 or 1990) is a French cinematographer and film director."
-    },
-    "Paulo Carneiro": {
-      "lbxd_slug": "paulo-carneiro",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Photographs%2C_Paris_-_UNESCO_-_PHOTO0000003809_0001.tiff/lossy-page1-500px-Photographs%2C_Paris_-_UNESCO_-_PHOTO0000003809_0001.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "bio": "Brazilian chemist (1901–1982)"
     },
     "Sérgio Graciano": {
       "lbxd_slug": "sergio-graciano",
@@ -7018,6 +6846,21 @@ window.CINEMA_DATA = {
       "lbxd_slug": "andrey-zvyagintsev-1",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg/500px-Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Andrey Petrovich Zvyagintsev (Russian: Андрей Петрович Звягинцев, pronounced [ˈzvʲæɡʲɪntsɨf]; born 6 February 1964) is a Russian filmmaker. His films usually explore Russian society and politics in the 21st century, featuring bleak atmosphere and neo-noir style. His debut film The Return (2003) won the Golden Lion at the Venice Film Festival."
+    },
+    "Yuval Abraham, Rachel Szor": {
+      "lbxd_slug": "yuval-abraham",
+      "photo": null,
+      "bio": null
+    },
+    "Tizza Covi e Rainer Frimmel": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
+    },
+    "Lance Oppenheim": {
+      "lbxd_slug": "corey-brandon-lee-james",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lance_Oppenheim_at_the_83rd_Venice_International_Film_Festival.jpg/500px-Lance_Oppenheim_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Lance Oppenheim (born January 26, 1996) is an American director and producer. His work blends nonfiction storytelling with heightened, cinematic formalism. Oppenheim's documentaries include the films Some Kind of Heaven (2020) about The Villages, Florida, Spermworld (2024), about unregulated sperm donation, and You Can See Everything, about Elizabeth Holmes, which he co-directed with Nathan Fielder."
     },
     "João Canijo": {
       "lbxd_slug": "joao-canijo",
@@ -7264,16 +7107,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg/500px-Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "bio": "Ali Abbasi may refer to:"
     },
-    "Wong Kar-Wai": {
-      "lbxd_slug": "wong-kar-wai",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Wong Kar-wai  (born 17 July 1958) is a Hong Kong filmmaker. His films are characterised by nonlinear narratives, atmospheric music, and vivid cinematography with bold, saturated colours. An auteur of Hong Kong cinema, Wong frequently appears at international film festivals."
-    },
-    "Michelangelo Antonioni": {
-      "lbxd_slug": "michelangelo-antonioni",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Michelangelo_Antonioni_portrait_%28cropped%29.jpg/500px-Michelangelo_Antonioni_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Michelangelo Antonioni ( AHN-toh-NYOH-nee or  an-TOH-; Italian: [mikeˈlandʒelo antoˈnjoːni]; 29 September 1912 – 30 July 2007) was an Italian film director, screenwriter, and editor. He is best known for a trio of films often dubbed the \"alienation trilogy\": L'Avventura (1960), La Notte (1961), and L'Eclisse (1962); the English-language film Blowup (1966); and the multilingual  The Passenger (1975). His films have been described as \"enigmatic and intricate mood pieces\" that feature striking visual composition, subdued narratives, and a preoccupation with modern landscapes."
-    },
     "Arthur Harari": {
       "lbxd_slug": "arthur-harari",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Arthur_Harari_2017.jpg/500px-Arthur_Harari_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -7288,11 +7121,6 @@ window.CINEMA_DATA = {
       "lbxd_slug": "emmanuel-marre",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmanuel_Marre_at_the_2026_Cannes_Film_Festival_02.jpg/500px-Emmanuel_Marre_at_the_2026_Cannes_Film_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Emmanuel Marre (French pronunciation: [emanɥɛl maʁ]; born 1979 or 1980) is a French film director and screenwriter. He is best known for his films Zero Fucks Given (2021) and A Man of His Time (2026), the latter of which won him the Cannes Film Festival Award for Best Screenplay."
-    },
-    "Yuval Abraham, Rachel Szor": {
-      "lbxd_slug": "yuval-abraham",
-      "photo": null,
-      "bio": null
     },
     "Jane Schoenbrun": {
       "lbxd_slug": "jane-schoenbrun",
@@ -7333,6 +7161,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "beth-de-araujo",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg/500px-Beth_de_Ara%C3%BAjo_at_Berlinale_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Beth de Araújo (born July 27, 1985) is an American filmmaker. She made her directorial debut with the psychological thriller film Soft & Quiet (2022), for which she was nominated for the Grand Jury Award at South by Southwest. She garnered widespread acclaim for writing and directing the psychological drama crime thriller film Josephine (2026), for which she won the Grand Jury Prize and the Audience Award at the 2026 Sundance Film Festival and was nominated for the Golden Bear at the 76th Berlin International Film Festival, and was among Variety's 10 Directors to Watch at the 37th Palm Springs International Film Festival."
+    },
+    "Wong Kar-Wai": {
+      "lbxd_slug": "wong-kar-wai",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wong_Kar-wai_Berlin_cropped.jpg/500px-Wong_Kar-wai_Berlin_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Wong Kar-wai  (born 17 July 1958) is a Hong Kong filmmaker. His films are characterised by nonlinear narratives, atmospheric music, and vivid cinematography with bold, saturated colours. An auteur of Hong Kong cinema, Wong frequently appears at international film festivals."
     },
     "Na Hong-jin": {
       "lbxd_slug": "na-hong-jin",
