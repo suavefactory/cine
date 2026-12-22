@@ -5870,15 +5870,36 @@
   },
   "Valor Sentimental|2025": {
     "lbxd": {
-      "rating": 4.16,
+      "rating": 4.15,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/5/7/1013357-sentimental-value-2025-0-500-0-750-crop.jpg?v=e89e64a309",
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
       "genres": [
         "Drama"
       ],
-      "country": "Turkey"
+      "country": "Turkey",
+      "lb_director": "Joachim Trier",
+      "lb_director_slug": "joachim-trier",
+      "lb_year": 2025,
+      "lb_title": "Sentimental Value",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/6v/ar/g0/nb/w7s8q7sXbqao6Sp907kxSzUMpL1-1920-1920-1080-1080-crop-000000.jpg?v=b6153fb694",
+      "imdb_id": "tt27714581",
+      "tmdb_id": "1124566"
     },
-    "omdb": null
+    "omdb": null,
+    "wiki": {
+      "title_en": "Sentimental Value",
+      "imdb_id": "tt27714581",
+      "extract_pt": "Affeksjonsverdi (bra/prt: Valor Sentimental) é um filme de drama norueguês dirigido por Joachim Trier, coescrito por ele e Eskil Vogt. O filme acompanha as irmãs Nora (Renate Reinsve) e Agnes (Inga Ibsdotter Lilleaas) em seu reencontro com o pai, Gustav (Stellan Skarsgård), de quem estavam afastadas. O longa também conta com Elle Fanning e Anders Danielsen Lie no elenco.\nO filme teve sua estreia mundial na competição principal do Festival de Cannes de 2025, em 21 de maio, onde recebeu ampla aclamação da crítica e ganhou o Grande Prêmio."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      29.7
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/6v/ar/g0/nb/w7s8q7sXbqao6Sp907kxSzUMpL1-1920-1920-1080-1080-crop-000000.jpg?v=b6153fb694"
+    ],
+    "tmdb_id": "1124566"
   },
   "Don’T Raise The Bridge, Lower The River|1968": {
     "lbxd": {
@@ -117632,5 +117653,53 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1204847"
+  },
+  "Primetime|2021": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Primetime",
+      "Year": "2026",
+      "Rated": "R",
+      "Released": "25 Sep 2026",
+      "Runtime": "109 min",
+      "Genre": "Biography, Crime, Drama",
+      "Director": "Lance Oppenheim",
+      "Writer": "Ajon Singh, Luke Dittrich",
+      "Actors": "Robert Pattinson, Merritt Wever, Skyler Gisondo",
+      "Plot": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
+      "Language": "English",
+      "Country": "United States",
+      "Awards": "5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.0/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "87%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "68/100"
+        }
+      ],
+      "Metascore": "68",
+      "imdbRating": "7.0",
+      "imdbVotes": "31,970",
+      "imdbID": "tt34206385",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$46,796,842",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1375441"
   }
 }
