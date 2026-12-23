@@ -16362,7 +16362,55 @@
   },
   "Sem Alternativa|2025": {
     "lbxd": null,
-    "omdb": null
+    "omdb": {
+      "Title": "No Other Choice",
+      "Year": "2026",
+      "Rated": "R",
+      "Released": "16 Jan 2026",
+      "Runtime": "139 min",
+      "Genre": "Comedy, Crime, Drama",
+      "Director": "Park Chan-wook",
+      "Writer": "Donald E. Westlake, Park Chan-wook, Lee Kyoung-mi",
+      "Actors": "Lee Byung-hun, Son Ye-jin, Woo Seung Kim",
+      "Plot": "After being fired, a man devises a unique plan to secure a new job: eliminate his competition.",
+      "Language": "Korean, English",
+      "Country": "South Korea, France",
+      "Awards": "23 wins & 109 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMjg3NzY0N2ItZGFlMy00NzAzLTk2NjItMDk2YTU3ZWU0MDA1XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.5/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "97%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "86/100"
+        }
+      ],
+      "Metascore": "86",
+      "imdbRating": "7.5",
+      "imdbVotes": "76,791",
+      "imdbID": "tt1527793",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$10,011,860",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "No Other Choice",
+      "imdb_id": "tt1527793",
+      "extract_pt": "Eojjeolsugaeopda (coreano: 어쩔수가없다; inglês: No Other Choice; bra: A Única Saída) é um filme sul-coreano de humor ácido e thriller dirigido por Park Chan-wook. Baseado no livro The Ax  de Donald Westlake, o filme é estrelado por Lee Byung-hun, Son Ye-jin, Park Hee-soon, Lee Sung-min, Yeom Hye-ran e Cha Seung-won.\nO longa-metragem teve sua estreia mundial na mostra competitiva pelo leão de ouro do Festival Internacional de Cinema de Veneza de 2025, em 29 de agosto de 2025. A estreia sul-coreana do filme acontecerá no Festival Internacional de Cinema de Busan do mesmo ano."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "639988"
   },
   "As Correntes|2025": {
     "lbxd": null,
@@ -112275,7 +112323,7 @@
   },
   "Werwulf|2026": {
     "lbxd": {
-      "rating": null,
+      "rating": 3.76,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-500-0-750-crop.jpg?v=4e6ed23ff0",
       "description": "A tale of devotion, damnation and the devil within.",
       "genres": [
@@ -117701,5 +117749,141 @@
     "dir_checked": true,
     "stills": null,
     "tmdb_id": "1375441"
+  },
+  "NAZA - best of 2026|2026": {
+    "lbxd": {
+      "lb_title": "83rd Venice International Film Festival"
+    },
+    "omdb": {
+      "Title": "Naza",
+      "Year": "2026",
+      "Rated": "N/A",
+      "Released": "16 Oct 2026",
+      "Runtime": "80 min",
+      "Genre": "Documentary, War",
+      "Director": "Yuval Abraham, Rachel Szor",
+      "Writer": "Yuval Abraham, Rachel Szor",
+      "Actors": "Yuval Abraham",
+      "Plot": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "Language": "Hebrew, English, Arabic",
+      "Country": "United Kingdom, United States",
+      "Awards": "6 wins & 1 nomination total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMzA5YjdhYTYtNmY5ZS00Mzg1LTkyNDItOGQ1YzQ1MDYzNWJlXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.9/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "100%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "94/100"
+        }
+      ],
+      "Metascore": "94",
+      "imdbRating": "7.9",
+      "imdbVotes": "3,173",
+      "imdbID": "tt44766123",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "83rd Venice International Film Festival",
+      "imdb_id": null,
+      "extract_pt": "O 83.º Festival Internacional de Cinema de Veneza ocorreu de 2 a 12 de setembro de 2026, em Lido de Veneza, na Itália. A atriz estadunidense Maggie Gyllenhaal serviu como presidente do júri para o painel principal de competição enquanto os atores italianos Greta Scarano e Nicolas Maupas apresentaram as cerimônias de abertura e encerramento.\nOs filmes apresentados no festival foram anunciados oficialmente em 23 de julho de 2026, sendo que o documentário de drama NAZA, de Yuval Abraham e Rachel Szor foi incluído no painel de apresentações somente em 24 de agosto por decisão da organização do evento em meio às eventuais tensões causadas pela repercussão da obra. O drama biográfico DAU, do diretor russo Ilya Khrzhanovsky, também causou controvérsias e protestos por parte de representantes ucranianos por retratar a vida do cientista soviético Lev Landau, que desenvolveu uma bomba atômica para o país na década de 1960."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1755291"
+  },
+  "Adolescência, Sexo E Morte No Acampamento Miasma|2026": {
+    "lbxd": {
+      "rating": 3.62,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/3/8/6/7/1123867-teenage-sex-and-death-at-camp-miasma-0-500-0-750-crop.jpg?v=f6059120f8",
+      "description": "After years of slapdash sequels and waning fandom, the Camp Miasma slasher franchise is handed over to an enthusiastic young director for resurrection. But when she visits the original's star, a now-reclusive actress shrouded in mystery, the two women fall into a blood-soaked world of desire, fear, and delirium.",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Romance"
+      ],
+      "country": "UK",
+      "lb_director": "Jane Schoenbrun",
+      "lb_director_slug": "jane-schoenbrun",
+      "lb_year": 2026,
+      "lb_title": "Teenage Sex and Death at Camp Miasma",
+      "backdrop": "https://a.ltrbxd.com/resized/sm/upload/7m/h0/iq/dx/5dbLRlAeIh4U3hyj4i4S4shv9AW-1920-1920-1080-1080-crop-000000.jpg?v=4f87c8fe02",
+      "imdb_id": "tt35298123",
+      "tmdb_id": "1240889"
+    },
+    "omdb": {
+      "Title": "Teenage Sex and Death at Camp Miasma",
+      "Year": "2026",
+      "Rated": "R",
+      "Released": "07 Aug 2026",
+      "Runtime": "112 min",
+      "Genre": "Comedy, Horror, Romance",
+      "Director": "Jane Schoenbrun",
+      "Writer": "Jane Schoenbrun",
+      "Actors": "Jack Haven, Hannah Einbinder, Jasmin Savoy Brown",
+      "Plot": "A director making a slasher sequel becomes obsessed with casting the original film's 'final girl,' leading both women into psychological and sexual chaos.",
+      "Language": "English",
+      "Country": "Canada, United Kingdom, United States",
+      "Awards": "2 wins & 5 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BOTRlMWM2ZmQtNTljZC00MTg0LTlhNzQtZDg2N2FiMmU1NWY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.1/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "93%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "89/100"
+        }
+      ],
+      "Metascore": "89",
+      "imdbRating": "7.1",
+      "imdbVotes": "10,079",
+      "imdbID": "tt35298123",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$6,549,771",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": {
+      "title_en": "Teenage Sex and Death at Camp Miasma",
+      "imdb_id": "tt35298123",
+      "extract_pt": "Teenage Sex and Death at Camp Miasma (bra: Acampamento Miasma: Adolescência, Sexo e Morte) é um longa-metragem estadunidense de sátira surrealista e slasher psicológico, escrito e dirigido por Jane Schoenbrun. É estrelado por Hannah Einbinder e Gillian Anderson, com Jack Haven e Patrick Fischler em papéis coadjuvantes. O filme acompanha uma cineasta (Einbinder) que é contratada para dirigir uma nova produção da franquia slasher Camp Miasma e fica obcecada em escalar a atriz (Anderson) que interpretou a final girl no filme original.\nO filme estreou no Festival de Cannes de 2026 em 12 de maio, como o filme de abertura da seção Un Certain Regard, onde recebeu o Queer Palm, prêmio atribuído ao melhor filme LGBT do Festival de Cannes."
+    },
+    "cinema": {},
+    "dir_checked": true,
+    "stills_focus": [
+      36.2
+    ],
+    "stills": [
+      "https://a.ltrbxd.com/resized/sm/upload/7m/h0/iq/dx/5dbLRlAeIh4U3hyj4i4S4shv9AW-1920-1920-1080-1080-crop-000000.jpg?v=4f87c8fe02"
+    ],
+    "tmdb_id": "1240889"
+  },
+  "ESTA NOITE SERÁ|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }
