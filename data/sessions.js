@@ -1,5 +1,5 @@
 window.CINEMA_DATA = {
-  "generated": "2026-12-25T15:38:14.816982+00:00",
+  "generated": "2026-12-26T14:47:42.629118+00:00",
   "movies": [
     {
       "id": "cinemateca_20648",
@@ -228,8 +228,7 @@ window.CINEMA_DATA = {
       "rating": 3.84,
       "plot": "A beautiful young concert pianist is torn between her attraction to her arrogant but brilliant maestro and her love for a farm boy she left back home.",
       "country": "USA",
-      "director_lbxd_slug": "frank-borzage",
-      "plot_pt": "I've Always Loved You é um filme norte-americano de 1946, do gênero drama, dirigido por Frank Borzage e estrelado por Philip Dorn e Catherine McLeod."
+      "director_lbxd_slug": "frank-borzage"
     },
     {
       "id": "cinemateca_20641",
@@ -632,11 +631,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/mulholland-drive-2001",
       "sessions": [
         {
-          "date": "2026-12-25",
-          "time": "21:00",
-          "cinema": "nimas"
-        },
-        {
           "date": "2026-12-28",
           "time": "21:00",
           "cinema": "campo_alegre"
@@ -664,43 +658,6 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "david-lynch"
     },
     {
-      "id": "nimas_lawrence-da-arabia-1962",
-      "title": "Lawrence da Arábia",
-      "director": "David Lean",
-      "year": 1962,
-      "duration": 227,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/0/2/9/9/60299-lawrence-of-arabia-0-500-0-750-crop.jpg?v=a3c56f9487",
-      "genres": [
-        "Adventure",
-        "War",
-        "History"
-      ],
-      "link": "https://medeiafilmes.com/filmes/lawrence-da-arabia-1962",
-      "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "16:30",
-          "cinema": "nimas"
-        }
-      ],
-      "rating": 4.42,
-      "plot": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
-      "plot_pt": "Adaptado da autobiografia de T.E. Lawrence, intitulada The Seven Pillars of Wisdom, Lawrence da Arábia foi um dos maiores sucessos, tanto de público como de crítica (que o apelidou de “obra-prima”, filme “grandioso”, “impressionante”), do cineasta britânico David Lean.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nÉ um dos mais célebres épicos da história do cinema, e voltou a consagrar Lean com vários Óscares, sete ao todo, entre os quais os de Melhor Filme e Melhor Realizador. Peter O’Toole encarna o enigmático T. E. Lawrence, o oficial do exército inglês que durante a Primeira Grande Guerra conduz o povo árabe na luta contra a ocupação turca do império otomano. A fotografia de Freddie Francis, também galardoada com um Óscar, faz maravilhas com as paisagens dos desertos.\n\r\n\r\n\r\n\r\n\r\n\r\nEm 1998 foi feito um restauro supervisionado por Lean, e é essa versão do realizador, agora com um esplendoroso restauro digital, que vamos ver no 60º aniversário do filme, com os seus actores e cenários bigger-than-life.",
-      "title_en": "Lawrence of Arabia",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/z30x999Uku15xcFbe5s3hLvQPDl.jpg",
-        "https://image.tmdb.org/t/p/w1280/9Yht6Ho4y213OqeHBIQyuI919fT.jpg",
-        "https://image.tmdb.org/t/p/w1280/nKwGUiqPdNf47XFjlbR5IFwAaOL.jpg"
-      ],
-      "stills_focus": [
-        33.6,
-        38.9,
-        54.1
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "david-lean"
-    },
-    {
       "id": "nimas_club-kid-2026",
       "title": "Club Kid",
       "director": "Jordan Firstman",
@@ -713,16 +670,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/club-kid-2026",
       "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "14:00",
-          "cinema": "nimas"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "19:00",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-26",
           "time": "19:00",
@@ -1367,21 +1314,6 @@ window.CINEMA_DATA = {
       "link": "https://medeiafilmes.com/filmes/fatherland-2026",
       "sessions": [
         {
-          "date": "2026-12-25",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "16:45",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "18:00",
-          "cinema": "trindade"
-        },
-        {
           "date": "2026-12-26",
           "time": "14:30",
           "cinema": "trindade"
@@ -1710,11 +1642,6 @@ window.CINEMA_DATA = {
       ],
       "link": "https://medeiafilmes.com/filmes/gradiva-2026",
       "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "18:30",
-          "cinema": "ideal"
-        },
         {
           "date": "2026-12-26",
           "time": "14:00",
@@ -2958,11 +2885,6 @@ window.CINEMA_DATA = {
       "link": "https://cinemafernandolopes.pt/O-CANTO-DAS-FLORESTAS",
       "sessions": [
         {
-          "date": "2026-12-25",
-          "time": "11:30",
-          "cinema": "fernando"
-        },
-        {
           "date": "2026-12-27",
           "time": "14:00",
           "cinema": "fernando"
@@ -2983,35 +2905,6 @@ window.CINEMA_DATA = {
       "country": "France"
     },
     {
-      "id": "fernando_naza_best_of_2026",
-      "title": "NAZA - best of 2026",
-      "director": "Yuval Abraham & Rachel Szor",
-      "year": 2026,
-      "duration": 112,
-      "poster": "https://freight.cargo.site/t/original/i/6c6bb200a35a2cebde4e481f508d38c54b30240ce757fd69f6d7f0923b803615/naza_best_of_site.jpg",
-      "genres": [
-        "Documentário"
-      ],
-      "festival": null,
-      "link": "https://cinemafernandolopes.pt/NAZA-BEST-OF-2026",
-      "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "16:15",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "19:15",
-          "cinema": "fernando"
-        }
-      ],
-      "plot": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "plot_pt": "O 83.º Festival Internacional de Cinema de Veneza ocorreu de 2 a 12 de setembro de 2026, em Lido de Veneza, na Itália. A atriz estadunidense Maggie Gyllenhaal serviu como presidente do júri para o painel principal de competição enquanto os atores italianos Greta Scarano e Nicolas Maupas apresentaram as cerimônias de abertura e encerramento.\nOs filmes apresentados no festival foram anunciados oficialmente em 23 de julho de 2026, sendo que o documentário de drama NAZA, de Yuval Abraham e Rachel Szor foi incluído no painel de apresentações somente em 24 de agosto por decisão da organização do evento em meio às eventuais tensões causadas pela repercussão da obra. O drama biográfico DAU, do diretor russo Ilya Khrzhanovsky, também causou controvérsias e protestos por parte de representantes ucranianos por retratar a vida do cientista soviético Lev Landau, que desenvolveu uma bomba atômica para o país na década de 1960.",
-      "title_en": "NAZA",
-      "country": "United Kingdom"
-    },
-    {
       "id": "fernando_minotauro",
       "title": "Minotauro",
       "director": "Andrey Zvyagintsev",
@@ -3026,21 +2919,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/MINOTAURO",
       "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "21:00",
-          "cinema": "fernando"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "21:15",
-          "cinema": "ideal"
-        },
-        {
-          "date": "2026-12-25",
-          "time": "21:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-26",
           "time": "18:30",
@@ -3123,16 +3001,6 @@ window.CINEMA_DATA = {
       "festival": null,
       "link": "https://cinemafernandolopes.pt/A-BOLA-NEGRA",
       "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "21:15",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
         {
           "date": "2026-12-26",
           "time": "21:15",
@@ -3264,6 +3132,26 @@ window.CINEMA_DATA = {
       ],
       "country": "USA",
       "director_lbxd_slug": "lance-oppenheim"
+    },
+    {
+      "id": "fernando_aza_best_of_2026",
+      "title": "AZA - best of 2026",
+      "director": "Yuval Abraham & Rachel Szor",
+      "year": 2026,
+      "duration": 112,
+      "poster": "https://freight.cargo.site/t/original/i/6c6bb200a35a2cebde4e481f508d38c54b30240ce757fd69f6d7f0923b803615/naza_best_of_site.jpg",
+      "genres": [
+        "Documentário"
+      ],
+      "festival": null,
+      "link": "https://cinemafernandolopes.pt/NAZA",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "19:15",
+          "cinema": "fernando"
+        }
+      ]
     },
     {
       "id": "fernando_valor_sentimental",
@@ -3609,6 +3497,7 @@ window.CINEMA_DATA = {
         }
       ],
       "original_title": "Foi com o Mar",
+      "plot_pt": "Um jardim que caiu e o mar que o engoliu tornam-se o ponto de partida para uma reflexão sobre a distância e a fragilidade da vida. Era no jardim dos avós, virado para o mar, que a família se reunia e partilhava momentos de convívio. Depois da derrocada, ficaram as fotografias e as memórias desses encontros. Na Madeira, Matilde César constrói um filme sobre a passagem do tempo e o que permanece quando um lugar desaparece.",
       "plot": "A film about distance, loss and the fragility of life symbolized through a garden that fell and a sea that swallowed it up.",
       "country": "Portugal",
       "director_lbxd_slug": "matilde-cesar-1"
@@ -4417,6 +4306,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
+      "plot_pt": "Killer of Sheep retrata o quotidiano da comunidade afro-americana de Watts, em Los Angeles, através de Stan, trabalhador de um matadouro marcado pelo desgaste emocional. Entre brincadeiras infantis, tentações criminosas e intimidade conjugal, Charles Burnett compõe um retrato fragmentário e poético da vida urbana, acompanhado pela música afro-americana. A versão que apresentamos — restaurada em 4K pelo UCLA Film & Television Archives e supervisionada pelo realizador — recupera a escolha original de Burnett para o encerramento do filme: uma interpretação de “Unforgettable” por Dinah Washington.",
       "plot": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
       "country": "USA",
       "rating": 3.97,
@@ -4505,7 +4395,7 @@ window.CINEMA_DATA = {
           "cinema": "batalha"
         }
       ],
-      "plot_pt": "Kwaidan (Brasil: As 4 Faces do Medo ) é um filme japonês dirigido por Masaki Kobayashi e lançado em 1964.",
+      "plot_pt": "Kobayashi adapta quatro contos do folclore japonês, recolhidos e recontados pelo escritor Lafcadio Hearn. Para evocar o imaginário da escuta de uma história, bem como a natureza sobrenatural destas fábulas, o cineasta optou por filmar Kwaidan inteiramente em cenários construídos. O resultado é uma obra de grande artifício pictórico, que lhe valeu o reconhecimento como um dos filmes de terror mais belos de sempre — bem como o Prémio Especial do Júri em Cannes e uma nomeação para o Óscar de Melhor Filme Estrangeiro. Contando com a direção de arte de Shigemasa Toda e a banda sonora experimental do compositor Tōru Takemitsu, Kobayashi cria um universo visual arrebatador, onde realidade e sonho se confundem. No Batalha, será apresentada a versão original completa idealizada pelo realizador, recentemente restaurada.",
       "plot": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "country": "Japan",
       "rating": 4.22,
@@ -5368,128 +5258,6 @@ window.CINEMA_DATA = {
       "title_en": "O Canto das Amapolas"
     },
     {
-      "id": "trindade_8757",
-      "title": "O Convite",
-      "director": "Olivia Wilde",
-      "year": 2026,
-      "duration": 107,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-500-0-750-crop.jpg?v=ee72905e48",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Comedy"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/o-convite",
-      "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "16:00",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "16:00",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.04,
-      "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
-      "plot_pt": "Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
-      "title_en": "The Invite",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg",
-        "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
-        "https://image.tmdb.org/t/p/w1280/25PFe4nByh8qc9YPZ79YcUhrLiS.jpg"
-      ],
-      "stills_focus": [
-        26.2,
-        28.2,
-        29.0
-      ],
-      "country": "USA",
-      "director_lbxd_slug": "olivia-wilde"
-    },
-    {
-      "id": "trindade_10128",
-      "title": "Criança de Ferro",
-      "director": "Louis Clichy",
-      "year": 2026,
-      "duration": 90,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/1/7/4/7/851747-iron-boy-0-500-0-750-crop.jpg?v=da60ad7b48",
-      "genres": [
-        "Animation",
-        "Family",
-        "Drama"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/crianca-de-ferro",
-      "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "17:30",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.17,
-      "plot": "In rural France, 10-year-old Christophe tries to live up to his rigid and distant father on the family farm. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief. But will any of this really fix what is out of balance?",
-      "plot_pt": "Beauce, anos 80. Christophe, de 11 anos, quer ser tão forte e robusto como o seu pai, um agricultor de poucas palavras, mas está sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro, descobre a música, o primeiro amor e a sua própria maneira de se manter de pé.",
-      "title_en": "Iron Boy",
-      "stills": [
-        "https://a.ltrbxd.com/resized/alternative-backdrop/8/5/1/7/4/7/tmdb/3e0Lzs4vDSHjRULFw6vPI4jyHd6-1920-1920-1080-1080-crop-000000.jpg?v=7466dfe5fb"
-      ],
-      "stills_focus": [
-        53.0
-      ],
-      "country": "France",
-      "director_lbxd_slug": "louis-clichy"
-    },
-    {
-      "id": "trindade_9774",
-      "title": "Cavalo Selvagem Nove",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": 132,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "link": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove",
-      "sessions": [
-        {
-          "date": "2026-12-25",
-          "time": "19:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "14:30",
-          "cinema": "trindade"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "14:30",
-          "cinema": "trindade"
-        }
-      ],
-      "rating": 4.09,
-      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "plot_pt": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e Ailín Salas) ameaça transformar a viagem de todos neste paraíso remoto num verdadeiro caos.",
-      "title_en": "Wild Horse Nine",
-      "stills": [
-        "https://image.tmdb.org/t/p/w1280/b17UWf3LqHgKolQkXckne32qv0.jpg",
-        "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-        "https://image.tmdb.org/t/p/w1280/1bf7dbeoTLNFFwk35bmzvgB6knZ.jpg"
-      ],
-      "stills_focus": [
-        23.0,
-        59.3,
-        27.0
-      ],
-      "country": "UK",
-      "director_lbxd_slug": "martin-mcdonagh"
-    },
-    {
       "id": "trindade_10072",
       "title": "Paper Tiger – Negócios de Família",
       "director": "James Gray",
@@ -5609,6 +5377,48 @@ window.CINEMA_DATA = {
       "plot_pt": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa.",
       "country": "USA",
       "director_lbxd_slug": "ira-sachs"
+    },
+    {
+      "id": "trindade_9774",
+      "title": "Cavalo Selvagem Nove",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 132,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-500-0-750-crop.jpg?v=eade7a541c",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "link": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "time": "14:30",
+          "cinema": "trindade"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "14:30",
+          "cinema": "trindade"
+        }
+      ],
+      "rating": 4.09,
+      "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "plot_pt": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e Ailín Salas) ameaça transformar a viagem de todos neste paraíso remoto num verdadeiro caos.",
+      "title_en": "Wild Horse Nine",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/b17UWf3LqHgKolQkXckne32qv0.jpg",
+        "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1bf7dbeoTLNFFwk35bmzvgB6knZ.jpg"
+      ],
+      "stills_focus": [
+        23.0,
+        59.3,
+        27.0
+      ],
+      "country": "UK",
+      "director_lbxd_slug": "martin-mcdonagh"
     },
     {
       "id": "trindade_9535",
@@ -5801,6 +5611,43 @@ window.CINEMA_DATA = {
       "director_lbxd_slug": "na-hong-jin"
     },
     {
+      "id": "trindade_8757",
+      "title": "O Convite",
+      "director": "Olivia Wilde",
+      "year": 2026,
+      "duration": 107,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-500-0-750-crop.jpg?v=ee72905e48",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "link": "https://cinematrindade.pt/pt/filmes/o-convite",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "16:00",
+          "cinema": "trindade"
+        }
+      ],
+      "rating": 4.04,
+      "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+      "plot_pt": "Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
+      "title_en": "The Invite",
+      "stills": [
+        "https://image.tmdb.org/t/p/w1280/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg",
+        "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+        "https://image.tmdb.org/t/p/w1280/25PFe4nByh8qc9YPZ79YcUhrLiS.jpg"
+      ],
+      "stills_focus": [
+        26.2,
+        28.2,
+        29.0
+      ],
+      "country": "USA",
+      "director_lbxd_slug": "olivia-wilde"
+    },
+    {
       "id": "trindade_1718",
       "title": "My Blueberry Nights: O Sabor Do Amor",
       "director": "Wong Kar-Wai",
@@ -5902,7 +5749,7 @@ window.CINEMA_DATA = {
     {
       "id": "ideal_esta_noite_ser_",
       "title": "ESTA NOITE SERÁ",
-      "director": "Nanni Moretti",
+      "director": null,
       "year": null,
       "duration": null,
       "poster": "https://www.cinemaidealemcasa.pt/wp-content/uploads/estanoitesera-cartaz-.jpg",
@@ -6085,11 +5932,6 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/David_Lynch_%281990%29.jpg/500px-David_Lynch_%281990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "David Keith Lynch (January 20, 1946 – January 16, 2025) was an American filmmaker and artist. He is widely regarded as one of the greatest and most influential filmmakers in the history of cinema, with his films often characterized by a distinctive surrealist sensibility that gave rise to the adjective \"Lynchian\". He is often credited with bringing surrealism and experimentalism to mainstream media in the late 20th century."
     },
-    "David Lean": {
-      "lbxd_slug": "david-lean",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg/500px-Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Sir David Lean (25 March 1908 – 16 April 1991) was an English filmmaker and editor, widely considered one of the most important figures of British cinema. He directed the large-scale epics The Bridge on the River Kwai (1957), Lawrence of Arabia (1962), Doctor Zhivago (1965), Ryan's Daughter (1970), and A Passage to India (1984). He also directed the film adaptations of Charles Dickens novels Great Expectations (1946) and Oliver Twist (1948), as well as the romantic drama Brief Encounter (1945)."
-    },
     "Jordan Firstman": {
       "lbxd_slug": "jordan-firstman",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/JordanFirstman%283%29TIFF2026_%28cropped%29.jpg/500px-JordanFirstman%283%29TIFF2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6220,11 +6062,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Vincent_Munier_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_11.jpg/500px-Vincent_Munier_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Vincent Munier (born 14 April 1976) is a French wildlife photographer and documentary filmmaker. Among his most notable works are his photographs of arctic wolves and snow leopards. He co-directed a film about snow leopards, The Velvet Queen (2021), which received the César Award for Best Documentary Film."
     },
-    "Yuval Abraham & Rachel Szor": {
-      "lbxd_slug": null,
-      "photo": null,
-      "bio": null
-    },
     "Andrey Zvyagintsev": {
       "lbxd_slug": "andrey-zvyagintsev-1",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg/500px-Andrey_Zvyagintsev_at_the_2026_Cannes_Film_Festival_winners_press_conference_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -6249,6 +6086,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "lance-oppenheim",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lance_Oppenheim_at_the_83rd_Venice_International_Film_Festival.jpg/500px-Lance_Oppenheim_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Lance Oppenheim (born January 26, 1996) is an American director and producer. His work blends nonfiction storytelling with heightened, cinematic formalism. Oppenheim's documentaries include the films Some Kind of Heaven (2020) about The Villages, Florida, Spermworld (2024), about unregulated sperm donation, and You Can See Everything, about Elizabeth Holmes, which he co-directed with Nathan Fielder."
+    },
+    "Yuval Abraham & Rachel Szor": {
+      "lbxd_slug": null,
+      "photo": null,
+      "bio": null
     },
     "Joachim Trier": {
       "lbxd_slug": "joachim-trier",
@@ -6510,21 +6352,6 @@ window.CINEMA_DATA = {
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg/500px-Ali_Abbasi_at_The_Apprentice_in_NYC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "bio": "Ali Abbasi may refer to:"
     },
-    "Olivia Wilde": {
-      "lbxd_slug": "olivia-wilde",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg/500px-Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Olivia Jane Cockburn (born March 10, 1984), known professionally as Olivia Wilde, is an American actress and filmmaker. She played Remy \"Thirteen\" Hadley on the medical-drama television series House (2007–2012), and appeared in the action films Tron: Legacy (2010) and Cowboys & Aliens (2011), the romantic drama film Her (2013), the comedy film The Incredible Burt Wonderstone (2013), and the horror film The Lazarus Effect (2015). She made her Broadway debut playing Julia in 1984 (2017)."
-    },
-    "Louis Clichy": {
-      "lbxd_slug": "louis-clichy",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Louis_Clichy_2015.jpg/500px-Louis_Clichy_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "bio": "Louis Clichy (born 1979) is a French animator who directed Asterix: The Mansions of the Gods (2014), Asterix: The Secret of the Magic Potion (2018), and Iron Boy (2026)."
-    },
-    "Martin McDonagh": {
-      "lbxd_slug": "martin-mcdonagh",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg/500px-Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "bio": "Martin Faranan McDonagh (  mək-DON-ə; born 26 March 1970) is a British-born Irish playwright and filmmaker. Known for his absurdist dark humour and provocative style, he has received numerous accolades, including an Academy Award, six BAFTAs, two Golden Globes, and three Laurence Olivier Awards in addition to nominations for five Tony Awards. His plays, many of which have been produced in the West End and on Broadway, include The Beauty Queen of Leenane, The Cripple of Inishmaan (both 1996), The Lonesome West (1997), The Lieutenant of Inishmore (2001), The Pillowman (2003), A Behanding in Spokane (2010), and Hangmen (2015)."
-    },
     "James Gray": {
       "lbxd_slug": "james-gray",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Official_portrait_of_James_Gray_crop_2.jpg/500px-Official_portrait_of_James_Gray_crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6544,6 +6371,11 @@ window.CINEMA_DATA = {
       "lbxd_slug": "ira-sachs",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ira_Sachs_at_the_2026_Cannes_Film_Festival-69157.jpg/500px-Ira_Sachs_at_the_2026_Cannes_Film_Festival-69157.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Ira Sachs (born November 21, 1965) is an American filmmaker. Sachs started his career directing short films such as Vaudeville (1991) and Lady (1993) before making his feature film debut with The Delta (1996). Sachs later won acclaim for his dramatic independent films Forty Shades of Blue (2005), Keep the Lights On (2012), Love Is Strange (2014), Little Men (2016), and Passages (2023)."
+    },
+    "Martin McDonagh": {
+      "lbxd_slug": "martin-mcdonagh",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg/500px-Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Martin Faranan McDonagh (  mək-DON-ə; born 26 March 1970) is a British-born Irish playwright and filmmaker. Known for his absurdist dark humour and provocative style, he has received numerous accolades, including an Academy Award, six BAFTAs, two Golden Globes, and three Laurence Olivier Awards in addition to nominations for five Tony Awards. His plays, many of which have been produced in the West End and on Broadway, include The Beauty Queen of Leenane, The Cripple of Inishmaan (both 1996), The Lonesome West (1997), The Lieutenant of Inishmore (2001), The Pillowman (2003), A Behanding in Spokane (2010), and Hangmen (2015)."
     },
     "Yuval Abraham, Rachel Szor": {
       "lbxd_slug": "yuval-abraham",
@@ -6565,15 +6397,15 @@ window.CINEMA_DATA = {
       "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Na_Hong-jin_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/500px-Na_Hong-jin_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Na Hong-jin (Korean: 나홍진, born 20 July 1974) is a South Korean filmmaker. His films are characterized by the incorporation of violent thriller and horror elements. Na's emergence in the film industry began with his feature film debut, The Chaser (2008), which achieved both critical and commercial success, ranking as the third-highest-grossing film in South Korea for its release year."
     },
+    "Olivia Wilde": {
+      "lbxd_slug": "olivia-wilde",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg/500px-Olivia_Wilde_at_the_2026_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "bio": "Olivia Jane Cockburn (born March 10, 1984), known professionally as Olivia Wilde, is an American actress and filmmaker. She played Remy \"Thirteen\" Hadley on the medical-drama television series House (2007–2012), and appeared in the action films Tron: Legacy (2010) and Cowboys & Aliens (2011), the romantic drama film Her (2013), the comedy film The Incredible Burt Wonderstone (2013), and the horror film The Lazarus Effect (2015). She made her Broadway debut playing Julia in 1984 (2017)."
+    },
     "Rodrigo Sorogoyen": {
       "lbxd_slug": "rodrigo-sorogoyen",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Goyas_2023_-_Sin_identificar_116.jpg/500px-Goyas_2023_-_Sin_identificar_116.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "bio": "Rodrigo Sorogoyen del Amo (born 16 September 1981) is a Spanish film director and screenwriter. After co-helming the sketch comedy film 8 Dates with Peris Romano in 2008, Sorogoyen has directed the features Stockholm (2013), May God Save Us (2016), The Realm (2018), Mother (2019), and The Beasts (2022). He has also co-created the miniseries Riot Police (2020) and The New Years (2024)."
-    },
-    "Nanni Moretti": {
-      "lbxd_slug": null,
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nanni_Moretti_Cannes_2011.jpg",
-      "bio": "Giovanni \"Nanni\" Moretti (Italian pronunciation: [ˈnanni moˈretti]; born 19 August 1953) is an Italian film director, producer, screenwriter, and actor. He is most known for his Palme d'Or winner film The Son's Room (2001) and his Special Jury Prize winner film Sweet Dreams (1981). He is also the recipient of three David di Donatello Award for Best Film, for: Caro diario in 1994, The Son's Room in 2001, and The Caiman in 2006."
     },
     "Talk with Back to Back Theatre": {
       "lbxd_slug": null,
@@ -6586,5 +6418,14 @@ window.CINEMA_DATA = {
       "bio": "Back to Back Theatre is an Australian theater company that engages with disabilities on stage. The company is based in Geelong, Victoria. It creates its work nationally and tours around the world."
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "cinema": "Medeia Nimas",
+      "error": "Não foi possível extrair global.data para Nimas"
+    },
+    {
+      "cinema": "Campo Alegre",
+      "error": "Não foi possível extrair global.data para Campo Alegre"
+    }
+  ]
 };
