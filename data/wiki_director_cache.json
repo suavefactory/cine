@@ -3794,5 +3794,10 @@
     "photo": null,
     "bio": null,
     "tries": 3
+  },
+  "Ludovica Rampoldi": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ludovica_Rampoldi.jpg/500px-Ludovica_Rampoldi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bio": "Ludovica Rampoldi (born 1979) is an Italian screenwriter and writer. In 2025 she also directed A Brief Affair. She sometimes teaches at the Centro Sperimentale di Cinematografia in Rome, the Scuola Holden in Turin and the MA in storytelling at the Università IULM in Milan.",
+    "tries": 1
   }
 }

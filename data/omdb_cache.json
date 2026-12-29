@@ -117899,5 +117899,48 @@
     "cinema": {},
     "dir_checked": true,
     "stills": null
+  },
+  "Breve História De Amor|2025": {
+    "lbxd": null,
+    "omdb": {
+      "Title": "Breve storia d'amore",
+      "Year": "2025",
+      "Rated": "N/A",
+      "Released": "27 Nov 2025",
+      "Runtime": "98 min",
+      "Genre": "Comedy",
+      "Director": "N/A",
+      "Writer": "N/A",
+      "Actors": "N/A",
+      "Plot": "Lea and Rocco, secret lovers, find their relationship taking a dark turn as Lea becomes obsessive, trying to insert herself into Rocco's daily life.",
+      "Language": "Italian",
+      "Country": "Italy",
+      "Awards": "N/A",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BYzBmMTY3M2MtYjM3YS00ZWQzLWI3OTMtZjM3ZTFhMTJkZmE5XkEyXkFqcGc@._V1_SX300.jpg",
+      "Ratings": [],
+      "Metascore": "N/A",
+      "imdbRating": "N/A",
+      "imdbVotes": "N/A",
+      "imdbID": "tt32528560",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "N/A",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null,
+    "tmdb_id": "1299382"
+  },
+  "IDA COLD WAR|None": {
+    "lbxd": null,
+    "omdb": null,
+    "wiki": null,
+    "cinema": {},
+    "dir_checked": true,
+    "stills": null
   }
 }
