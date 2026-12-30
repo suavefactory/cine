@@ -117962,7 +117962,11 @@
       "tmdb_id": "1532610"
     },
     "omdb": null,
-    "wiki": null,
+    "wiki": {
+      "title_en": "Ink (2026 film)",
+      "imdb_id": "tt37967547",
+      "extract_pt": "Ink é um longa-metragem de drama biográfico lançado em 2026 dirigido por Danny Boyle e escrito por James Graham baseado em sua peça de teatro de 2017. Uma coprodução do Reino Unido, França e Estados Unidos, o acompanha Larry Lamb (Jack O'Connell) quando ele aceita a oferta de Rupert Murdoch (Guy Pearce) para ser o editor do jornal tabloide britânico The Sun.\nO filme teve sua estreia mundial como o filme de abertura do 83º Festival Internacional de Cinema de Veneza em 2 de setembro de 2026, onde competiu pelo Leão de Ouro. Estreou em cinemas selecionados dos Estados Unidos e do Brasil em 11 de dezembro de 2026, antes de chegar à Netflix em 8 de janeiro de 2027, seguido de seu lançamento nos cinemas do Reino Unido pela StudioCanal em 8 de janeiro."
+    },
     "cinema": {
       "year": 2026,
       "plot_pt": "Em 1969, quando um magnata dos media em ascensão adquire o jornal diário «The Sun», a sua parceria com o editor Larry Lamb transforma o jornal no tabloide mais influente da Grã-Bretanha."
@@ -117974,7 +117978,8 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/jl/8h/b4/5q/IMG_2222-1920-1920-1080-1080-crop-000000.jpg?v=8e6eab91b3"
     ],
-    "tmdb_id": "1532610"
+    "tmdb_id": "1532610",
+    "wiki_tries": 1
   },
   "Cobarde|2026": {
     "lbxd": null,
@@ -118152,7 +118157,11 @@
       "Website": "N/A",
       "Response": "True"
     },
-    "wiki": null,
+    "wiki": {
+      "title_en": "Artificial (2026 film)",
+      "imdb_id": "tt37171180",
+      "extract_pt": "Artificial é um longa-metragem de comédia dramática e biográfico lançado em 2026, dirigido por Luca Guadagnino e escrito por Simon Rich. Estrelado por Andrew Garfield no papel de Sam Altman, CEO da OpenAI, o filme explora sua controversa demissão e posterior retorno ao cargo em 2023, em um episódio liderado por Ilya Sutskever (Yura Borisov). O elenco também conta com Monica Barbaro, Cooper Hoffman, Jason Schwartzman, Chris O'Dowd, Ike Barinholtz e Mark Rylance.\nCoproduzido entre Estados Unidos, Reino Unido e Itália, teve sua estreia mundial no Festival de Cinema de Nova Iorque de 2026 (NYFF) no dia 5 de outubro de 2026, e foi lançado comercialmente em salas de cinema estadunidenses pela Neon no dia 25 de dezembro de 2026."
+    },
     "cinema": {
       "year": 2026,
       "plot_pt": "Quando os cientistas alcançam um avanço revolucionário na inteligência artificial, figuras de destaque de Silicon Valley disputam a oportunidade de fazer parte desta visão, dando origem à OpenAI. À medida que a inteligência artificial se torna cada vez mais poderosa, intensifica-se a luta pelo controlo de uma tecnologia capaz de alterar o destino da humanidade."
@@ -118164,6 +118173,7 @@
     "stills": [
       "https://a.ltrbxd.com/resized/sm/upload/rf/go/af/0v/or81MQagASpU9WeLxEA3GuG3iFk-1920-1920-1080-1080-crop-000000.jpg?v=5178a8d559"
     ],
-    "tmdb_id": "1492198"
+    "tmdb_id": "1492198",
+    "wiki_tries": 1
   }
 }
