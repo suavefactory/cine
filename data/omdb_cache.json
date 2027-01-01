@@ -118242,10 +118242,50 @@
   },
   "COLD WAR - GUERRA FRIA|1951": {
     "lbxd": null,
-    "omdb": null,
+    "omdb": {
+      "Title": "Cold War",
+      "Year": "2018",
+      "Rated": "R",
+      "Released": "08 Jun 2018",
+      "Runtime": "89 min",
+      "Genre": "Drama, Music, Romance",
+      "Director": "Pawel Pawlikowski",
+      "Writer": "Pawel Pawlikowski, Janusz Glowacki, Piotr Borkowski",
+      "Actors": "Joanna Kulig, Tomasz Kot, Borys Szyc",
+      "Plot": "In the 1950s, a music director falls in love with a singer and tries to persuade her to flee communist Poland for France.",
+      "Language": "Polish, French, Croatian, German, Russian, Serbian, Italian",
+      "Country": "Poland, United Kingdom, France, Belgium, India, Croatia",
+      "Awards": "Nominated for 3 Oscars. 53 wins & 126 nominations total",
+      "Poster": "https://m.media-amazon.com/images/M/MV5BMWQ5ZjYyMjAtNzBkMS00ZDJkLThmMmQtYTBjOTRiMjhkNGNkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "Ratings": [
+        {
+          "Source": "Internet Movie Database",
+          "Value": "7.5/10"
+        },
+        {
+          "Source": "Rotten Tomatoes",
+          "Value": "92%"
+        },
+        {
+          "Source": "Metacritic",
+          "Value": "90/100"
+        }
+      ],
+      "Metascore": "90",
+      "imdbRating": "7.5",
+      "imdbVotes": "66,162",
+      "imdbID": "tt6543652",
+      "Type": "movie",
+      "DVD": "N/A",
+      "BoxOffice": "$4,580,048",
+      "Production": "N/A",
+      "Website": "N/A",
+      "Response": "True"
+    },
     "wiki": null,
     "cinema": {},
     "dir_checked": true,
-    "stills": null
+    "stills": null,
+    "tmdb_id": "440298"
   }
 }
